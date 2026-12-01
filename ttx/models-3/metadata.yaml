@@ -1,0 +1,31 @@
+H: USA::Theory::Old::models-3
+id: USA::Theory::Old::models-3
+type: theory
+parent: AXIOM::Site
+source: pages/models-3.html
+references:
+- id: USA::Theory::Old::premise-5
+  page: /ttx/premise-5
+  basis: text-mention
+- id: USA::Theory::Old::premise-8
+  page: /ttx/premise-8
+  basis: text-mention
+- id: USA::Theory::Old::models-1
+  page: /ttx/models-1
+  basis: text-mention
+- id: USA::Theory::Old::models-2
+  page: /ttx/models-2
+  basis: text-mention
+- id: USA::Theory::Old::models-4
+  page: /ttx/models-4
+  basis: navigation
+- id: USA::Theory::Old::manifest
+  page: /ttx
+  basis: navigation
+glossary:
+- '#condition'
+- '#experience'
+- '#form'
+- '#game'
+- '#present'
+- '#skill'

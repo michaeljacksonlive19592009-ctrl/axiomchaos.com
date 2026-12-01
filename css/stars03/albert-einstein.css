@@ -1,0 +1,102 @@
+.star-document.star-albert-einstein *{box-sizing:border-box}
+.star-document.star-albert-einstein{scroll-behavior:smooth}
+.star-document.star-albert-einstein{margin:0;background:#101011;color:#e9dfd0;font:20px/1.65 "Old Standard TT",Georgia,serif}
+.star-document.star-albert-einstein a{color:inherit;text-decoration:none}
+.star-document.star-albert-einstein button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.star-document.star-albert-einstein .rail{position:fixed;z-index:5;inset:0 auto 0 0;width:205px;background:#101011;border-right:1px solid #a78a5844;padding:32px 22px;display:flex;flex-direction:column}
+.star-document.star-albert-einstein .brand{font:24px/1.05 "Cormorant Garamond",Georgia,serif;letter-spacing:.23em;color:#e6bd80}
+.star-document.star-albert-einstein .rail nav{margin:auto 0;display:grid;gap:18px}
+.star-document.star-albert-einstein .rail nav a{font-size:14px;line-height:1.3;display:flex;gap:12px;align-items:baseline;color:#bcb1a0}
+.star-document.star-albert-einstein .rail small{color:#c69a60;font-size:12px}
+.star-document.star-albert-einstein .rail a.active,.star-document.star-albert-einstein .rail a:hover{color:#f9d69e}
+.star-document.star-albert-einstein .rail footer{font-size:12px;letter-spacing:.12em;color:#a28e73}
+.star-document.star-albert-einstein .main{margin-left:205px}
+.star-document.star-albert-einstein .hero{min-height:100svh;position:relative;isolation:isolate;display:flex;align-items:center;justify-content:flex-end;padding:100px 6% 90px;overflow:hidden}
+.star-document.star-albert-einstein .portrait{position:absolute;inset:0;z-index:-3;width:100%;height:100%;object-fit:cover;object-position:35% center}
+.star-document.star-albert-einstein .hero:before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,transparent 12%,#10101122 36%,#101011e8 68%,#101011 100%),linear-gradient(0deg,#101011 0%,transparent 25%)}
+.star-document.star-albert-einstein .top{position:absolute;top:28px;left:5%;right:5%;display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+.star-document.star-albert-einstein .hero-copy{width:48%;max-width:620px;animation:enter 1.2s ease both}
+.star-document.star-albert-einstein .eyebrow{letter-spacing:.42em;color:#e5c18c;font-size:14px}
+.star-document.star-albert-einstein h1,.star-document.star-albert-einstein h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;line-height:.95;margin:16px 0}
+.star-document.star-albert-einstein h1{font-size:clamp(64px,8.5vw,150px);letter-spacing:-.055em;color:#f4e3c9}
+.star-document.star-albert-einstein h1 em{font-style:normal;color:#dfb77c}
+.star-document.star-albert-einstein .sub{font-size:clamp(19px,2.2vw,32px);font-style:italic;color:#e3c397}
+.star-document.star-albert-einstein .years{letter-spacing:.32em;font-size:17px;margin:28px 0;color:#d5b080}
+.star-document.star-albert-einstein .hero blockquote{margin:30px 0;font-style:italic;font-size:clamp(18px,1.65vw,25px);line-height:1.45;border-left:1px solid #bd925b;padding-left:24px}
+.star-document.star-albert-einstein .cta{display:inline-flex;gap:35px;border:1px solid #b58b55;padding:12px 24px;color:#e9c58e;font-size:16px;transition:background .3s}
+.star-document.star-albert-einstein .cta:hover{background:#9e713c44}
+.star-document.star-albert-einstein .scroll{position:absolute;bottom:24px;left:5%;font-size:11px;letter-spacing:.25em}
+.star-document.star-albert-einstein .chapter{padding:85px 7%;border-top:1px solid #a78a5844;display:grid;grid-template-columns:minmax(180px, .7fr) minmax(0,1.6fr);gap:6%;scroll-margin-top:20px}
+.star-document.star-albert-einstein .chapter:nth-child(even){background:#151311}
+.star-document.star-albert-einstein .chapter header{align-self:start;position:sticky;top:50px}
+.star-document.star-albert-einstein .roman{font-size:52px;color:#c89c61;font-family:"Cormorant Garamond",Georgia,serif}
+.star-document.star-albert-einstein .chapter h2{font-size:clamp(38px,4vw,72px);overflow-wrap:anywhere;color:#e5c18c}
+.star-document.star-albert-einstein .chapter h2:after{content:"";display:block;width:60px;height:1px;background:#b28c59;margin-top:30px}
+.star-document.star-albert-einstein .prose p{margin:0 0 1.2em}
+.star-document.star-albert-einstein .prose>p:first-child:first-letter{float:left;font-size:70px;line-height:.8;margin:9px 10px 0 0;color:#d6a96b}
+.star-document.star-albert-einstein .prose strong{color:#f2d3a3}
+.star-document.star-albert-einstein table{border-collapse:collapse;width:100%;font-size:17px;line-height:1.45;margin:15px 0 35px}
+.star-document.star-albert-einstein td,.star-document.star-albert-einstein th{text-align:left;padding:16px 10px;border-bottom:1px solid #a78a5840;vertical-align:top}
+.star-document.star-albert-einstein th{color:#d9ad72;font-weight:400;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.star-document.star-albert-einstein li{margin-bottom:18px}
+.star-document.star-albert-einstein ul,.star-document.star-albert-einstein ol{padding-left:23px}
+.star-document.star-albert-einstein .big-number,.star-document.star-albert-einstein .star-block{padding:38px 0;border-block:1px solid #a78a5844;margin:35px 0}
+.star-document.star-albert-einstein .num{font:clamp(44px,7vw,90px)/1 "Cormorant Garamond",Georgia,serif;color:#e4b97b}
+.star-document.star-albert-einstein .lbl{font-size:16px;color:#c9b79e}
+.star-document.star-albert-einstein .regions{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.star-document.star-albert-einstein .regions h3,.star-document.star-albert-einstein h3{color:#d9ad72;font-weight:400}
+.star-document.star-albert-einstein .title-final{font-size:32px;color:#e5c18c;letter-spacing:.12em}
+.star-document.star-albert-einstein .remember,.star-document.star-albert-einstein .dates{color:#c9b79e}
+.star-document.star-albert-einstein .progress{position:fixed;top:0;left:205px;height:2px;background:#d9ad72;z-index:10;width:0}
+.star-document.star-albert-einstein .menu{display:none}
+.star-document.star-albert-einstein .stat{padding:55px 7%;display:flex;gap:30px;align-items:center;border-top:1px solid #a78a5844}
+.star-document.star-albert-einstein .stat b{font:80px/1 "Cormorant Garamond",Georgia,serif;color:#dfb77c}
+.star-document.star-albert-einstein .stat span{max-width:500px}
+.star-document.star-albert-einstein.js .chapter:not(.seen) .prose{opacity:0;transform:translateY(22px)}
+.star-document.star-albert-einstein .prose{transition:opacity .7s,transform .7s}
+@keyframes  enter{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media (max-width:950px){.star-document.star-albert-einstein .rail{width:160px;padding:25px 14px}
+.star-document.star-albert-einstein .main{margin-left:160px}
+.star-document.star-albert-einstein .progress{left:160px}
+.star-document.star-albert-einstein .chapter{grid-template-columns:1fr;gap:20px}
+.star-document.star-albert-einstein .chapter header{position:static}
+.star-document.star-albert-einstein .hero-copy{width:60%}}
+@media (max-width:650px){.star-document.star-albert-einstein .rail{display:none;inset:0 0 0 auto;width:min(85%,320px);padding:30px;box-shadow:0 0 0 100vmax #0008}
+.star-document.star-albert-einstein .rail.open{display:flex}
+.star-document.star-albert-einstein .main{margin:0}
+.star-document.star-albert-einstein .progress{left:0}
+.star-document.star-albert-einstein .menu{display:block;position:fixed;right:16px;top:14px;z-index:8;background:#101011;padding:5px 12px;border:1px solid #b58b55}
+.star-document.star-albert-einstein .hero{align-items:flex-end;padding:45vh 7% 65px;min-height:100svh}
+.star-document.star-albert-einstein .portrait{height:65%;object-position:42% center}
+.star-document.star-albert-einstein .hero:before{background:linear-gradient(0deg,#101011 34%,#101011ee 42%,transparent 75%)}
+.star-document.star-albert-einstein .hero-copy{width:100%}
+.star-document.star-albert-einstein h1{font-size:clamp(58px,13vw,90px)}
+.star-document.star-albert-einstein .chapter{padding:48px 6%}
+.star-document.star-albert-einstein table{font-size:14px;overflow-wrap:anywhere}
+.star-document.star-albert-einstein td,.star-document.star-albert-einstein th{padding:10px 5px}
+.star-document.star-albert-einstein .regions{grid-template-columns:1fr}
+.star-document.star-albert-einstein .stat b{font-size:55px}
+.star-document.star-albert-einstein .stat{gap:15px}
+.star-document.star-albert-einstein .top{right:65px}
+.star-document.star-albert-einstein .scroll{display:none}}
+@media (prefers-reduced-motion:reduce){.star-document.star-albert-einstein *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+.star-document.star-albert-einstein.js .chapter:not(.seen) .prose{opacity:1;transform:none}}
+.star-document.star-albert-einstein{position:relative;isolation:isolate;min-width:0;overflow-x:clip}
+.star-document.star-albert-einstein nav{z-index:20}
+.star-document.star-albert-einstein .rail{top:var(--site-header-height,80px);height:calc(100dvh - var(--site-header-height,80px))}
+
+.star-document.star-albert-einstein .menu{top:calc(var(--site-header-height,80px) + 14px)}
+
+.star-document.star-albert-einstein :is(#progress,.progress,.line){top:var(--site-header-height,80px)}
+
+.star-document.star-albert-einstein.star-static.js .chapter:not(.seen) .prose{opacity:1!important;visibility:visible!important;transform:none!important}
+
+.star-document.star-albert-einstein:not(.star-enhanced).js .chapter:not(.seen) .prose{opacity:1!important;visibility:visible!important;transform:none!important}
+
+@media(prefers-reduced-motion:reduce){.star-document.star-albert-einstein.js .chapter:not(.seen) .prose{opacity:1!important;visibility:visible!important;transform:none!important}}
+
+@media(prefers-reduced-motion:reduce){.star-document.star-albert-einstein *{animation:none!important;transition:none!important}.star-document.star-albert-einstein .company{transform:none!important}}
+
+/* Keep profile navigation inside its page, above neither the AXIOM header nor footer. */
+@media(min-width:651px){.star-document.star-albert-einstein{display:grid;grid-template-columns:205px minmax(0,1fr);align-items:start}.star-document.star-albert-einstein .rail{position:sticky;inset:auto;top:var(--site-header-height,80px);grid-column:1;grid-row:1;width:auto;overflow-y:auto;overscroll-behavior:contain}.star-document.star-albert-einstein .main{grid-column:2;grid-row:1;margin-left:0;min-width:0}}
+@media(min-width:651px) and (max-width:950px){.star-document.star-albert-einstein{grid-template-columns:160px minmax(0,1fr)}}

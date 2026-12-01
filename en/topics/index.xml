@@ -1,268 +1,275 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
-		<title>Topics on USA.site</title>
-		<link>https://example.invalid/en/topics/</link>
-		<description>Recent content in Topics on USA.site</description>
+		<title>Topics on AXIOM CHAOS</title>
+		<link>https://axiomchaos.com/en/topics/</link>
+		<description>Recent content in Topics on AXIOM CHAOS</description>
 		<generator>Hugo</generator>
 		<language>en</language>
 		
 		
 		
 		
-			<lastBuildDate>Thu, 12 Nov 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
-			<atom:link href="https://example.invalid/en/topics/index.xml" rel="self" type="application/rss+xml" />
-			<item>
-				<title>Physics</title>
-				<link>https://example.invalid/en/topics/physics/</link>
-				<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/physics/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>About neural networks</title>
-				<link>https://example.invalid/en/topics/neural-networks/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/neural-networks/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Advertising</title>
-				<link>https://example.invalid/en/topics/advertising/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/advertising/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>All material formats</title>
-				<link>https://example.invalid/en/topics/all-formats/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/all-formats/</guid>
-				<description></description>
-			</item>
+			<atom:link href="https://axiomchaos.com/en/topics/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Analyses</title>
-				<link>https://example.invalid/en/topics/analysis/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/analysis/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Analytics</title>
-				<link>https://example.invalid/en/topics/analytics/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/analytics/</guid>
+				<link>https://axiomchaos.com/en/topics/analysis/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/analysis/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Art</title>
-				<link>https://example.invalid/en/topics/art/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/art/</guid>
+				<link>https://axiomchaos.com/en/topics/art/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/art/</guid>
 				<description></description>
 			</item>
 			<item>
-				<title>Artworks</title>
-				<link>https://example.invalid/en/topics/visual-art/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/visual-art/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Astronomy</title>
-				<link>https://example.invalid/en/topics/astronomy/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/astronomy/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Axiomatics</title>
-				<link>https://example.invalid/en/topics/axiomatics/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/axiomatics/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Biology</title>
-				<link>https://example.invalid/en/topics/biology/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/biology/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Buddhism</title>
-				<link>https://example.invalid/en/topics/buddhism/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/buddhism/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Calligraphy</title>
-				<link>https://example.invalid/en/topics/calligraphy/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/calligraphy/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Cards</title>
-				<link>https://example.invalid/en/topics/cards/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/cards/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Cosmology</title>
-				<link>https://example.invalid/en/topics/cosmology/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/cosmology/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Cybernetics</title>
-				<link>https://example.invalid/en/topics/cybernetics/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/cybernetics/</guid>
+				<title>Creativity</title>
+				<link>https://axiomchaos.com/en/topics/creativity/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/creativity/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Design</title>
-				<link>https://example.invalid/en/topics/design/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/design/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Education</title>
-				<link>https://example.invalid/en/topics/pedagogy/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/pedagogy/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Fairy tales</title>
-				<link>https://example.invalid/en/topics/fairy-tales/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/fairy-tales/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Forecasts</title>
-				<link>https://example.invalid/en/topics/forecasts/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/forecasts/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Karma</title>
-				<link>https://example.invalid/en/topics/karma/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/karma/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Love</title>
-				<link>https://example.invalid/en/topics/love/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/love/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Mathematics</title>
-				<link>https://example.invalid/en/topics/mathematics/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/mathematics/</guid>
+				<link>https://axiomchaos.com/en/topics/design/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/design/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Metalanguage</title>
-				<link>https://example.invalid/en/topics/meta/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/meta/</guid>
+				<link>https://axiomchaos.com/en/topics/meta/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/meta/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Methodology</title>
-				<link>https://example.invalid/en/topics/methodology/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/methodology/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Occultism</title>
-				<link>https://example.invalid/en/topics/occultism/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/occultism/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Photo analyses</title>
-				<link>https://example.invalid/en/topics/photo-analysis/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/photo-analysis/</guid>
+				<link>https://axiomchaos.com/en/topics/methodology/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/methodology/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>PR</title>
-				<link>https://example.invalid/en/topics/pr/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/pr/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Psychology</title>
-				<link>https://example.invalid/en/topics/psychology/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/psychology/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Reincarnation</title>
-				<link>https://example.invalid/en/topics/reincarnation/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/reincarnation/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Religion</title>
-				<link>https://example.invalid/en/topics/religion/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/religion/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Shamanism</title>
-				<link>https://example.invalid/en/topics/shamanism/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/shamanism/</guid>
+				<link>https://axiomchaos.com/en/topics/pr/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/pr/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Soul</title>
-				<link>https://example.invalid/en/topics/soul/</link>
+				<link>https://axiomchaos.com/en/topics/soul/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/soul/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Physics</title>
+				<link>https://axiomchaos.com/en/topics/physics/</link>
+				<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/physics/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>About neural networks</title>
+				<link>https://axiomchaos.com/en/topics/neural-networks/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/soul/</guid>
+				<guid>https://axiomchaos.com/en/topics/neural-networks/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Advertising</title>
+				<link>https://axiomchaos.com/en/topics/advertising/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/advertising/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>All material formats</title>
+				<link>https://axiomchaos.com/en/topics/all-formats/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/all-formats/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Analytics</title>
+				<link>https://axiomchaos.com/en/topics/analytics/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/analytics/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Artworks</title>
+				<link>https://axiomchaos.com/en/topics/visual-art/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/visual-art/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Astronomy</title>
+				<link>https://axiomchaos.com/en/topics/astronomy/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/astronomy/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Axiomatics</title>
+				<link>https://axiomchaos.com/en/topics/axiomatics/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/axiomatics/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Biology</title>
+				<link>https://axiomchaos.com/en/topics/biology/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/biology/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Buddhism</title>
+				<link>https://axiomchaos.com/en/topics/buddhism/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/buddhism/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Calligraphy</title>
+				<link>https://axiomchaos.com/en/topics/calligraphy/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/calligraphy/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Cards</title>
+				<link>https://axiomchaos.com/en/topics/cards/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/cards/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Cosmology</title>
+				<link>https://axiomchaos.com/en/topics/cosmology/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/cosmology/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Cybernetics</title>
+				<link>https://axiomchaos.com/en/topics/cybernetics/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/cybernetics/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Education</title>
+				<link>https://axiomchaos.com/en/topics/pedagogy/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/pedagogy/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Fairy tales</title>
+				<link>https://axiomchaos.com/en/topics/fairy-tales/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/fairy-tales/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Forecasts</title>
+				<link>https://axiomchaos.com/en/topics/forecasts/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/forecasts/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Karma</title>
+				<link>https://axiomchaos.com/en/topics/karma/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/karma/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Love</title>
+				<link>https://axiomchaos.com/en/topics/love/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/love/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Mathematics</title>
+				<link>https://axiomchaos.com/en/topics/mathematics/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/mathematics/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Occultism</title>
+				<link>https://axiomchaos.com/en/topics/occultism/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/occultism/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Photo analyses</title>
+				<link>https://axiomchaos.com/en/topics/photo-analysis/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/photo-analysis/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Psychology</title>
+				<link>https://axiomchaos.com/en/topics/psychology/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/psychology/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Reincarnation</title>
+				<link>https://axiomchaos.com/en/topics/reincarnation/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/reincarnation/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Religion</title>
+				<link>https://axiomchaos.com/en/topics/religion/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/religion/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Shamanism</title>
+				<link>https://axiomchaos.com/en/topics/shamanism/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/topics/shamanism/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Topology</title>
-				<link>https://example.invalid/en/topics/topology/</link>
+				<link>https://axiomchaos.com/en/topics/topology/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/topology/</guid>
+				<guid>https://axiomchaos.com/en/topics/topology/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>USA::Core</title>
-				<link>https://example.invalid/en/topics/core/</link>
+				<link>https://axiomchaos.com/en/topics/core/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/core/</guid>
+				<guid>https://axiomchaos.com/en/topics/core/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>What science finds most contentious!</title>
-				<link>https://example.invalid/en/topics/controversial/</link>
+				<link>https://axiomchaos.com/en/topics/controversial/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/topics/controversial/</guid>
+				<guid>https://axiomchaos.com/en/topics/controversial/</guid>
 				<description></description>
 			</item>
 	</channel>

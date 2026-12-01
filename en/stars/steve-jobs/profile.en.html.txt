@@ -1,0 +1,271 @@
+<nav>
+  <div class="brand">JOBS</div>
+  <div class="meta">Axiom · Chaos · Visionary</div>
+</nav>
+
+<div class="wrap">
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="kicker">Visionary · 1955 — 2011</div>
+    <h1>STEVE<span class="thin">JOBS</span></h1>
+    <div class="row">
+      <div class="typed" id="typed"><b></b></div>
+    </div>
+    <div class="years" style="margin-top:26px">1955 <span style="color:var(--gold)">·</span> 2011</div>
+  </header>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="track">
+      <span>Think different <i>◆</i> Simple is the ultimate sophistication <i>◆</i> The dots connect <i>◆</i> Stay hungry stay foolish <i>◆</i> </span>
+      <span>Think different <i>◆</i> Simple is the ultimate sophistication <i>◆</i> The dots connect <i>◆</i> Stay hungry stay foolish <i>◆</i> </span>
+    </div>
+  </div>
+
+  <!-- CH 01 -->
+  <section class="chapter">
+    <div class="ch-head reveal"><span class="ch-num">01</span><span class="ch-line"></span><span class="ch-num" style="color:var(--mute)">ORIGINS</span></div>
+    <h2 class="reveal">Life before Apple</h2>
+    <div class="two">
+      <div>
+        <p class="lead reveal">Steven Paul Jobs was born on 24 February 1955 in San Francisco. His biological parents — Syrian Abdulfattah Jandali and American Joanne Schieble — placed him for adoption with Paul and Clara Jobs, a working-class family from Mountain View.</p>
+        <p class="reveal">At 17, he enrolled at Reed College in Portland and dropped out after six months, continuing to audit calligraphy courses that would later define the Macintosh's typography. In 1974, he travelled to India in search of a spiritual teacher and returned seven months later with a shaved head, wearing Indian clothes — and with Zen Buddhism inside him for good.</p>
+        <p class="reveal">This gave rise to his guiding principle: <em>simplicity is the ultimate sophistication</em>. He applied it to hardware enclosures, interfaces, presentations and his own life — down to wearing the same wardrobe for decades.</p>
+      </div>
+      <aside class="aside-note reveal">
+        'I dropped out of college, and it was the best decision I could have made. But it was the calligraphy course that gave the Macintosh its soul.'
+        <span>Stanford Commencement, 2005</span>
+      </aside>
+    </div>
+    <div class="tbl-scroll reveal">
+    <table class="tbl">
+      <thead><tr><th>Year</th><th>Event</th><th>Significance</th></tr></thead>
+      <tbody>
+        <tr><td>1955</td><td>Born in San Francisco</td><td>Adopted by Paul and Clara Jobs</td></tr>
+        <tr><td>1972</td><td>Reed College</td><td>Dropped out after 6 months and continued auditing courses</td></tr>
+        <tr><td>1974</td><td>Trip to India</td><td>Zen Buddhism and mentor Kobun Chino Otogawa</td></tr>
+        <tr><td>1974–76</td><td>Atari</td><td>The arcade game Breakout with Wozniak</td></tr>
+        <tr><td>1976</td><td>Founding of Apple</td><td>A garage in Los Altos, with Steve Wozniak</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="chapter">
+    <div class="stats reveal">
+      <div class="cell"><div class="num">$3 <i>trillion</i></div><div class="lbl">Apple's market capitalisation in 2023 — Jobs's legacy</div></div>
+      <div class="cell"><div class="num">6 <i>industries</i></div><div class="lbl">redefined: computers, music, telephony, animation, tablets, retail</div></div>
+      <div class="cell"><div class="num">1 000<i>+</i></div><div class="lbl">patents in Jobs's name</div></div>
+      <div class="cell"><div class="num">2,3 <i>billion</i></div><div class="lbl">iPhones sold by 2023</div></div>
+    </div>
+  </section>
+
+  <!-- CH 02 -->
+  <section class="chapter">
+    <div class="ch-head reveal"><span class="ch-num">02</span><span class="ch-line"></span><span class="ch-num" style="color:var(--mute)">APPLE · FIRST ERA</span></div>
+    <h2 class="reveal">The first Apple era · 1976–1985</h2>
+    <p class="lead reveal">In nine years, a garage startup became a company with a market capitalisation of $1.5 billion. The Apple II was the first mass-market personal computer. The Macintosh was the first machine with a graphical interface and mouse accessible to an ordinary person.</p>
+    <p class="reveal">But a conflict with executive John Sculley — whom Jobs himself had recruited from PepsiCo — ended with the founder being fired from his own company. He sold all his shares except one. He kept that one as a memento.</p>
+    <div class="tbl-scroll reveal">
+    <table class="tbl">
+      <thead><tr><th>Year</th><th>Product</th><th>Revolution</th></tr></thead>
+      <tbody>
+        <tr><td>1976</td><td>Apple I</td><td>The first PC with a ready-made motherboard</td></tr>
+        <tr><td>1977</td><td>Apple II</td><td>The first mass-market PC, more than 5 million units</td></tr>
+        <tr><td>1980</td><td>IPO</td><td>Jobs is 25, with a fortune of $250 million</td></tr>
+        <tr><td>1984</td><td>Macintosh</td><td>GUI for the masses, Ridley Scott's '1984' commercial</td></tr>
+        <tr><td>1985</td><td>Dismissal</td><td>Conflict with Sculley, departure from Apple</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section class="quote reveal">
+    <span class="mark">„</span>
+    <p>Stay hungry. Stay foolish.</p>
+    <div class="author">— Stanford Commencement, 2005</div>
+  </section>
+
+  <!-- CH 03 -->
+  <section class="chapter">
+    <div class="ch-head reveal"><span class="ch-num">03</span><span class="ch-line"></span><span class="ch-num" style="color:var(--mute)">EXILE</span></div>
+    <h2 class="reveal">The years of exile · 1985–1996</h2>
+    <p class="lead reveal">Eleven years outside Apple. NeXT — a beautiful black cube costing $6 500, a commercial failure and a technological victory: its operating system would later become the foundation of macOS and iOS.</p>
+    <p class="reveal">At the same time, Jobs bought George Lucas's computer graphics division for $10 million. It became Pixar and, in 1995, released Toy Story, the first feature-length CGI film in history.</p>
+    <div class="tbl-scroll reveal">
+    <table class="tbl">
+      <thead><tr><th>Year</th><th>Event</th><th>Significance</th></tr></thead>
+      <tbody>
+        <tr><td>1986</td><td>Purchase of Pixar</td><td>$10 million from Lucas; later sold to Disney for $7.4 billion</td></tr>
+        <tr><td>1988</td><td>NeXT Computer</td><td>Financial failure, technological victory</td></tr>
+        <tr><td>1995</td><td>Toy Story</td><td>The first CGI animated film, an Oscar</td></tr>
+        <tr><td>1996</td><td>Apple buys NeXT</td><td>$429 million — Jobs returns</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <!-- CH 04 -->
+  <section class="chapter">
+    <div class="ch-head reveal"><span class="ch-num">04</span><span class="ch-line"></span><span class="ch-num" style="color:var(--mute)">RETURN · 1997–2011</span></div>
+    <h2 class="reveal">The return</h2>
+    <p class="lead reveal">On his return, Jobs cut a line of 350 products down to four quadrants: consumer / professional × desktop / portable. In 14 years, six industries were redefined.</p>
+    <div class="bento">
+      <div class="card wide reveal">
+        <div class="yr">2007 · Telephony</div>
+        <h3>iPhone</h3>
+        <p>'Today, Apple reinvents the phone.' A multitouch screen, then the App Store (2008) — and a whole mobile app industry that had not existed before.</p>
+        <div class="foot"><b>2.3 billion</b> iPhones sold by 2023</div>
+      </div>
+      <div class="card reveal">
+        <div class="yr">1998 · Computers</div>
+        <h3>iMac G3</h3>
+        <p>Translucent Bondi Blue, no floppy drive. A computer for which the internet is a native environment.</p>
+        <div class="foot"><b>800 thousand</b> in the first 5 months</div>
+      </div>
+      <div class="card reveal">
+        <div class="yr">2001 · Music</div>
+        <h3>iPod</h3>
+        <p>'1000 songs in your pocket.' The iTunes Store (2003) legalised digital music and stifled piracy.</p>
+        <div class="foot"><b>400 million</b> devices sold</div>
+      </div>
+      <div class="card reveal">
+        <div class="yr">2010 · Tablets</div>
+        <h3>iPad</h3>
+        <p>A category created from scratch. Critics called it a 'big iPhone' — the market proved otherwise.</p>
+        <div class="foot"><b>500+ million</b> sold</div>
+      </div>
+      <div class="card reveal">
+        <div class="yr">2008 · Laptops</div>
+        <h3>MacBook Air</h3>
+        <p>Pulled from a mailing envelope on the Macworld stage. The thinnest laptop of its time.</p>
+        <div class="foot">The standard for <b>ultrabooks</b> for a decade</div>
+      </div>
+      <div class="card reveal">
+        <div class="yr">2001 · Retail</div>
+        <h3>Apple Store</h3>
+        <p>Experts predicted failure. The result: the most profitable retail locations on the planet.</p>
+        <div class="foot"><b>~$5 500</b> in sales per square foot per year</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="chapter">
+    <div class="ch-head reveal"><span class="ch-num">05</span><span class="ch-line"></span><span class="ch-num" style="color:var(--mute)">CHRONOLOGY</span></div>
+    <h2 class="reveal">Life timeline</h2>
+    <div class="tl reveal">
+      <div class="ev"><span class="yr">1955</span><div class="what">Born in San Francisco</div><div class="why">adopted by Paul and Clara Jobs</div></div>
+      <div class="ev"><span class="yr">1972</span><div class="what">Homestead High School</div><div class="why">meets Wozniak</div></div>
+      <div class="ev"><span class="yr">1974</span><div class="what">Atari, India</div><div class="why">Zen Buddhism, Kobun Chino Otogawa</div></div>
+      <div class="ev hot"><span class="yr">1976</span><div class="what">Founding of Apple</div><div class="why">1 April, a garage in Los Altos, $1 300 invested</div></div>
+      <div class="ev"><span class="yr">1977</span><div class="what">Apple II</div><div class="why">the first mass-market PC</div></div>
+      <div class="ev"><span class="yr">1980</span><div class="what">IPO</div><div class="why">the largest since Ford (1956)</div></div>
+      <div class="ev"><span class="yr">1984</span><div class="what">Macintosh</div><div class="why">the '1984' commercial during the Super Bowl</div></div>
+      <div class="ev"><span class="yr">1985</span><div class="what">Departure from Apple</div><div class="why">conflict with Sculley, founding of NeXT</div></div>
+      <div class="ev"><span class="yr">1986</span><div class="what">Purchase of Pixar</div><div class="why">$10 million from George Lucas</div></div>
+      <div class="ev"><span class="yr">1991</span><div class="what">Marriage to Laurene Powell</div><div class="why">three children; daughter Lisa from a previous relationship</div></div>
+      <div class="ev"><span class="yr">1995</span><div class="what">Toy Story</div><div class="why">the first CGI animated film, an Oscar</div></div>
+      <div class="ev hot"><span class="yr">1997</span><div class="what">Return to Apple</div><div class="why">iCEO, Microsoft's $150 million investment</div></div>
+      <div class="ev"><span class="yr">2001</span><div class="what">iPod and Apple Store</div><div class="why">the beginning of the digital lifestyle era</div></div>
+      <div class="ev"><span class="yr">2004</span><div class="what">Pancreatic cancer</div><div class="why">Whipple procedure; 9 months of refusing surgery</div></div>
+      <div class="ev hot"><span class="yr">2007</span><div class="what">iPhone</div><div class="why">reinvention of the phone</div></div>
+      <div class="ev"><span class="yr">2010</span><div class="what">iPad</div><div class="why">creation of the tablet category</div></div>
+      <div class="ev"><span class="yr">2011</span><div class="what">Steps down as CEO</div><div class="why">24 August, hands over to Tim Cook</div></div>
+      <div class="ev"><span class="yr">2011</span><div class="what">Death</div><div class="why">5 October, Palo Alto. Aged 56</div></div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section class="quote reveal">
+    <span class="mark">„</span>
+    <p>Design is not what a thing looks like. Design is how it works.</p>
+    <div class="author">— The New York Times, 2003</div>
+  </section>
+
+  <!-- QUOTES GRID -->
+  <section class="chapter">
+    <div class="ch-head reveal"><span class="ch-num">06</span><span class="ch-line"></span><span class="ch-num" style="color:var(--mute)">WORDS</span></div>
+    <h2 class="reveal">Memorable words</h2>
+    <div class="quotes">
+      <div class="q reveal"><div class="txt">People don't know what they want until you show it to them.</div><div class="src">BusinessWeek, 1998</div></div>
+      <div class="q reveal"><div class="txt">Real artists ship.</div><div class="src">To the Mac team, 1983</div></div>
+      <div class="q reveal"><div class="txt">The only way to do great work is to love what you do.</div><div class="src">Stanford, 2005</div></div>
+      <div class="q reveal"><div class="txt">Be a yardstick of quality. Some people aren't used to an environment where excellence is expected.</div><div class="src">Interview, 1996</div></div>
+      <div class="q reveal"><div class="txt">Death is life's best invention. It is the agent of change.</div><div class="src">Stanford, 2005</div></div>
+      <div class="q reveal"><div class="txt">Simplicity is the ultimate sophistication.</div><div class="src">Attribution through Zen aesthetics</div></div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section class="chapter">
+    <div class="ch-head reveal"><span class="ch-num">07</span><span class="ch-line"></span><span class="ch-num" style="color:var(--mute)">ACHIEVEMENTS</span></div>
+    <h2 class="reveal">Major achievements</h2>
+    <ul class="facts reveal">
+      <li><b>The personal computer for everyone (1976–1984).</b> The Apple II and Macintosh made computing accessible to ordinary people rather than engineers.</li>
+      <li><b>Digital music (2001–2003).</b> The iPod and iTunes Store legalised digital music and destroyed piracy.</li>
+      <li><b>The modern smartphone (2007).</b> Multitouch, the App Store, mobile internet — one product set the standard.</li>
+      <li><b>Tablets (2010).</b> The iPad proved that there was room for a third device between the smartphone and the laptop.</li>
+      <li><b>Animation (1995–2006).</b> Pixar — from Toy Story to WALL-E; sold to Disney for $7.4 billion.</li>
+      <li><b>Retail (2001).</b> The Apple Store — a new format for human interaction with technology.</li>
+      <li><b>The cult of design.</b> His partnership with Jonathan Ive set a standard followed by the entire industry.</li>
+      <li><b>The ecosystem.</b> The 'walled garden' — a model copied by everyone from Google to Xiaomi.</li>
+      <li><b>The keynote as a genre.</b> A black turtleneck, jeans, one idea per slide — copied throughout the industry.</li>
+    </ul>
+  </section>
+
+  <!-- IMPACT -->
+  <section class="chapter">
+    <div class="ch-head reveal"><span class="ch-num">08</span><span class="ch-line"></span><span class="ch-num" style="color:var(--mute)">IMPACT</span></div>
+    <h2 class="reveal">How he changed the world</h2>
+    <ol class="impact">
+      <li class="reveal"><b>He made computers personal.</b><p>Computers were a corporate tool. Jobs and Wozniak put a computing machine on the kitchen table — ten years before Windows 95.</p></li>
+      <li class="reveal"><b>He reinvented the music industry.</b><p>iTunes persuaded labels to sell songs for $0.99 and undermined piracy. Today's streaming is a direct descendant of that revolution.</p></li>
+      <li class="reveal"><b>He created the modern smartphone.</b><p>The iPhone combined a phone, a player and an internet communicator. The App Store gave rise to an app industry worth more than $500 billion.</p></li>
+      <li class="reveal"><b>He changed attitudes towards design.</b><p>Technology can be beautiful, intuitive and emotional — from Samsung to Tesla, companies follow his philosophy of simplicity.</p></li>
+      <li class="reveal"><b>He revolutionised animation.</b><p>Pixar created the first feature-length CGI film and changed a generation's childhood culture.</p></li>
+      <li class="reveal"><b>He built an ecosystem.</b><p>He was the first to prove that users are willing to pay for the integration of devices, services and content.</p></li>
+      <li class="reveal"><b>He made the CEO a public figure.</b><p>Every founder after him is a brand. Presentations are cultural events.</p></li>
+      <li class="reveal"><b>He formulated the 'reality distortion field'.</b><p>Demanding more than seems possible — a method inherited by Musk, Zuckerberg and an entire generation of tech visionaries.</p></li>
+    </ol>
+  </section>
+
+  <!-- QUOTE -->
+  <section class="quote reveal">
+    <span class="mark">„</span>
+    <p>Your time is limited — don't waste it living someone else's life. Don't be trapped by dogma. Don't let the noise of others' opinions drown out your inner voice. And most importantly, have the courage to follow your heart and intuition.</p>
+    <div class="author">— Stanford Commencement, 2005</div>
+  </section>
+
+  <!-- LEGACY -->
+  <section class="chapter">
+    <div class="legacy reveal">
+      <div class="big">★ Legacy <i>◆</i> Legacy ★</div>
+      <p>Jobs died on 5 October 2011, aged 56, from pancreatic cancer. His fortune was estimated at $8.3 billion — almost all earned through Pixar and investments rather than Apple. 12 years later, the company he left behind became the first in history to reach a $3 trillion market capitalisation. The biography written by Walter Isaacson at Jobs's own request is a bestseller. But his greatest legacy is neither money nor products. It is a philosophy: technology should serve people, design is a way of thinking, simplicity is the ultimate sophistication. Everyone who takes a smartphone out of their pocket today continues the work begun in a Los Altos garage in 1976.</p>
+    </div>
+  </section>
+
+  <!-- QUOTE FINAL -->
+  <section class="quote reveal">
+    <span class="mark">„</span>
+    <p>Remembering that I will die soon is the best tool I know for making decisions. Because almost everything — external expectations, pride, fear of failure — falls away in the face of death, leaving only what truly matters.</p>
+    <div class="author">— Stanford Commencement, 2005</div>
+  </section>
+
+  <!-- FINAL -->
+  <section class="final">
+    <div class="t reveal">THE VISIONARY<br>WHO <i>SHIPPED ART</i></div>
+    <div class="sub reveal">We remember that time</div>
+    <div class="dates reveal">24.02.1955 — 05.10.2011</div>
+  </section>
+
+</div>
+
+<footer>
+  <div>Steve Jobs · 1955—2011</div>
+  <div>The Visionary Who Shipped Art</div>
+</footer>
+

@@ -1,0 +1,60 @@
+.star-document.star-alexander-pushkin{--ink:#0a100e;--paper:#e9dfc8;--gold:#c4a574;--muted:#a6b3a5;--line:#34453b}
+.star-document.star-alexander-pushkin *{box-sizing:border-box}
+.star-document.star-alexander-pushkin{margin:0;background:var(--ink);color:var(--paper);font:22px/1.55 "EB Garamond",Georgia,serif}
+.star-document.star-alexander-pushkin h1,.star-document.star-alexander-pushkin h2,.star-document.star-alexander-pushkin h3{font-family:Romul,"Trajan Pro",Forum,Georgia,serif;font-weight:400;line-height:1.04;margin:0}
+.star-document.star-alexander-pushkin p{margin:0 0 1em}
+.star-document.star-alexander-pushkin small,.star-document.star-alexander-pushkin .label,.star-document.star-alexander-pushkin .date,.star-document.star-alexander-pushkin time{font:12px/1.5 Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.star-document.star-alexander-pushkin .hero{position:relative;background:#07100c}
+.star-document.star-alexander-pushkin .mast{display:flex;justify-content:space-between;padding:24px 5vw;border-bottom:1px solid var(--line);font:11px Arial;letter-spacing:.25em;color:var(--gold)}
+.star-document.star-alexander-pushkin .hero img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+.star-document.star-alexander-pushkin .hero figure{margin:0;position:relative}
+.star-document.star-alexander-pushkin .hero figure:after{content:"";position:absolute;inset:65% 0 0;background:linear-gradient(transparent,var(--ink))}
+.star-document.star-alexander-pushkin .hero-title{position:relative;margin:-9vw auto 0;text-align:center;padding:0 4vw 55px;z-index:1}
+.star-document.star-alexander-pushkin .hero-title h1{font-size:clamp(54px,10vw,160px);letter-spacing:-.035em;text-shadow:0 3px 30px #000}
+.star-document.star-alexander-pushkin .hero-title .first{display:block;font-size:.43em;letter-spacing:.16em;margin-bottom:12px}
+.star-document.star-alexander-pushkin .hero-title p{color:var(--muted);font-style:italic;margin:18px 0}
+.star-document.star-alexander-pushkin .wrap{max-width:1240px;margin:auto;padding:100px 6vw}
+.star-document.star-alexander-pushkin .chapter{display:grid;grid-template-columns:1fr 2fr;gap:7vw;border-top:1px solid var(--line)}
+.star-document.star-alexander-pushkin h2{font-size:clamp(40px,6vw,85px);margin:15px 0 30px}
+.star-document.star-alexander-pushkin .intro p:first-child:first-letter{float:left;font:100px/.78 Forum,Georgia;color:var(--gold);margin:10px 12px 0 0}
+.star-document.star-alexander-pushkin .verse{padding:95px 7vw;text-align:center;background:#14251e;border-block:1px solid #425548}
+.star-document.star-alexander-pushkin .verse blockquote{font-size:clamp(30px,4.6vw,65px);font-style:italic;line-height:1.24;margin:25px auto;max-width:1000px}
+.star-document.star-alexander-pushkin .chron{border-left:1px solid var(--line);padding-left:28px}
+.star-document.star-alexander-pushkin .chron article{display:grid;grid-template-columns:85px 1fr;gap:22px;margin-bottom:32px}
+.star-document.star-alexander-pushkin .chron h3,.star-document.star-alexander-pushkin .work h3{font-size:29px;margin-bottom:9px}
+.star-document.star-alexander-pushkin .chron p,.star-document.star-alexander-pushkin .work p{font-size:20px;color:#c4c9ba;margin:0}
+.star-document.star-alexander-pushkin .works{background:#e5dbc4;color:#1c3026}
+.star-document.star-alexander-pushkin .works .label,.star-document.star-alexander-pushkin .works small,.star-document.star-alexander-pushkin .works .date{color:#586b56}
+.star-document.star-alexander-pushkin .work{display:grid;grid-template-columns:125px 1fr 1.25fr;gap:24px;padding:25px 0;border-top:1px solid #a8ad98}
+.star-document.star-alexander-pushkin .work p{color:#34453b}
+.star-document.star-alexander-pushkin .essay{columns:2;column-gap:60px}
+.star-document.star-alexander-pushkin .essay h3{font-size:32px;margin:20px 0 12px;break-after:avoid}
+.star-document.star-alexander-pushkin .essay p{break-inside:avoid}
+.star-document.star-alexander-pushkin .boldino{background:#10241b}
+.star-document.star-alexander-pushkin .bigyear{font:clamp(100px,23vw,310px)/.85 Forum,Georgia;color:#829a7e;letter-spacing:-.08em}
+.star-document.star-alexander-pushkin .final{text-align:center;padding:100px 5vw;background:#080c0a}
+.star-document.star-alexander-pushkin .final h2{font-size:clamp(45px,8vw,110px)}
+.star-document.star-alexander-pushkin a{color:inherit;text-underline-offset:4px}
+.star-document.star-alexander-pushkin .sources{font-size:17px;color:var(--muted);margin-top:50px}
+.star-document.star-alexander-pushkin #progress{position:fixed;top:0;left:0;height:2px;background:var(--gold);width:0;z-index:10}
+.star-document.star-alexander-pushkin .reveal{animation:appear .9s ease both}
+@keyframes  appear{from{opacity:.2;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media (max-width:700px){.star-document.star-alexander-pushkin{font-size:20px}
+.star-document.star-alexander-pushkin .mast{letter-spacing:.1em}
+.star-document.star-alexander-pushkin .hero-title{margin:-4vw auto 0}
+.star-document.star-alexander-pushkin .wrap{padding:65px 6vw}
+.star-document.star-alexander-pushkin .chapter{grid-template-columns:1fr;gap:20px}
+.star-document.star-alexander-pushkin .chron{padding-left:14px}
+.star-document.star-alexander-pushkin .chron article{grid-template-columns:62px 1fr;gap:12px}
+.star-document.star-alexander-pushkin .work{grid-template-columns:75px 1fr;gap:12px}
+.star-document.star-alexander-pushkin .work p{grid-column:2}
+.star-document.star-alexander-pushkin .essay{columns:1}
+.star-document.star-alexander-pushkin .hero img{aspect-ratio:4/3;object-position:42% center}}
+@media (prefers-reduced-motion:reduce){.star-document.star-alexander-pushkin *{animation:none!important;scroll-behavior:auto!important}}
+.star-document.star-alexander-pushkin{position:relative;isolation:isolate;min-width:0;overflow-x:clip}
+.star-document.star-alexander-pushkin nav{z-index:20}
+.star-document.star-alexander-pushkin .rail{top:var(--site-header-height,80px);height:calc(100dvh - var(--site-header-height,80px))}
+
+.star-document.star-alexander-pushkin :is(#progress,.progress,.line){top:var(--site-header-height,80px)}
+
+@media(prefers-reduced-motion:reduce){.star-document.star-alexander-pushkin *{animation:none!important;transition:none!important}.star-document.star-alexander-pushkin .company{transform:none!important}}

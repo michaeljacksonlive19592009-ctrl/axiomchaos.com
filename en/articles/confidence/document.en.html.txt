@@ -1,0 +1,85 @@
+<p>Two people set off on a journey in the same car. Ahead lie several thousand kilometers of unfamiliar roads, mountain passes, overnight drives, rain, and dangerous bends. One sits behind the wheel; the other is in the passenger seat.</p>
+<p>They left at the same time, spent the same amount of time on the road, and saw the same places. Even their memories of the journey largely overlap. Yet on arrival, a significant difference emerges between them: one has learned something they could not do before, while the other has simply been somewhere they had never been.</p>
+<p>The driver was constantly making decisions. Judging speed, feeling the resistance of the steering wheel, making mistakes, correcting them, learning to anticipate danger. Every change in road conditions required a change in their own behavior.</p>
+<p>The passenger also observed what was happening. Perhaps they even examined the surrounding landscape more attentively than the driver. But the road made no demands on them. They did not have to turn what they saw into action, or the consequences of their own decisions into experience.</p>
+<p>Both covered the same distance. Only one of them changed in that time.</p>
+<h3 id="иллюзия-приобретённого-опыта">The illusion of acquired experience</h3>
+<p>People tend to consider practically everything they have ever witnessed to be their own experience. Lectures attended, books read, conversations with interesting people, and years of work within a professional environment gradually create a sense of competence.</p>
+<p>Yet being present within a process does not yet mean participating in it.</p>
+<p>In 2014, the journal PNAS published a large-scale meta-analysis by Scott Freeman and colleagues, combining 225 studies of learning effectiveness. The results showed just how much the assimilation of material differs between active student participation and ordinary listening to lectures.</p>
+<p>Under traditional instruction, 33.8% of students failed examinations; under active learning, 21.8% did. The probability of failure among passive learners was approximately one and a half times higher.</p>
+<p>The authors even compared their findings to medical research: with such a pronounced advantage for one method, continuing an experiment with the less effective method might raise ethical questions.</p>
+<p>But something else is much more interesting. A person who has learned the material poorly is far from always able to detect this.</p>
+<p>In 2019, a group of Harvard University researchers led by Louis Deslauriers conducted an experiment in which the same teaching material was presented in two ways. In the first case, students solved problems themselves; in the second, they listened to a professionally prepared lecture.</p>
+<p>Objective results were better among those who worked actively. Subjective feelings were better among those who listened.</p>
+<p>Students who had to think, make mistakes, and look for solutions felt that they understood the material less well. Students who had everything explained to them clearly and sequentially felt much more confident in their own knowledge.</p>
+<p>The reason is simple enough. When another person has already done all the intellectual work and presented its result in an accessible form, a pleasant sense of understanding arises. But the ability to follow someone else's thought and the ability to arrive at that thought independently are entirely different things.</p>
+<p>It is easy for a passenger to think the road was simple. The driver has already made all the difficult decisions for them.</p>
+<h3 id="откуда-берутся-уверенные-эксперты">Where confident experts come from</h3>
+<p>The continuation of the car story may prove rather paradoxical.</p>
+<p>After the journey, the passenger begins talking about their experience. They remember the route perfectly, know where the dangerous stretches were, can describe the particularities of night driving, and can even explain which decisions were made in difficult situations.</p>
+<p>Over time, they become a popular travel expert. They are invited to speak, conduct seminars, publish books, and sell educational programs.</p>
+<p>Meanwhile, the driver continues driving. They encounter new circumstances, discover shortcomings in their own skills, and gradually understand how much more complex driving is than it seemed a few years earlier.</p>
+<p>As a result, one gains more and more reasons to doubt, while the other gains more and more reasons to consider themselves an expert.</p>
+<p>Society is quite capable of rewarding the latter far more generously than the former. Confidence is easily perceived as a sign of knowledge, especially when the audience has no experience of its own with which to test the substance of what is said.</p>
+<p>In 1999, psychologists David Dunning and Justin Kruger studied people's ability to assess their own competence. Participants with the lowest scores placed themselves, on average, in the 62nd percentile, although they were actually around the 12th.</p>
+<p>A lack of skill made both performing the task and assessing the quality of one's own performance difficult.</p>
+<p>The opposite tendency was observed among more competent participants: they often underestimated their position relative to others.</p>
+<p>This does not mean that every confident person is incompetent, or that everyone who doubts possesses deep knowledge. But an important feature of development emerges here: as people acquire experience, they gain the ability to notice complexities they had never even suspected existed.</p>
+<p>A beginner sees the road. An experienced driver also sees the condition of the surface, the car's weight distribution, the characteristics of traction, the likelihood of error, and dozens of other factors.</p>
+<p>The number of questions increases along with the amount of knowledge.</p>
+<h3 id="почему-время-само-по-себе-ничему-не-учит">Why time alone teaches nothing</h3>
+<p>There is a popular belief that achieving a high level of mastery requires devoting ten thousand hours to a particular activity.</p>
+<p>This idea arose from research by psychologist Anders Ericsson, who studied the development of professional skills. In particular, a study of students at a music academy in Berlin showed that by age twenty, the best violinists had accumulated an average of around ten thousand hours of practice, while musicians in another professional group had accumulated around eight thousand.</p>
+<p>Yet Ericsson himself repeatedly emphasized that the meaning of his work had been distorted.</p>
+<p>It concerned the nature of practice, rather than a magical number of hours.</p>
+<p>You can drive a car for twenty years and develop practically no further after the first two. You can play a musical instrument every day, reproducing the same pieces with the same mistakes. You can paint hundreds of pictures without ever moving beyond an artistic language you have already mastered.</p>
+<p>In such cases, activity gradually becomes maintenance of an existing skill.</p>
+<p>Deliberate practice works differently. A person identifies a specific limitation in their own abilities, works on it, receives feedback, adjusts their actions, and tries to solve the problem again.</p>
+<p>Even the amount of time needed to achieve a high level of mastery varies greatly. In studies of chess players, the path to master level took from two to twenty-six years.</p>
+<p>A thirteenfold difference sits poorly with the idea of development as simply accumulating hours.</p>
+<p>The content of those hours matters much more. How often did the person encounter the unknown? How deeply did they analyze mistakes? How quickly did they change their own actions after obtaining a result?</p>
+<p>A driver who takes the same familiar route every day can also gradually become a passenger. Formally, they continue to drive the car, but intellectually they are barely participating in what is happening anymore.</p>
+<p>Engagement is therefore determined by the nature of inner work rather than by external presence in an activity.</p>
+<h3 id="почему-объяснять-иногда-бесполезно">Why explaining is sometimes pointless</h3>
+<p>Another curious feature emerged in Dunning and Kruger's experiments. When participants with low scores were given the opportunity to examine other people's more successful solutions, this did not lead to a substantial improvement in their self-assessment.</p>
+<p>Understanding the quality of someone else's work also requires a certain level of competence.</p>
+<p>A person can look at an outstanding work of art and notice nothing beyond its outward attractiveness. They can read a complex scientific paper and consider its content obvious. They can observe a professional's actions and sincerely believe they could repeat them without much preparation.</p>
+<p>The result itself does not always contain enough information about the complexity of the process that produced it.</p>
+<p>In another experiment, researchers taught participants the skills needed to perform and assess the task. Afterward, their perception of their own original results became more accurate.</p>
+<p>This yields a rather interesting point: to discover one's own incompetence, it is sometimes necessary first to acquire some of the missing competence.</p>
+<p>This is precisely why endless arguments between people with fundamentally different experience often lead nowhere. One tries to explain the substance of a process; the other judges the explanation using ideas formed without participating in that process.</p>
+<p>You can tell a passenger in detail about the resistance of the steering wheel on a slippery road. But the true substance of that explanation will become accessible to them only when they themselves get behind the wheel.</p>
+<h3 id="творчество-и-его-имитация">Creativity and its imitation</h3>
+<p>In creativity, the difference between observation and participation is especially difficult to detect, since objective criteria of mastery do not always exist here.</p>
+<p>A person can master professional terminology, study art history, become familiar with the work of outstanding creators, and acquire a sufficiently convincing language for discussing creativity.</p>
+<p>But the ability to reason about creating something new does not yet mean the ability to create it.</p>
+<p>The creative process begins where a task appears whose solution is not known in advance. A person encounters the resistance of the material, the limitations of their own thinking, and the mismatch between intention and result.</p>
+<p>They must continually restructure their ideas of what they are doing. Sometimes the original idea disappears completely, giving way to another that arose directly in the course of work.</p>
+<p>The observer has access to the result of this activity. The creator also has access to the entire sequence of inner changes that made the result possible.</p>
+<p>This is precisely where creativity acquires a meaning that extends far beyond art.</p>
+<p>In creating something, a person simultaneously changes their own ability to create. The work may be unsuccessful, the experiment fruitless, and the idea mistaken. Yet even without external success, significant changes can take place within the person.</p>
+<p>The imitation of creativity works differently. It allows the outward signs of an already existing result to be reproduced without necessarily passing through the inner processes that once made that result possible.</p>
+<p>In this way, one can acquire form, style, language, and even public recognition while barely developing the ability to discover the unknown independently.</p>
+<h3 id="хаос-структура-и-участие">Chaos, structure, and participation</h3>
+<p>The story of the driver and passenger allows us to consider a more general model of development.</p>
+<p>The road represents a changing environment. Circumstances constantly arise within it that cannot be fully anticipated: weather, the movement of other cars, the condition of the surface, and unexpected obstacles.</p>
+<p>The car provides a particular structure for interacting with this environment. The steering wheel, pedals, engine, and brakes allow a person's decisions to be transformed into real actions.</p>
+<p>Yet the structure itself guarantees nothing. It is equally available to both travelers, but only one uses it directly to interact with what is happening.</p>
+<p>The driver enters a continuous sequence of actions and responses. Each decision changes the car's position, and the new position demands the next decision.</p>
+<p>In this sense, driving resembles an iterated game in which the participant gradually refines their own strategy through feedback.</p>
+<p>The passenger observes the results of this game, but their own strategy remains untested.</p>
+<p>The state of flow studied by Mihaly Csikszentmihalyi is connected with this too. Deep engagement arises when a person uses their abilities to solve a sufficiently difficult task. As skill develops, the difficulty of the activity needed to sustain interest changes as well.</p>
+<p>A person gradually begins interacting with levels of reality that were previously inaccessible to them.</p>
+<p>Chaos provides new circumstances. Structure makes it possible to work with them. Engagement turns interaction into development.</p>
+<p>Without the last element, even the most eventful life can change practically nothing within the person themselves.</p>
+<h3 id="с-кем-имеет-смысл-продолжать-путь">Who it makes sense to continue the journey with</h3>
+<p>In the modern world, it is extraordinarily easy to acquire a sense of participation in an enormous number of processes. Every day, one can follow scientific discoveries, political events, artistic experiments, and professional discussions.</p>
+<p>Never before has so much of other people's experience been available to a person.</p>
+<p>But at the same time, it has never been so easy to confuse access to other people's experience with acquiring one's own.</p>
+<p>Perhaps this is precisely why, when creating something truly new, it is so important to be surrounded by people who are themselves inside the process. People who can produce a result, discuss their own mistakes, reconsider decisions, and continue working even when no ready answer exists.</p>
+<p>In such company, the need to constantly prove one's competence falls away. It reveals itself naturally, directly in shared activity.</p>
+<p>And here a far more interesting criterion of development emerges than the number of years lived, books read, or events experienced.</p>
+<p>What can a person do today that they could not do yesterday? What limitations in their own thinking have they managed to discover? What new possibilities have they acquired through direct participation in life?</p>
+<p>The answers to these questions allow us to assess the substance of the changes that have occurred within a person, rather than the scale of their biography.</p>
+<p>For the greatest danger of a passenger's existence lies even beyond the absence of development. It lies in the possibility of living an extraordinarily eventful, interesting life full of impressions and never once discovering that almost all of this experience belonged to other people.</p>

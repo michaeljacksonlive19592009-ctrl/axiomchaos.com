@@ -1,0 +1,81 @@
+.star-document.star-gautama-buddha *{box-sizing:border-box}
+.star-document.star-gautama-buddha{scroll-behavior:smooth}
+.star-document.star-gautama-buddha{margin:0;background:#0b0a09;color:#ded4c2;font:22px/1.65 "EB Garamond",Georgia,serif}
+.star-document.star-gautama-buddha h1,.star-document.star-gautama-buddha h2,.star-document.star-gautama-buddha h3,.star-document.star-gautama-buddha .name,.star-document.star-gautama-buddha .title,.star-document.star-gautama-buddha .num,.star-document.star-gautama-buddha .big,.star-document.star-gautama-buddha .title-final{font-family:Romul,"Trajan Pro",Forum,Georgia,serif;font-weight:400}
+.star-document.star-gautama-buddha h1,.star-document.star-gautama-buddha h2,.star-document.star-gautama-buddha p{margin-top:0}
+.star-document.star-gautama-buddha a{color:#e4b76d}
+.star-document.star-gautama-buddha .hero{position:relative;max-width:1800px;margin:auto;text-align:center}
+.star-document.star-gautama-buddha .hero img{display:block;width:100%;height:auto}
+.star-document.star-gautama-buddha .hero:after{content:"";position:absolute;inset:auto 0 0;height:15%;background:linear-gradient(transparent,#0b0a09);pointer-events:none}
+.star-document.star-gautama-buddha .mast{position:relative;z-index:1;margin:-3vw auto 0;padding:0 5vw 5vw;text-align:center}
+.star-document.star-gautama-buddha .sanskrit{font-family:"Noto Serif Devanagari",serif;color:#e47723;font-size:clamp(65px,12vw,170px);line-height:1.15}
+.star-document.star-gautama-buddha .eyebrow,.star-document.star-gautama-buddha .author,.star-document.star-gautama-buddha .ref,.star-document.star-gautama-buddha .group,.star-document.star-gautama-buddha .role,.star-document.star-gautama-buddha .pali,.star-document.star-gautama-buddha .dates,.star-document.star-gautama-buddha .remember,.star-document.star-gautama-buddha .lbl{font-family:"EB Garamond",Georgia,serif;color:#c4a06d;letter-spacing:.07em}
+.star-document.star-gautama-buddha .eyebrow{font-size:15px;letter-spacing:.35em}
+.star-document.star-gautama-buddha h1{font-size:clamp(48px,9vw,130px);line-height:.95;letter-spacing:.04em;color:#e8c68a;margin:20px 0}
+.star-document.star-gautama-buddha .subtitle{font-style:italic;font-size:25px}
+.star-document.star-gautama-buddha .chapter{max-width:1180px;margin:auto;padding:70px 5vw;border-top:1px solid #493622;position:relative}
+.star-document.star-gautama-buddha .chapter:has(h2):before{content:attr(data-n);font-size:16px;color:#d37a38;letter-spacing:.2em;display:block;margin-bottom:20px}
+.star-document.star-gautama-buddha h2{font-size:clamp(34px,5vw,65px);line-height:1.05;color:#e4bc80;max-width:850px;margin-bottom:35px}
+.star-document.star-gautama-buddha p.lead{font-size:25px;max-width:850px}
+.star-document.star-gautama-buddha p{max-width:850px}
+.star-document.star-gautama-buddha .quote{text-align:center;margin:35px auto;max-width:850px}
+.star-document.star-gautama-buddha .quote p{font-style:italic;font-size:clamp(27px,4vw,44px);line-height:1.25;margin:0 auto 20px}
+.star-document.star-gautama-buddha .author,.star-document.star-gautama-buddha .ref{font-size:16px}
+.star-document.star-gautama-buddha .big-number{text-align:center;margin:65px auto 0}
+.star-document.star-gautama-buddha .num{color:#ec832e;font-size:70px;line-height:1}
+.star-document.star-gautama-buddha .lbl{font-size:18px}
+.star-document.star-gautama-buddha .table-scroll{overflow-x:auto}
+.star-document.star-gautama-buddha table{width:100%;border-collapse:collapse;font-size:19px;min-width:540px}
+.star-document.star-gautama-buddha td,.star-document.star-gautama-buddha th{text-align:left;vertical-align:top;padding:18px 15px;border-bottom:1px solid #382c20}
+.star-document.star-gautama-buddha th{color:#e8b56e;font-weight:400}
+.star-document.star-gautama-buddha td:first-child{color:#e7b77b;width:25%}
+.star-document.star-gautama-buddha .truths{display:grid;grid-template-columns:1fr 1fr;gap:40px 65px;margin:50px 0}
+.star-document.star-gautama-buddha .truth{border-top:1px solid #624425;padding-top:22px}
+.star-document.star-gautama-buddha .truth .num{float:left;margin-right:22px;font-size:55px}
+.star-document.star-gautama-buddha .title,.star-document.star-gautama-buddha .name{font-size:28px;color:#e9c38a;line-height:1.2;margin:8px 0 15px}
+.star-document.star-gautama-buddha .desc{font-size:21px}
+.star-document.star-gautama-buddha .path,.star-document.star-gautama-buddha .disciples{display:grid;grid-template-columns:1fr 1fr;gap:0 55px}
+.star-document.star-gautama-buddha .path-item,.star-document.star-gautama-buddha .disciple{padding:25px 0;border-top:1px solid #493622}
+.star-document.star-gautama-buddha .pali,.star-document.star-gautama-buddha .group,.star-document.star-gautama-buddha .role{font-size:16px}
+.star-document.star-gautama-buddha .facts,.star-document.star-gautama-buddha .impact{padding-left:25px}
+.star-document.star-gautama-buddha .facts li,.star-document.star-gautama-buddha .impact li{padding:15px 0;border-bottom:1px solid #382c20}
+.star-document.star-gautama-buddha b{color:#e8c38d;font-weight:500}
+.star-document.star-gautama-buddha .dhammapada{columns:2;column-gap:65px}
+.star-document.star-gautama-buddha .dhamma-item{break-inside:avoid;padding:25px 0;border-top:1px solid #493622}
+.star-document.star-gautama-buddha .verse{font-size:28px;font-style:italic;line-height:1.3;margin-bottom:15px}
+.star-document.star-gautama-buddha .regions{display:grid;grid-template-columns:1fr 1fr;gap:25px 55px}
+.star-document.star-gautama-buddha .regions h4{font-size:24px;color:#e4bc80;font-weight:400;margin:0}
+.star-document.star-gautama-buddha .regions ul{padding-left:22px}
+.star-document.star-gautama-buddha .star-block{text-align:center;margin:65px auto;max-width:850px}
+.star-document.star-gautama-buddha .big,.star-document.star-gautama-buddha .title-final{color:#e4bc80;font-size:clamp(30px,5vw,60px);line-height:1.2;margin-bottom:20px}
+.star-document.star-gautama-buddha .title-final,.star-document.star-gautama-buddha .remember,.star-document.star-gautama-buddha .dates{text-align:center}
+.star-document.star-gautama-buddha footer{text-align:center;padding:60px 20px;color:#c4a06d;border-top:1px solid #493622}
+.star-document.star-gautama-buddha .progress{position:fixed;top:0;left:0;height:2px;background:#e47723;z-index:10;width:0}
+.star-document.star-gautama-buddha .hero img{animation:appear 1.3s ease}
+@keyframes  appear{from{opacity:.4}to{opacity:1}}
+@media (max-width:650px){.star-document.star-gautama-buddha{font-size:20px}
+.star-document.star-gautama-buddha .chapter{padding:45px 6vw}
+.star-document.star-gautama-buddha .truths,.star-document.star-gautama-buddha .path,.star-document.star-gautama-buddha .disciples,.star-document.star-gautama-buddha .regions{grid-template-columns:1fr}
+.star-document.star-gautama-buddha .dhammapada{columns:1}
+.star-document.star-gautama-buddha .mast{margin:0}
+.star-document.star-gautama-buddha .hero img{min-height:310px;object-fit:cover}
+.star-document.star-gautama-buddha .desc{font-size:20px}}
+@media (prefers-reduced-motion:reduce){.star-document.star-gautama-buddha *{animation:none!important;scroll-behavior:auto!important}}
+.star-document.star-gautama-buddha,.star-document.star-gautama-buddha *{font-family:"EB Garamond","Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif !important;}
+.star-document.star-gautama-buddha h1,.star-document.star-gautama-buddha h2,.star-document.star-gautama-buddha h3,.star-document.star-gautama-buddha h4,.star-document.star-gautama-buddha .title,.star-document.star-gautama-buddha .name,.star-document.star-gautama-buddha .num,.star-document.star-gautama-buddha .big,.star-document.star-gautama-buddha .title-final{font-family:Forum,"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif !important;font-weight:400;}
+.star-document.star-gautama-buddha .sanskrit,.star-document.star-gautama-buddha .sanskrit *{font-family:"Noto Serif Devanagari","FreeSerif",serif !important;}
+.star-document.star-gautama-buddha .quote p,.star-document.star-gautama-buddha .verse,.star-document.star-gautama-buddha .subtitle,.star-document.star-gautama-buddha .pali{font-style:italic;}
+.star-document.star-gautama-buddha .eyebrow,.star-document.star-gautama-buddha .author,.star-document.star-gautama-buddha .ref,.star-document.star-gautama-buddha .group,.star-document.star-gautama-buddha .role,.star-document.star-gautama-buddha .lbl,.star-document.star-gautama-buddha .remember,.star-document.star-gautama-buddha .dates{font-size:18px;letter-spacing:.035em;}
+.star-document.star-gautama-buddha h1{letter-spacing:.015em;}
+.star-document.star-gautama-buddha h2{letter-spacing:.005em;}
+.star-document.star-gautama-buddha{background:#080706;}
+.star-document.star-gautama-buddha,.star-document.star-gautama-buddha *:not(.sanskrit){font-family: "EB Garamond", Georgia, "Times New Roman", serif !important;}
+.star-document.star-gautama-buddha h1,.star-document.star-gautama-buddha h2,.star-document.star-gautama-buddha h3,.star-document.star-gautama-buddha h4,.star-document.star-gautama-buddha .title,.star-document.star-gautama-buddha .name,.star-document.star-gautama-buddha .num,.star-document.star-gautama-buddha .big,.star-document.star-gautama-buddha .title-final{font-family: "Times New Roman", Georgia, serif !important; font-weight:400; }
+.star-document.star-gautama-buddha .sanskrit{font-family:"Noto Serif Devanagari",serif!important;}
+.star-document.star-gautama-buddha{position:relative;isolation:isolate;min-width:0;overflow-x:clip}
+.star-document.star-gautama-buddha nav{z-index:20}
+.star-document.star-gautama-buddha .rail{top:var(--site-header-height,80px);height:calc(100dvh - var(--site-header-height,80px))}
+
+.star-document.star-gautama-buddha :is(#progress,.progress,.line){top:var(--site-header-height,80px)}
+
+@media(prefers-reduced-motion:reduce){.star-document.star-gautama-buddha *{animation:none!important;transition:none!important}.star-document.star-gautama-buddha .company{transform:none!important}}

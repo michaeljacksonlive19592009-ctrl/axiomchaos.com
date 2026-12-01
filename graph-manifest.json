@@ -3,6 +3,7 @@
     {
       "demo": false,
       "id": "USA::Meta::Language",
+      "references": [],
       "relations": [
         {
           "evidence": "Core Freeze v1.1, пять объектов",
@@ -46,7 +47,216 @@
     },
     {
       "demo": false,
+      "id": "AXIOM::Article::eight-stages-of-creativity",
+      "references": [],
+      "relations": [],
+      "title": "8 ступеней творчества: где заканчиваются зрители и начинаются авторы",
+      "url": "/articles/eight-stages-of-creativity/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::STARS::MichaelJackson",
+      "references": [],
+      "relations": [],
+      "title": "Michael Jackson",
+      "url": "/stars/michael-jackson/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::STARS::alexander-pushkin",
+      "references": [],
+      "relations": [],
+      "title": "Александр Пушкин",
+      "url": "/stars/alexander-pushkin/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::STARS::albert-einstein",
+      "references": [],
+      "relations": [],
+      "title": "Альберт Эйнштейн",
+      "url": "/stars/albert-einstein/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::safety-without-cost",
+      "references": [],
+      "relations": [],
+      "title": "Безопасность без цены: как мы вырастили поколение, которое не едет",
+      "url": "/articles/safety-without-cost/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::eight-billion-drivers",
+      "references": [],
+      "relations": [],
+      "title": "Восемь миллиардов водителей, которые не умеют водить",
+      "url": "/articles/eight-billion-drivers/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::STARS::gautama-buddha",
+      "references": [],
+      "relations": [],
+      "title": "Гаутама Будда",
+      "url": "/stars/gautama-buddha/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::soul-as-compressed-skill",
+      "references": [],
+      "relations": [],
+      "title": "Душа — это не архив воспоминаний. Это сжатый навык всех прожитых циклов",
+      "url": "/articles/soul-as-compressed-skill/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::mozart-paid-earlier",
+      "references": [],
+      "relations": [],
+      "title": "Завидовать Моцарту бессмысленно. Он просто начал платить цену раньше тебя",
+      "url": "/articles/mozart-paid-earlier/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::STARS::elon-musk",
+      "references": [],
+      "relations": [],
+      "title": "Илон Маск",
+      "url": "/stars/elon-musk/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::publicity-and-understanding",
+      "references": [],
+      "relations": [],
+      "title": "Как медийность заменила понимание",
+      "url": "/articles/publicity-and-understanding/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::magic-at-eye-level",
+      "references": [],
+      "relations": [],
+      "title": "Магия на уровне глаз: как на самом деле продаёт упаковка и почему вы думаете, что выбираете сами",
+      "url": "/articles/magic-at-eye-level/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::locked-away",
+      "references": [],
+      "relations": [],
+      "title": "Мы изучаем один мир, но говорим о нём на разных языках",
+      "url": "/articles/locked-away/index.html"
+    },
+    {
+      "demo": false,
+      "id": "USA::Lecture::012",
+      "references": [],
+      "relations": [],
+      "title": "О творчестве, ошибках и наследовании опыта",
+      "url": "/lectures/012/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::michael-and-nirvana",
+      "references": [],
+      "relations": [],
+      "title": "Они заплатили цену, которую не может потянуть почти никто: как Майкл Джексон и Курт Кобейн стали теми, кем стали",
+      "url": "/articles/michael-and-nirvana/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::understanding-michael",
+      "references": [],
+      "relations": [],
+      "title": "Почему мир понял Майкла только когда его не стало",
+      "url": "/articles/understanding-michael/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::market-and-art",
+      "references": [],
+      "relations": [],
+      "title": "Почему рынок не понимает искусство: анатомия внешней оценки творчества",
+      "url": "/articles/market-and-art/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::STARS::prince",
+      "references": [],
+      "relations": [],
+      "title": "Принс",
+      "url": "/stars/prince/index.html"
+    },
+    {
+      "demo": false,
+      "id": "USA::Lecture::013",
+      "references": [],
+      "relations": [],
+      "title": "Пульсация",
+      "url": "/lectures/013/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::chance-and-causality",
+      "references": [],
+      "relations": [],
+      "title": "Случайности не случайны. И случайны тоже",
+      "url": "/articles/chance-and-causality/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::STARS::steve-jobs",
+      "references": [],
+      "relations": [],
+      "title": "Стив Джобс",
+      "url": "/stars/steve-jobs/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::confidence",
+      "references": [],
+      "relations": [],
+      "title": "Уверенность — симптом некомпетентности. Сомнение — симптом роста. Проверьте, на каком вы этапе",
+      "url": "/articles/confidence/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::one-world-many-languages",
+      "references": [],
+      "relations": [],
+      "title": "Учёные не понимают друг друга. Но язык, который их помирит, уже изобретён. Просто его надо принять как данность.",
+      "url": "/articles/one-world-many-languages/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::formal-model-of-creativity",
+      "references": [],
+      "relations": [],
+      "title": "Формальная модель творчества: как его перевести на язык математики",
+      "url": "/articles/formal-model-of-creativity/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::formula-of-creativity",
+      "references": [],
+      "relations": [],
+      "title": "Формула творчества: когда цена становится смыслом",
+      "url": "/articles/formula-of-creativity/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::economy-of-the-soul",
+      "references": [],
+      "relations": [],
+      "title": "Экономика Души: Почему Вселенная не хранит мусор, а ошибки — это единственная валюта вечности",
+      "url": "/articles/economy-of-the-soul/index.html"
+    },
+    {
+      "demo": false,
       "id": "USA::Article::import-780c7544bc755f58",
+      "references": [],
       "relations": [],
       "title": "Физика вращения галактик — контроль импорта",
       "url": "/articles/import-780c7544bc755f58/index.html"
@@ -54,6 +264,7 @@
     {
       "demo": false,
       "id": "USA::Article::topological-dnns",
+      "references": [],
       "relations": [],
       "title": "Топологическое измерение глубоких нейронных сетей с помощью персистентных гомологий",
       "url": "/articles/topological-dnns/index.html"
@@ -61,6 +272,7 @@
     {
       "demo": false,
       "id": "USA::Box::TasksABC",
+      "references": [],
       "relations": [],
       "title": "USA:: Box — Level I–II. Математическое ядро и мост к физике. Core Freeze v1.1 — прилагается",
       "url": "/documents/box-tasks-abc/index.html"
@@ -68,6 +280,7 @@
     {
       "demo": false,
       "id": "USA::Aggregator",
+      "references": [],
       "relations": [],
       "title": "USA::Aggregator",
       "url": "/documents/aggregator/index.html"
@@ -75,6 +288,7 @@
     {
       "demo": false,
       "id": "USA::Box::Level1",
+      "references": [],
       "relations": [],
       "title": "USA::Box",
       "url": "/documents/box-level-1/index.html"
@@ -82,6 +296,7 @@
     {
       "demo": false,
       "id": "USA::Box::Level2",
+      "references": [],
       "relations": [],
       "title": "USA::Box",
       "url": "/documents/box-level-2/index.html"
@@ -89,6 +304,7 @@
     {
       "demo": false,
       "id": "USA::Box",
+      "references": [],
       "relations": [],
       "title": "USA::Box",
       "url": "/documents/box/index.html"
@@ -96,6 +312,7 @@
     {
       "demo": false,
       "id": "USA::Cascade",
+      "references": [],
       "relations": [],
       "title": "USA::Cascade",
       "url": "/documents/cascade/index.html"
@@ -103,6 +320,7 @@
     {
       "demo": false,
       "id": "USA::Chaos",
+      "references": [],
       "relations": [],
       "title": "USA::Chaos",
       "url": "/documents/chaos/index.html"
@@ -110,6 +328,7 @@
     {
       "demo": false,
       "id": "USA::Details+",
+      "references": [],
       "relations": [],
       "title": "USA::Details+ Тонкости",
       "url": "/documents/details-plus/index.html"
@@ -117,20 +336,189 @@
     {
       "demo": false,
       "id": "USA::Galaxies",
+      "references": [],
       "relations": [],
       "title": "USA::Galaxies",
       "url": "/documents/galaxies/index.html"
     },
     {
       "demo": false,
+      "id": "USA::Theory::Old::models-3",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-5",
+          "page": "/ttx/premise-5"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-8",
+          "page": "/ttx/premise-8"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::models-1",
+          "page": "/ttx/models-1"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::models-2",
+          "page": "/ttx/models-2"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::models-4",
+          "page": "/ttx/models-4"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::manifest",
+          "page": "/ttx"
+        },
+        {
+          "basis": "glossary-term",
+          "id": "USA::Glossary",
+          "page": "/glossary"
+        }
+      ],
+      "relations": [],
+      "title": "Автопилот",
+      "url": "/ttx/models-3/index.html"
+    },
+    {
+      "demo": false,
       "id": "USA::Architect",
+      "references": [],
       "relations": [],
       "title": "Архитектор",
       "url": "/architect/index.html"
     },
     {
       "demo": false,
+      "id": "USA::Theory::Old::phil-3",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-1",
+          "page": "/ttx/phil-1"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-2",
+          "page": "/ttx/phil-2"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-3",
+          "page": "/ttx/premise-3"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::phil-4",
+          "page": "/ttx/phil-4"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::manifest",
+          "page": "/ttx"
+        },
+        {
+          "basis": "glossary-term",
+          "id": "USA::Glossary",
+          "page": "/glossary"
+        }
+      ],
+      "relations": [],
+      "title": "Бергсон",
+      "url": "/ttx/phil-3/index.html"
+    },
+    {
+      "demo": false,
+      "id": "USA::Theory::Old::phil-5",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-1",
+          "page": "/ttx/phil-1"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-2",
+          "page": "/ttx/phil-2"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-3",
+          "page": "/ttx/phil-3"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-4",
+          "page": "/ttx/phil-4"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-3",
+          "page": "/ttx/premise-3"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::phil-6",
+          "page": "/ttx/phil-6"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::manifest",
+          "page": "/ttx"
+        },
+        {
+          "basis": "glossary-term",
+          "id": "USA::Glossary",
+          "page": "/glossary"
+        }
+      ],
+      "relations": [],
+      "title": "Бердяев",
+      "url": "/ttx/phil-5/index.html"
+    },
+    {
+      "demo": false,
+      "id": "USA::Theory::Old::science-4",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-3",
+          "page": "/ttx/premise-3"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-4",
+          "page": "/ttx/premise-4"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::science-3",
+          "page": "/ttx/science-3"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::science-5",
+          "page": "/ttx/science-5"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::manifest",
+          "page": "/ttx"
+        }
+      ],
+      "relations": [],
+      "title": "Биология",
+      "url": "/ttx/science-4/index.html"
+    },
+    {
+      "demo": false,
       "id": "USA::Article::buddhism-cybernetic-driver",
+      "references": [],
       "relations": [],
       "title": "Будда как системный архитектор: как буддизм учит управлять процессором сознания",
       "url": "/articles/buddhism-cybernetic-driver/index.html"
@@ -138,27 +526,293 @@
     {
       "demo": false,
       "id": "USA::Article::letters-as-actions",
+      "references": [],
       "relations": [],
       "title": "Буквы как действия: как научить ребенка видеть структуру мира с детского сада",
       "url": "/articles/letters-as-actions/index.html"
     },
     {
       "demo": false,
+      "id": "USA::Theory::Old::models-1",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-3",
+          "page": "/ttx/premise-3"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-6",
+          "page": "/ttx/premise-6"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::phil-8",
+          "page": "/ttx/phil-8"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::models-2",
+          "page": "/ttx/models-2"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::manifest",
+          "page": "/ttx"
+        },
+        {
+          "basis": "glossary-term",
+          "id": "USA::Glossary",
+          "page": "/glossary"
+        }
+      ],
+      "relations": [],
+      "title": "Водитель и пассажир",
+      "url": "/ttx/models-1/index.html"
+    },
+    {
+      "demo": false,
+      "id": "USA::Theory::Old::phil-1",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-3",
+          "page": "/ttx/premise-3"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-4",
+          "page": "/ttx/premise-4"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::science-6",
+          "page": "/ttx/science-6"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::phil-2",
+          "page": "/ttx/phil-2"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::manifest",
+          "page": "/ttx"
+        }
+      ],
+      "relations": [],
+      "title": "Гераклит",
+      "url": "/ttx/phil-1/index.html"
+    },
+    {
+      "demo": false,
       "id": "USA::Glossary",
+      "references": [],
       "relations": [],
       "title": "ГЛОССАРИЙ",
       "url": "/glossary/index.html"
     },
     {
       "demo": false,
+      "id": "USA::Theory::Old::models-2",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-3",
+          "page": "/ttx/premise-3"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-4",
+          "page": "/ttx/premise-4"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::models-3",
+          "page": "/ttx/models-3"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::models-1",
+          "page": "/ttx/models-1"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::manifest",
+          "page": "/ttx"
+        },
+        {
+          "basis": "glossary-term",
+          "id": "USA::Glossary",
+          "page": "/glossary"
+        }
+      ],
+      "relations": [],
+      "title": "Двухколёсный и трёхколёсный велосипед",
+      "url": "/ttx/models-2/index.html"
+    },
+    {
+      "demo": false,
+      "id": "USA::Theory::Old::premise-8",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-3",
+          "page": "/ttx/premise-3"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-4",
+          "page": "/ttx/premise-4"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::models-1",
+          "page": "/ttx/models-1"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::models-2",
+          "page": "/ttx/models-2"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::premise-7",
+          "page": "/ttx/premise-7"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::science-1",
+          "page": "/ttx/science-1"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::manifest",
+          "page": "/ttx"
+        },
+        {
+          "basis": "glossary-term",
+          "id": "USA::Glossary",
+          "page": "/glossary"
+        }
+      ],
+      "relations": [],
+      "title": "Делай что хочешь. Неси ответственность",
+      "url": "/ttx/premise-8/index.html"
+    },
+    {
+      "demo": false,
+      "id": "USA::Theory::Old::phil-8",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-1",
+          "page": "/ttx/phil-1"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-2",
+          "page": "/ttx/phil-2"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-3",
+          "page": "/ttx/phil-3"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-4",
+          "page": "/ttx/phil-4"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-5",
+          "page": "/ttx/phil-5"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::phil-7",
+          "page": "/ttx/phil-7"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::models-1",
+          "page": "/ttx/models-1"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::manifest",
+          "page": "/ttx"
+        },
+        {
+          "basis": "glossary-term",
+          "id": "USA::Glossary",
+          "page": "/glossary"
+        }
+      ],
+      "relations": [],
+      "title": "Дзен-буддизм",
+      "url": "/ttx/phil-8/index.html"
+    },
+    {
+      "demo": false,
+      "id": null,
+      "references": [],
+      "relations": [],
+      "title": "Дизайн/Код",
+      "url": "/design-code/index.html"
+    },
+    {
+      "demo": false,
       "id": "USA::Article::talent-and-comfort",
+      "references": [],
       "relations": [],
       "title": "Закон гравитационной ямы: почему комфорт убивает талант",
       "url": "/articles/talent-and-comfort/index.html"
     },
     {
       "demo": false,
+      "id": "USA::Theory::Old::premise-2",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-3",
+          "page": "/ttx/premise-3"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-8",
+          "page": "/ttx/premise-8"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::models-7",
+          "page": "/ttx/models-7"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::premise-1",
+          "page": "/ttx/premise-1"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::manifest",
+          "page": "/ttx"
+        },
+        {
+          "basis": "glossary-term",
+          "id": "USA::Glossary",
+          "page": "/glossary"
+        }
+      ],
+      "relations": [],
+      "title": "Импульс или душа",
+      "url": "/ttx/premise-2/index.html"
+    },
+    {
+      "demo": false,
       "id": "USA::Article::cycle-into-conditions",
+      "references": [],
       "relations": [],
       "title": "Как цикл записывает себя в условия следующего цикла: универсальный механизм, который работает везде",
       "url": "/articles/cycle-into-conditions/index.html"
@@ -166,6 +820,7 @@
     {
       "demo": true,
       "id": "demo::reading-status",
+      "references": [],
       "relations": [
         {
           "evidence": "Демонстрация входящей связи; научное отношение не утверждается.",
@@ -179,7 +834,47 @@
     },
     {
       "demo": false,
+      "id": "USA::Theory::Old::science-6",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-1",
+          "page": "/ttx/premise-1"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-3",
+          "page": "/ttx/premise-3"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-4",
+          "page": "/ttx/premise-4"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::science-5",
+          "page": "/ttx/science-5"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::phil-1",
+          "page": "/ttx/phil-1"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::manifest",
+          "page": "/ttx"
+        }
+      ],
+      "relations": [],
+      "title": "Космология",
+      "url": "/ttx/science-6/index.html"
+    },
+    {
+      "demo": false,
       "id": "USA::Article::market-connections",
+      "references": [],
       "relations": [],
       "title": "Кризис — это не падение цены: как топология видит обвал рынка за дни до его начала",
       "url": "/articles/market-connections/index.html"
@@ -187,6 +882,7 @@
     {
       "demo": false,
       "id": "USA::Lecture::001",
+      "references": [],
       "relations": [],
       "title": "ЛЕКЦИЯ 001. КАК НАУЧИТЬСЯ ВИДЕТЬ ЦЕЛОЕ",
       "url": "/lectures/001/index.html"
@@ -194,6 +890,7 @@
     {
       "demo": false,
       "id": "USA::Lecture::002",
+      "references": [],
       "relations": [],
       "title": "ЛЕКЦИЯ 002. Действующее прошлое",
       "url": "/lectures/002/index.html"
@@ -201,6 +898,7 @@
     {
       "demo": false,
       "id": "USA::Lecture::003",
+      "references": [],
       "relations": [],
       "title": "ЛЕКЦИЯ 003. Незавершённое настоящее",
       "url": "/lectures/003/index.html"
@@ -208,6 +906,7 @@
     {
       "demo": false,
       "id": "USA::Lecture::004",
+      "references": [],
       "relations": [],
       "title": "ЛЕКЦИЯ 004. Исчезнувшая река",
       "url": "/lectures/004/index.html"
@@ -215,6 +914,7 @@
     {
       "demo": false,
       "id": "USA::Lecture::005",
+      "references": [],
       "relations": [],
       "title": "ЛЕКЦИЯ 005. До того, как возник вопрос",
       "url": "/lectures/005/index.html"
@@ -222,6 +922,7 @@
     {
       "demo": false,
       "id": "USA::Lecture::006",
+      "references": [],
       "relations": [],
       "title": "ЛЕКЦИЯ 006. Вечность без часов",
       "url": "/lectures/006/index.html"
@@ -229,6 +930,7 @@
     {
       "demo": false,
       "id": "USA::Lecture::007",
+      "references": [],
       "relations": [],
       "title": "ЛЕКЦИЯ 007. Словарь котый разворачивает вселенную",
       "url": "/lectures/007/index.html"
@@ -236,6 +938,7 @@
     {
       "demo": false,
       "id": "USA::Lecture::008",
+      "references": [],
       "relations": [],
       "title": "ЛЕКЦИЯ 008. Обращение к ученым",
       "url": "/lectures/008/index.html"
@@ -243,6 +946,7 @@
     {
       "demo": false,
       "id": "USA::Lecture::009",
+      "references": [],
       "relations": [],
       "title": "ЛЕКЦИЯ 009. ДУША, ИМПУЛЬС И СВОБОДА СОБСТВЕННОГО ПУТИ",
       "url": "/lectures/009/index.html"
@@ -250,6 +954,7 @@
     {
       "demo": false,
       "id": "USA::Lecture::010",
+      "references": [],
       "relations": [],
       "title": "ЛЕКЦИЯ 010.ДЕЛАЙ ЧТО ХОЧЕШЬ И НЕСИ ОТВЕТСТВЕННОСТЬ",
       "url": "/lectures/010/index.html"
@@ -257,6 +962,7 @@
     {
       "demo": false,
       "id": "USA::Lecture::011",
+      "references": [],
       "relations": [],
       "title": "ЛЕКЦИЯ 011.О ЛЮБВИ И КОГЕРЕНТНОСТИ",
       "url": "/lectures/011/index.html"
@@ -264,20 +970,250 @@
     {
       "demo": false,
       "id": "USA::Article::pseudo-childhood",
+      "references": [],
       "relations": [],
       "title": "Ловушка «псевдодетскости»: почему чрезмерная защита детей разрушает фундамент их будущего",
       "url": "/articles/pseudo-childhood/index.html"
     },
     {
       "demo": false,
+      "id": "USA::Theory::Old::premise-5",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-2",
+          "page": "/ttx/phil-2"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-7",
+          "page": "/ttx/phil-7"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-8",
+          "page": "/ttx/premise-8"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::premise-4",
+          "page": "/ttx/premise-4"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::premise-6",
+          "page": "/ttx/premise-6"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::manifest",
+          "page": "/ttx"
+        },
+        {
+          "basis": "glossary-term",
+          "id": "USA::Glossary",
+          "page": "/glossary"
+        }
+      ],
+      "relations": [],
+      "title": "Ложь и правда",
+      "url": "/ttx/premise-5/index.html"
+    },
+    {
+      "demo": false,
+      "id": "USA::Theory::Old::love",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-3",
+          "page": "/ttx/premise-3"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-4",
+          "page": "/ttx/premise-4"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::models-7",
+          "page": "/ttx/models-7"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::glossary",
+          "page": "/ttx/glossary"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::manifest",
+          "page": "/ttx"
+        },
+        {
+          "basis": "glossary-term",
+          "id": "USA::Glossary",
+          "page": "/glossary"
+        }
+      ],
+      "relations": [],
+      "title": "Любовь",
+      "url": "/ttx/love/index.html"
+    },
+    {
+      "demo": false,
       "id": "USA::Manifest::FourDots",
+      "references": [],
       "relations": [],
       "title": "Манифест :: четырёхточия",
       "url": "/articles/manifest-four-dots/index.html"
     },
     {
       "demo": false,
+      "id": "USA::Theory::Old::science-1",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-3",
+          "page": "/ttx/premise-3"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-4",
+          "page": "/ttx/premise-4"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::premise-8",
+          "page": "/ttx/premise-8"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::science-2",
+          "page": "/ttx/science-2"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::manifest",
+          "page": "/ttx"
+        },
+        {
+          "basis": "glossary-term",
+          "id": "USA::Glossary",
+          "page": "/glossary"
+        }
+      ],
+      "relations": [],
+      "title": "Математика хаоса",
+      "url": "/ttx/science-1/index.html"
+    },
+    {
+      "demo": false,
+      "id": "USA::Theory::Old::framework",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-3",
+          "page": "/ttx/premise-3"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-4",
+          "page": "/ttx/premise-4"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::manifest",
+          "page": "/ttx"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::premise-1",
+          "page": "/ttx/premise-1"
+        },
+        {
+          "basis": "glossary-term",
+          "id": "USA::Glossary",
+          "page": "/glossary"
+        }
+      ],
+      "relations": [],
+      "title": "Методологическая позиция",
+      "url": "/ttx/framework/index.html"
+    },
+    {
+      "demo": false,
+      "id": "USA::Theory::Old::models-7",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-2",
+          "page": "/ttx/premise-2"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::models-4",
+          "page": "/ttx/models-4"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::glossary",
+          "page": "/ttx/glossary"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::manifest",
+          "page": "/ttx"
+        },
+        {
+          "basis": "glossary-term",
+          "id": "USA::Glossary",
+          "page": "/glossary"
+        }
+      ],
+      "relations": [],
+      "title": "Моцарт и предпосылки прошлых циклов",
+      "url": "/ttx/models-7/index.html"
+    },
+    {
+      "demo": false,
+      "id": "USA::Theory::Old::phil-2",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-1",
+          "page": "/ttx/phil-1"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-3",
+          "page": "/ttx/premise-3"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::phil-3",
+          "page": "/ttx/phil-3"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::manifest",
+          "page": "/ttx"
+        }
+      ],
+      "relations": [],
+      "title": "Ницше",
+      "url": "/ttx/phil-2/index.html"
+    },
+    {
+      "demo": false,
+      "id": null,
+      "references": [],
+      "relations": [],
+      "title": "О редакции",
+      "url": "/editorial/index.html"
+    },
+    {
+      "demo": false,
       "id": "USA::Article::absolute-coherence",
+      "references": [],
       "relations": [],
       "title": "Оператор абсолютной когерентности: как математика описывает просветление и почему Нирвана — это не мистика",
       "url": "/articles/absolute-coherence/index.html"
@@ -285,6 +1221,7 @@
     {
       "demo": false,
       "id": "USA::Article::hinduism-topological-limit",
+      "references": [],
       "relations": [],
       "title": "Ошибка индуизма: почему вечная душа — это топологический тупик, а карма — не приговор",
       "url": "/articles/hinduism-topological-limit/index.html"
@@ -292,6 +1229,7 @@
     {
       "demo": false,
       "id": "USA::Article::turnip-threshold",
+      "references": [],
       "relations": [],
       "title": "Почему «Репка» — это модель порогового перехода, и как сказка учит структуре",
       "url": "/articles/turnip-threshold/index.html"
@@ -299,6 +1237,7 @@
     {
       "demo": false,
       "id": "USA::Article::ai-black-box",
+      "references": [],
       "relations": [],
       "title": "Почему ИИ — это черный ящик и как топология вскрывает его изнутри",
       "url": "/articles/ai-black-box/index.html"
@@ -306,6 +1245,7 @@
     {
       "demo": false,
       "id": "USA::Article::sleep-past-future",
+      "references": [],
       "relations": [],
       "title": "Почему сон сжимает прошлое и расширяет будущее: механика пустоты и полноты",
       "url": "/articles/sleep-past-future/index.html"
@@ -313,6 +1253,7 @@
     {
       "demo": false,
       "id": "USA::Article::combinatorial-explosion",
+      "references": [],
       "relations": [],
       "title": "Проблемы человечества в ИИ: почему мы уперлись в линейность, а решение лежит в топологии",
       "url": "/articles/combinatorial-explosion/index.html"
@@ -320,6 +1261,7 @@
     {
       "demo": true,
       "id": "demo::validation",
+      "references": [],
       "relations": [
         {
           "evidence": "Только демонстрация навигации между документами.",
@@ -333,28 +1275,146 @@
     },
     {
       "demo": false,
+      "id": "USA::Theory::Old::premise-7",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-2",
+          "page": "/ttx/phil-2"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-6",
+          "page": "/ttx/phil-6"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-7",
+          "page": "/ttx/phil-7"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-8",
+          "page": "/ttx/phil-8"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-8",
+          "page": "/ttx/premise-8"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::premise-6",
+          "page": "/ttx/premise-6"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::manifest",
+          "page": "/ttx"
+        }
+      ],
+      "relations": [],
+      "title": "Путь как процесс",
+      "url": "/ttx/premise-7/index.html"
+    },
+    {
+      "demo": false,
       "id": "USA::Article::subject-risk-method-language",
+      "references": [],
       "relations": [],
       "title": "Риск предмета и язык способа: как не убить сказку, обучая структуре",
       "url": "/articles/subject-risk-method-language/index.html"
     },
     {
       "demo": false,
-      "id": "USA::Article::birth-of-cosmology",
+      "id": "USA::Theory::Old::phil-6",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-1",
+          "page": "/ttx/phil-1"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-2",
+          "page": "/ttx/phil-2"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-3",
+          "page": "/ttx/phil-3"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-4",
+          "page": "/ttx/phil-4"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-5",
+          "page": "/ttx/phil-5"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::phil-7",
+          "page": "/ttx/phil-7"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::manifest",
+          "page": "/ttx"
+        }
+      ],
       "relations": [],
-      "title": "Рождение космологии. Начало",
-      "url": "/articles/birth-of-cosmology/index.html"
+      "title": "Сартр",
+      "url": "/ttx/phil-6/index.html"
     },
     {
       "demo": false,
       "id": "USA::Article::creator-audit",
+      "references": [],
       "relations": [],
       "title": "Семь параметров, которые отличают Мастера от генератора картинок",
       "url": "/articles/creator-audit/index.html"
     },
     {
       "demo": false,
+      "id": "USA::Theory::Old::science-2",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-3",
+          "page": "/ttx/premise-3"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::science-1",
+          "page": "/ttx/science-1"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::science-3",
+          "page": "/ttx/science-3"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::manifest",
+          "page": "/ttx"
+        },
+        {
+          "basis": "glossary-term",
+          "id": "USA::Glossary",
+          "page": "/glossary"
+        }
+      ],
+      "relations": [],
+      "title": "Синергетика. Хакен",
+      "url": "/ttx/science-2/index.html"
+    },
+    {
+      "demo": false,
       "id": "USA::Article::meaning-before-numbers",
+      "references": [],
       "relations": [],
       "title": "Сначала математика, потом цифры: как «Репка» учит ребенка структурному мышлению раньше, чем он научится считать",
       "url": "/articles/meaning-before-numbers/index.html"
@@ -362,6 +1422,7 @@
     {
       "demo": false,
       "id": "USA::Article::sleep-and-galaxies",
+      "references": [],
       "relations": [],
       "title": "Сон и галактики: общий оператор превращения истории в условия будущего",
       "url": "/articles/sleep-and-galaxies/index.html"
@@ -369,13 +1430,176 @@
     {
       "demo": false,
       "id": "USA::Article::sleep-accounting",
+      "references": [],
       "relations": [],
       "title": "Сон как бухгалтерия души: почему утром ты уже не тот, кто заснул",
       "url": "/articles/sleep-accounting/index.html"
     },
     {
+      "demo": false,
+      "id": "USA::Theory::Old::premise-4",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-3",
+          "page": "/ttx/premise-3"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::premise-5",
+          "page": "/ttx/premise-5"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::manifest",
+          "page": "/ttx"
+        },
+        {
+          "basis": "glossary-term",
+          "id": "USA::Glossary",
+          "page": "/glossary"
+        }
+      ],
+      "relations": [],
+      "title": "Структура как взаимодействие",
+      "url": "/ttx/premise-4/index.html"
+    },
+    {
+      "demo": false,
+      "id": "USA::Theory::Old::premise-6",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-7",
+          "page": "/ttx/phil-7"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-4",
+          "page": "/ttx/premise-4"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::premise-5",
+          "page": "/ttx/premise-5"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::premise-7",
+          "page": "/ttx/premise-7"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::manifest",
+          "page": "/ttx"
+        },
+        {
+          "basis": "glossary-term",
+          "id": "USA::Glossary",
+          "page": "/glossary"
+        }
+      ],
+      "relations": [],
+      "title": "Творчество как вовлечённость",
+      "url": "/ttx/premise-6/index.html"
+    },
+    {
+      "demo": false,
+      "id": "USA::Theory::Old::science-3",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-3",
+          "page": "/ttx/premise-3"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-4",
+          "page": "/ttx/premise-4"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::science-2",
+          "page": "/ttx/science-2"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::science-4",
+          "page": "/ttx/science-4"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::manifest",
+          "page": "/ttx"
+        },
+        {
+          "basis": "glossary-term",
+          "id": "USA::Glossary",
+          "page": "/glossary"
+        }
+      ],
+      "relations": [],
+      "title": "Теория игр",
+      "url": "/ttx/science-3/index.html"
+    },
+    {
+      "demo": false,
+      "id": "USA::Theory::Old::glossary",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-2",
+          "page": "/ttx/premise-2"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-3",
+          "page": "/ttx/premise-3"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-4",
+          "page": "/ttx/premise-4"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-8",
+          "page": "/ttx/premise-8"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::models-2",
+          "page": "/ttx/models-2"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::models-7",
+          "page": "/ttx/models-7"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::love",
+          "page": "/ttx/love"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::manifest",
+          "page": "/ttx"
+        },
+        {
+          "basis": "glossary-term",
+          "id": "USA::Glossary",
+          "page": "/glossary"
+        }
+      ],
+      "relations": [],
+      "title": "Термины и определения",
+      "url": "/ttx/glossary/index.html"
+    },
+    {
       "demo": true,
       "id": "demo::demo-archive",
+      "references": [],
       "relations": [
         {
           "evidence": "Только проверка интерфейса связей.",
@@ -390,6 +1614,7 @@
     {
       "demo": true,
       "id": "demo::demo-source",
+      "references": [],
       "relations": [
         {
           "evidence": "Только проверка интерфейса связей.",
@@ -404,6 +1629,7 @@
     {
       "demo": true,
       "id": "demo::demo-model",
+      "references": [],
       "relations": [
         {
           "evidence": "Только проверка интерфейса связей.",
@@ -418,6 +1644,7 @@
     {
       "demo": true,
       "id": "demo::demo-limits",
+      "references": [],
       "relations": [
         {
           "evidence": "Только проверка интерфейса связей.",
@@ -432,6 +1659,7 @@
     {
       "demo": false,
       "id": "USA::Article::topology-instead-of-statistics",
+      "references": [],
       "relations": [],
       "title": "Топология вместо статистики: почему точные цифры оказались бесполезны там, где решается судьба",
       "url": "/articles/topology-instead-of-statistics/index.html"
@@ -439,6 +1667,7 @@
     {
       "demo": false,
       "id": "USA::Article::soul-topology",
+      "references": [],
       "relations": [],
       "title": "Топология души: как работает перерождение, почему Шанти Дэви помнила прошлую жизнь и что такое Нирвана",
       "url": "/articles/soul-topology/index.html"
@@ -446,20 +1675,277 @@
     {
       "demo": false,
       "id": "USA::Article::three-levels-of-action",
+      "references": [],
       "relations": [],
       "title": "Три уровня действия: сделал, вернулся с обратной связью, выстроил отношения",
       "url": "/articles/three-levels-of-action/index.html"
     },
     {
       "demo": false,
+      "id": "USA::Theory::Old::phil-4",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-1",
+          "page": "/ttx/phil-1"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-2",
+          "page": "/ttx/phil-2"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-3",
+          "page": "/ttx/phil-3"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-3",
+          "page": "/ttx/premise-3"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::phil-5",
+          "page": "/ttx/phil-5"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::manifest",
+          "page": "/ttx"
+        }
+      ],
+      "relations": [],
+      "title": "Уайтхед",
+      "url": "/ttx/phil-4/index.html"
+    },
+    {
+      "demo": false,
+      "id": "USA::Theory::Old::science-5",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-3",
+          "page": "/ttx/premise-3"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::science-4",
+          "page": "/ttx/science-4"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::science-6",
+          "page": "/ttx/science-6"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::manifest",
+          "page": "/ttx"
+        },
+        {
+          "basis": "glossary-term",
+          "id": "USA::Glossary",
+          "page": "/glossary"
+        }
+      ],
+      "relations": [],
+      "title": "Физиология",
+      "url": "/ttx/science-5/index.html"
+    },
+    {
+      "demo": false,
       "id": "USA::Article::talent-leveling",
+      "references": [],
       "relations": [],
       "title": "Формула нивелирования талантов: почему комфорт убивает гениальность и как стресс создает титанов",
       "url": "/articles/talent-leveling/index.html"
     },
     {
       "demo": false,
+      "id": "USA::Theory::Old::models-4",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-3",
+          "page": "/ttx/premise-3"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::models-2",
+          "page": "/ttx/models-2"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::models-3",
+          "page": "/ttx/models-3"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::models-7",
+          "page": "/ttx/models-7"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::manifest",
+          "page": "/ttx"
+        },
+        {
+          "basis": "glossary-term",
+          "id": "USA::Glossary",
+          "page": "/glossary"
+        }
+      ],
+      "relations": [],
+      "title": "Фотон и флуктуации солнца",
+      "url": "/ttx/models-4/index.html"
+    },
+    {
+      "demo": false,
+      "id": "USA::Theory::Old::phil-7",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-1",
+          "page": "/ttx/phil-1"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-2",
+          "page": "/ttx/phil-2"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-3",
+          "page": "/ttx/phil-3"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-4",
+          "page": "/ttx/phil-4"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-5",
+          "page": "/ttx/phil-5"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::phil-6",
+          "page": "/ttx/phil-6"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::phil-8",
+          "page": "/ttx/phil-8"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::manifest",
+          "page": "/ttx"
+        },
+        {
+          "basis": "glossary-term",
+          "id": "USA::Glossary",
+          "page": "/glossary"
+        }
+      ],
+      "relations": [],
+      "title": "Франкл",
+      "url": "/ttx/phil-7/index.html"
+    },
+    {
+      "demo": false,
+      "id": "USA::Theory::Old::premise-3",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-4",
+          "page": "/ttx/premise-4"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-5",
+          "page": "/ttx/premise-5"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-8",
+          "page": "/ttx/premise-8"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::premise-2",
+          "page": "/ttx/premise-2"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::manifest",
+          "page": "/ttx"
+        },
+        {
+          "basis": "glossary-term",
+          "id": "USA::Glossary",
+          "page": "/glossary"
+        }
+      ],
+      "relations": [],
+      "title": "Хаос как фундамент",
+      "url": "/ttx/premise-3/index.html"
+    },
+    {
+      "demo": false,
+      "id": "USA::Theory::Old::premise-1",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-1",
+          "page": "/ttx/phil-1"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::phil-2",
+          "page": "/ttx/phil-2"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-2",
+          "page": "/ttx/premise-2"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-3",
+          "page": "/ttx/premise-3"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-4",
+          "page": "/ttx/premise-4"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::framework",
+          "page": "/ttx/framework"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::manifest",
+          "page": "/ttx"
+        },
+        {
+          "basis": "glossary-term",
+          "id": "USA::Glossary",
+          "page": "/glossary"
+        }
+      ],
+      "relations": [],
+      "title": "Циклическая вселенная",
+      "url": "/ttx/premise-1/index.html"
+    },
+    {
+      "demo": false,
       "id": "USA::Article::digital-memory-crystal",
+      "references": [],
       "relations": [],
       "title": "Цифровое бессмертие или кристалл памяти: к чему приведет накопление мертвых траекторий",
       "url": "/articles/digital-memory-crystal/index.html"
@@ -467,9 +1953,49 @@
     {
       "demo": false,
       "id": "USA::Article::limits-of-axiomatics",
+      "references": [],
       "relations": [],
       "title": "Что не укладывается в аксиоматику: смысл, ценность и другой человек",
       "url": "/articles/limits-of-axiomatics/index.html"
+    },
+    {
+      "demo": false,
+      "id": "USA::Theory::Old::manifest",
+      "references": [
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-3",
+          "page": "/ttx/premise-3"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-4",
+          "page": "/ttx/premise-4"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-5",
+          "page": "/ttx/premise-5"
+        },
+        {
+          "basis": "text-mention",
+          "id": "USA::Theory::Old::premise-8",
+          "page": "/ttx/premise-8"
+        },
+        {
+          "basis": "navigation",
+          "id": "USA::Theory::Old::framework",
+          "page": "/ttx/framework"
+        },
+        {
+          "basis": "glossary-term",
+          "id": "USA::Glossary",
+          "page": "/glossary"
+        }
+      ],
+      "relations": [],
+      "title": "Теория творческого хаоса",
+      "url": "/ttx/index.html"
     }
   ],
   "prototype": "USA-003",

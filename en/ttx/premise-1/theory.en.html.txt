@@ -1,0 +1,23 @@
+<div class="content-inner">
+
+<h2 id="theory-section-01">The cyclical universe</h2>
+
+<div class="marker">Our starting point</div>
+<p>We started from the idea that the universe can be described as a cyclical system in which phases of expansion and contraction alternate. We do not claim to know the mechanism of transition between these phases, and we do not insist on any particular <a class="glossary-link" href="/glossary/index.html#cycle" hreflang="ru">cycle</a> length. Our assumption is that such a transition is possible and that it can be described as a “reset”: a state in which the current structure disappears, but the possibility of reproducing it remains.</p>
+
+<div class="marker">What we assumed</div>
+<p>We then assumed that within this cyclical structure there is a minimal discrete unit that we call an “impulse” or “soul.” We give it two properties: the ability to persist through a reset and the ability to accumulate changes from cycle to cycle. This assumption allows us to connect the idea of immortality with the idea of growth.</p>
+
+<div class="marker">What this is based on</div>
+<p>We draw on several traditions. In cosmology, on the conformal cyclic cosmology of <a href="https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D0%BD%D1%80%D0%BE%D1%83%D0%B7,_%D0%A0%D0%BE%D0%B4%D0%B6%D0%B5%D1%80" target="_blank">Roger Penrose</a>, in which the universe passes through an infinite sequence of epochs. In philosophy, on <a href="https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D1%86%D1%88%D0%B5,_%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85" target="_blank">Friedrich Nietzsche</a>’s idea of eternal recurrence, in which every moment repeats infinitely. In the Eastern tradition, on the Buddhist teaching of the wheel of samsara, in which birth and death alternate as long as ignorance remains. And on the idea of cyclicality in <a href="https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D1%80%D0%B0%D0%BA%D0%BB%D0%B8%D1%82" target="_blank">Heraclitus</a>, for whom the world is born from fire and returns to fire.</p>
+
+<div class="marker">How we tested it</div>
+<p>We did not test this physically, because we do not have access to experiments on this scale. We tested it logically. We asked: if a system is linear, can it be stable? The answer: no, because it has an end, and an end is death. If a system is cyclical, can it be stable? The answer: yes, because it returns, resets, and begins again. Creativity then becomes the mechanism that enables this transition. It connects the end to the beginning. It turns a reset into a branching point rather than a final death.</p>
+
+<div class="marker">Limits</div>
+<p>We recognize that these assumptions are open to criticism. We do not claim to know exactly how the transition between cycles occurs. We do not claim that the impulse or soul exists physically. We claim only that this framework allows us to connect the idea of immortality with the idea of growth, and that it gives creativity an ontological status. If the framework works, it is useful. If not, we are prepared to revise it.</p>
+
+<div class="marker">What this provides</div>
+<p>This gives us a foundation for the rest of the theory. Because if the universe is cyclical, creativity is not simply a way of creating something new, but a way of continuing to exist. Everything else then falls into place: chaos as the foundation, structure as a way of interacting, falsehood as a variable, truth as a constant, freedom and responsibility. Because all of these are mechanisms of the same process. The process of returning. The process of resetting. The process of rebirth.</p>
+
+</div>

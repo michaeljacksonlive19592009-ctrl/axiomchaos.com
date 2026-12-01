@@ -1,0 +1,17 @@
+/* AXIOM experimental design. All dimensions are CSS pixels, calibrated at 1440. */
+@font-face{font-family:'AXIOM Gotham';src:url('../fonts/axiom/GothamPro-Bold.ttf') format('truetype');font-style:normal;font-weight:700;font-display:swap}
+@font-face{font-family:'AXIOM Inter';src:url('../fonts/axiom/Inter.ttf') format('truetype');font-style:normal;font-weight:100 900;font-display:swap}
+@font-face{font-family:'AXIOM Corbel';src:url('../fonts/axiom/Corbel.ttf') format('truetype');font-style:normal;font-weight:400;font-display:swap}
+:root{
+ --axiom-green:#4EAA56;--axiom-blue:#6699FF;--axiom-peach:#E2B089;--axiom-cyan:#48C1F1;
+ --axiom-lime:#B3CA39;--axiom-purple:#CD7DD5;--axiom-orange:#FF6600;--axiom-pink:#FF99CC;
+ --paper:#fff;--ink:#000;--muted:#777;--line:#e5e5e5;--light:#f5f5f5;
+ --ui-sans:'Open Sans',Arial,sans-serif;--axiom-display:'AXIOM Gotham','Open Sans',sans-serif;
+ --axiom-interface:'AXIOM Inter','Open Sans',sans-serif;--axiom-category:'AXIOM Corbel','Open Sans',sans-serif;
+ --serif:'Times New Roman','Liberation Serif',serif;--sans:var(--ui-sans);
+ --axiom-header-width:1440px;--axiom-content-width:1440px;--axiom-gutter:72px;
+ --axiom-rail:174px;--axiom-entry-gap:36px;--axiom-entry-title:33.333px;--axiom-entry-index:78.813px;
+ --axiom-article-title:44.163px;--axiom-article-body:16px;--axiom-article-heading:25.258px;
+ --axiom-card-title:21.25px;--axiom-card-large-title:27.083px;--axiom-card-small-title:17.917px;
+ --axiom-card-shadow:0 10px 32px rgba(0,0,0,.095);--axiom-radius:14px;
+}

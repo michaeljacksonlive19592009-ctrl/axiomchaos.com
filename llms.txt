@@ -1,0 +1,47 @@
+# AXIOM / CHAOS
+
+> Author research, scientific documents, lectures and an accessible Theory of Creative Chaos archive. Statements retain their author-provided research status.
+
+## Main sections
+- [Science](https://axiomchaos.com/science/)
+- [Creativity](https://axiomchaos.com/creativity/)
+- [For scientists](https://axiomchaos.com/meta/)
+- [Lectures](https://axiomchaos.com/lectures/)
+- [Glossary](https://axiomchaos.com/glossary/)
+- [STARS](https://axiomchaos.com/stars/)
+
+## Theory of Creative Chaos
+- [A new vision of creativity as the core of the universe](https://axiomchaos.com/ttx/)
+- [On the theory as a framework for describing all processes](https://axiomchaos.com/ttx/framework/)
+- [1. Premise 1](https://axiomchaos.com/ttx/premise-1/)
+- [2. Impulse or soul](https://axiomchaos.com/ttx/premise-2/)
+- [3. Premise 3](https://axiomchaos.com/ttx/premise-3/)
+- [4. Premise 4](https://axiomchaos.com/ttx/premise-4/)
+- [5. Falsehood as a variable and truth as a constant](https://axiomchaos.com/ttx/premise-5/)
+- [6. Premise 6](https://axiomchaos.com/ttx/premise-6/)
+- [7. Premise 7](https://axiomchaos.com/ttx/premise-7/)
+- [8. Do what you want and take responsibility for it](https://axiomchaos.com/ttx/premise-8/)
+- [1. The Mathematics of Chaos. Theories Supporting Our Position](https://axiomchaos.com/ttx/science-1/)
+- [2. Science 2](https://axiomchaos.com/ttx/science-2/)
+- [3. Science 3](https://axiomchaos.com/ttx/science-3/)
+- [4. Science 4](https://axiomchaos.com/ttx/science-4/)
+- [5. Science 5](https://axiomchaos.com/ttx/science-5/)
+- [6. Science 6](https://axiomchaos.com/ttx/science-6/)
+- [1. Philosophy 1](https://axiomchaos.com/ttx/phil-1/)
+- [2. Philosophy 2](https://axiomchaos.com/ttx/phil-2/)
+- [3. Philosophy 3](https://axiomchaos.com/ttx/phil-3/)
+- [4. Philosophy 4](https://axiomchaos.com/ttx/phil-4/)
+- [5. Philosophy 5](https://axiomchaos.com/ttx/phil-5/)
+- [6. Philosophy 6](https://axiomchaos.com/ttx/phil-6/)
+- [7. Philosophy 7](https://axiomchaos.com/ttx/phil-7/)
+- [8. Philosophy 8](https://axiomchaos.com/ttx/phil-8/)
+- [1. Driver and passenger](https://axiomchaos.com/ttx/models-1/)
+- [2. Two-wheeled and three-wheeled bicycles](https://axiomchaos.com/ttx/models-2/)
+- [3. Autopilot](https://axiomchaos.com/ttx/models-3/)
+- [4. The photon and the Sun’s fluctuations](https://axiomchaos.com/ttx/models-4/)
+- [5. Mozart and the prerequisites of past cycles](https://axiomchaos.com/ttx/models-7/)
+
+## Machine-readable indexes
+- [Sitemap](https://axiomchaos.com/sitemap.xml)
+- [Document graph](https://axiomchaos.com/graph-manifest.json)
+- [English document graph](https://axiomchaos.com/en/graph-manifest.json)

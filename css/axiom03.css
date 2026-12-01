@@ -1,0 +1,33 @@
+/* AXIOM 03: bounded corrections to the accepted design. */
+:root{--membership-size:13.25px}
+.membership-line,.membership-line>a,.membership-line>span{font:400 var(--membership-size)/1.6 var(--axiom-category)!important;letter-spacing:.025em}
+/* Shared prepage controls: +1pt, original 7px chevron / 21px cross. */
+.usa-entry{--entry-control-height:31px;--entry-control-line:#d2d2d2}
+.usa-entry .xp-control{box-sizing:border-box;border:1px solid var(--entry-control-line);border-radius:3px;box-shadow:0 1px 3px #00000008;padding:4px 9px;min-height:var(--entry-control-height);background:#fff;font:calc(7px + 1pt)/1.4 var(--axiom-interface);letter-spacing:2px;gap:8px}
+.usa-entry .xp-intro-minimize{border:1px solid var(--entry-control-line);padding:4px 9px!important}
+.usa-entry .xp-intro-top{grid-template-columns:minmax(0,1fr) max-content max-content}
+.usa-entry .xp-intro-top .xp-control{height:var(--entry-control-height);margin-top:7px;align-self:start}
+.usa-entry .xp-intro-top .xp-marker{top:7px;height:var(--entry-control-height);margin:0;display:flex;align-items:center}
+.usa-entry .xp-cross{font-size:21px;line-height:1}.usa-entry .xp-chevron{width:7px;height:7px}
+.usa-entry .xp-control:is(:hover,:focus-visible){border-color:var(--entry-control-line);box-shadow:0 2px 5px #00000010}
+.usa-entry .xp-control[aria-disabled=true]{opacity:1;color:#777;border-color:var(--entry-control-line);cursor:default}
+/* The article image must remain in normal flow; otherwise the auto-ratio wrapper collapses to zero. */
+.material-hero .publication-image>img{position:static;inset:auto;display:block;width:100%;height:auto;object-fit:contain}
+/* Three-column catalogue hover only. Games/lectures/document catalogue cards keep their own black hover. */
+.collection-cards .publication-card:is(:hover,:focus-within){background:#edf3ff;background:color-mix(in srgb,var(--collection-accent,var(--page-accent,#6699ff)) 12%,white);color:#000}
+.collection-cards .publication-card:is(:hover,:focus-within) h3{color:#000}
+.editorial-tabs [role=tablist]{align-items:flex-end}.editorial-tabs [role=tab]{text-align:right;white-space:nowrap;max-width:none;flex:0 0 auto}.editorial-tabs .editorial-panels{min-width:0}
+.editor-bio{grid-template-rows:auto auto;row-gap:24px;align-items:start}.editor-bio .editor-bio-title{grid-column:1/-1;grid-row:1;margin:0}.editor-bio .editor-portrait{grid-column:1;grid-row:2;align-self:start;margin:0;height:auto}.editor-bio .editor-bio-copy{grid-column:2;grid-row:2;align-self:start;color:#000}.editor-bio-copy>p:first-child{margin-top:0}
+.axiom-footer .footer-brand-links>a:not(.axiom-brand){font:12.2px/1.5 var(--axiom-interface);letter-spacing:.035em}
+.visual-design-code .eyes-line{color:#858585;letter-spacing:.95em;gap:26px}.design-secondary>p{padding-top:38px}.variant-logos{display:block}.variant-logos img.original-variants{position:static;width:100%;height:auto;display:block}.design-shirt .shirt{width:100%;height:auto;aspect-ratio:1000/1114;object-fit:contain}
+/* Real portrait files replace the old page-sized image atlas. All panels share one box. */
+.stars-grid .stars-profile{display:grid;grid-template-columns:27.5% minmax(0,1fr);aspect-ratio:273/160;min-height:0;overflow:hidden;line-height:normal;align-items:stretch;box-sizing:border-box}
+.stars-grid .stars-profile-portrait{position:relative;inset:auto;width:100%;height:100%;aspect-ratio:auto;display:block;grid-column:1;grid-row:1;overflow:hidden}
+.stars-grid .stars-profile-portrait img{position:absolute;inset:0!important;width:100%!important;height:100%;max-width:100%;object-fit:cover;display:block}
+.stars-grid .stars-profile-info{grid-column:2;grid-row:1;margin:0;width:100%;height:100%;min-height:0;box-sizing:border-box;overflow:hidden}
+.stars-grid .stars-profile:after{inset:0;height:100%;box-sizing:border-box}.stars-profile-info .stars-profile-name{line-height:1.12}
+.glossary-section .glossary-term-index a:is(:hover,:focus-visible){color:#000;text-decoration:underline;text-decoration-color:#000;text-underline-offset:3px}
+.glossary-link{color:inherit;text-decoration:underline;text-decoration-color:#bbb;text-underline-offset:3px}.glossary-link:hover{text-decoration-color:currentColor}
+@media(max-width:1300px){.axiom-footer .footer-brand-links>a:not(.axiom-brand){font-size:11.5px}}
+@media(max-width:720px){.usa-entry .xp-intro-top .xp-control{margin-top:0}.usa-entry .xp-intro-top{grid-template-columns:1fr auto}.usa-entry .xp-intro-top .xp-marker{top:0;height:auto;display:block}.editorial-tabs [role=tablist]{align-items:center;justify-content:flex-start}.editorial-tabs [role=tab]{text-align:left;white-space:normal}.editor-bio{display:grid;grid-template-columns:1fr}.editor-bio .editor-bio-title{grid-column:1;grid-row:1}.editor-bio .editor-portrait{grid-column:1;grid-row:2}.editor-bio .editor-bio-copy{grid-column:1;grid-row:3}.axiom-footer .footer-brand-links>a:not(.axiom-brand){font-size:12px}.design-secondary>p{padding-top:0}.visual-design-code .eyes-line{font-size:10px;letter-spacing:.6em;gap:15px}}
+.native-math{overflow-x:auto;max-width:100%;padding:16px 0;text-align:center}.native-math math{font-family:'STIX Two Math',math;font-size:1.15em}

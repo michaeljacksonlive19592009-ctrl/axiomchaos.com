@@ -1,37 +1,156 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
-		<title>Document corpus on USA.site</title>
-		<link>https://example.invalid/en/articles/</link>
-		<description>Recent content in Document corpus on USA.site</description>
+		<title>Document corpus on AXIOM CHAOS</title>
+		<link>https://axiomchaos.com/en/articles/</link>
+		<description>Recent content in Document corpus on AXIOM CHAOS</description>
 		<generator>Hugo</generator>
 		<language>en</language>
 		
 		
 		
 		
-			<lastBuildDate>Thu, 12 Nov 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
-			<atom:link href="https://example.invalid/en/articles/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://axiomchaos.com/en/articles/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>8 Stages of Creativity: Where Spectators End and Authors Begin</title>
+				<link>https://axiomchaos.com/en/articles/eight-stages-of-creativity/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/articles/eight-stages-of-creativity/</guid>
+				<description>&lt;p&gt;We are used to dividing the world into two categories: “creative people” and “ordinary people.” We imagine that talent is something you either have or do not have, like eye color. But if we look closely at how people come to creativity at all, it becomes clear that talent has nothing to do with it. What matters is the stage at which a person stopped and became afraid to go further.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>A Formal Model of Creativity: How to Translate It into the Language of Mathematics</title>
+				<link>https://axiomchaos.com/en/articles/formal-model-of-creativity/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/articles/formal-model-of-creativity/</guid>
+				<description>&lt;p&gt;Why do some events vanish from memory without a trace, while others change the entire course of life? Why does a person sometimes return to the same problem for years, and then unexpectedly stop encountering it? What do love, creativity, and the sense of time have in common?&lt;/p&gt;&#xA;&lt;p&gt;These questions may be connected far more closely than they seem.&lt;/p&gt;&#xA;&lt;p&gt;The proposed concept rests on a mathematical model in which each of these phenomena has its own notation, properties, and dependencies. Chaos is denoted by H, structure by T, creativity by C, and engagement by E. Behind them stand formulas, operators, and conditions for transitions from one state to another. However, let us leave the mathematics outside this article and discuss its substance in ordinary language. After all, enjoying music does not require knowing the mathematics of sound. The model itself is not yet a proven theory, but it allows different aspects of human life to be connected within a single concept.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Chance Events Are Not Random. And They Are Random Too</title>
+				<link>https://axiomchaos.com/en/articles/chance-and-causality/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/articles/chance-and-causality/</guid>
+				<description>&lt;p&gt;One of the peculiarities of human life is that entirely different events sometimes lead to the same results. The people, circumstances, and setting change, but the story seems to repeat itself. At another time, some insignificant chance occurrence changes everything, and the old scenario never arises again.&lt;/p&gt;&#xA;&lt;p&gt;Why does this happen? Perhaps because chance and regularity exist simultaneously, but concern different aspects of the same process.&lt;/p&gt;&#xA;&lt;h3 id=&#34;почему-некоторые-истории-повторяются&#34;&gt;Why some stories repeat themselves&lt;/h3&gt;&#xA;&lt;p&gt;In a certain sense, life resembles an education system, only without a timetable, textbooks, or clear criteria for moving to the next level.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Confidence Is a Symptom of Incompetence. Doubt Is a Symptom of Growth. Check Which Stage You Are At</title>
+				<link>https://axiomchaos.com/en/articles/confidence/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/articles/confidence/</guid>
+				<description>&lt;p&gt;Two people set off on a journey in the same car. Ahead lie several thousand kilometers of unfamiliar roads, mountain passes, overnight drives, rain, and dangerous bends. One sits behind the wheel; the other is in the passenger seat.&lt;/p&gt;&#xA;&lt;p&gt;They left at the same time, spent the same amount of time on the road, and saw the same places. Even their memories of the journey largely overlap. Yet on arrival, a significant difference emerges between them: one has learned something they could not do before, while the other has simply been somewhere they had never been.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Eight billion drivers who cannot drive</title>
+				<link>https://axiomchaos.com/en/articles/eight-billion-drivers/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/articles/eight-billion-drivers/</guid>
+				<description>&lt;p&gt;Imagine the world five hundred years from now, when all cars have autopilots so advanced that people no longer need to think about how to drive. To make a journey, all you need to do is get into a car, specify a destination and wait to arrive. Yet for some reason an old rule has survived: the driver must keep their hands on the wheel so that they can take over if the automation switches off.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>How Publicity Replaced Understanding</title>
+				<link>https://axiomchaos.com/en/articles/publicity-and-understanding/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/articles/publicity-and-understanding/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;Art has not died, but we have gradually lost the ability to distinguish a work from the project built around it. Today, artistic expression and its promotion are so closely intertwined that even the artist does not always understand where one ends and the other begins.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;слепая-зона&#34;&gt;The Blind Spot&lt;/h2&gt;&#xA;&lt;p&gt;Imagine a painting worth a million dollars hanging in front of you. You know the artist’s name, have read about their exhibitions, and have heard enthusiastic reviews from critics. Now imagine encountering the same painting at a small exhibition by an unknown artist. How much would your perception change?&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Magic at Eye Level: How Packaging Really Sells and Why You Think You Choose for Yourself</title>
+				<link>https://axiomchaos.com/en/articles/magic-at-eye-level/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/articles/magic-at-eye-level/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;Why a buyer chooses your product&lt;/strong&gt; &lt;strong&gt;seconds before looking at the price, and how I learned to manage this process.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;I am an art director. And if you think my job is drawing pretty pictures in Illustrator and arguing with clients about fonts, I have news for you. My job is managing your unconscious. And in a place where there is no room for advertising, where nobody is persuading you or showing you videos. That place is the supermarket shelf.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Safety Without a Price: How We Raised a Generation That Cannot Ride</title>
+				<link>https://axiomchaos.com/en/articles/safety-without-cost/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/articles/safety-without-cost/</guid>
+				<description>&lt;p&gt;When a child first gets on a tricycle, what a bicycle actually exists for—movement—becomes available almost immediately. The child can pedal, turn the handlebars, choose a direction, and enjoy the ride without thinking about balance at all. The bicycle’s design has already solved that problem for them.&lt;/p&gt;&#xA;&lt;p&gt;Things work differently with a two-wheeled bicycle. Between wanting to ride and actually riding, a rather unpleasant interval appears, filled with failed attempts, loss of balance, frustration, and the need to start again. Sometimes it takes days, sometimes weeks, before a person discovers an ability in themselves that they did not have until very recently. And explaining to someone else exactly how they learned to balance often proves much harder than demonstrating the skill itself.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Scientists do not understand one another. But the language that will reconcile them has already been invented. It simply needs to be accepted as a given.</title>
+				<link>https://axiomchaos.com/en/articles/one-world-many-languages/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/articles/one-world-many-languages/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;Genre:&lt;/strong&gt; popular science · &lt;strong&gt;Reading time:&lt;/strong&gt; 5 minutes&lt;/p&gt;&#xA;&lt;p&gt;In 2026, neuroscientist Vera Tolchennikova described on the OSNOVA podcast how her paper on measuring chaos in human behaviour was produced:&lt;/p&gt;&#xA;&lt;p&gt;“We gathered neuroscientists, physicists and mathematicians in one room. Literally locked them in. Then they argued with one another… Those were such happy moments, when we disagreed and came up with those very metrics. Chaos of what are we measuring?”&lt;/p&gt;&#xA;&lt;p&gt;Read the question again: &lt;strong&gt;“Chaos of what are we measuring?”&lt;/strong&gt; Not “what should we discover”, not “which hypothesis should we test”. Before the science could move forward, three specialists had to agree on words. And that took months.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>The Economy of the Soul: Why the Universe Does Not Store Junk, and Mistakes Are the Only Currency of Eternity</title>
+				<link>https://axiomchaos.com/en/articles/economy-of-the-soul/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/articles/economy-of-the-soul/</guid>
+				<description>&lt;p&gt;We are used to thinking of our memory and our experience as an enormous warehouse. We carry the burden of the past, accumulating grievances, memories, and scattered knowledge. It seems to us that this backpack only grows heavier with each passing year.&lt;/p&gt;&#xA;&lt;p&gt;But if we look at the workings of the Universe and the human psyche as a single mathematical system, a paradox emerges. If we live forever, passing from one cycle to another, the body of data we must accumulate should become so enormous that it simply crushes the system.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>The formula of creativity: when cost becomes meaning</title>
+				<link>https://axiomchaos.com/en/articles/formula-of-creativity/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/articles/formula-of-creativity/</guid>
+				<description>&lt;p&gt;We are used to calling everything made by hand or born in the mind creativity. A child’s drawing, a craft made from pine cones, an adult ceramics course, a novel in a drawer. But if we look more closely, an abyss separates these things. And that abyss is measured by the &lt;strong&gt;cost of involvement&lt;/strong&gt;, rather than talent.&lt;/p&gt;&#xA;&lt;p&gt;A simple gradation underlies our understanding. A child who has only just begun to speak is already performing an act of enormous involvement — relative to their small world. But when they simply colour in a ready-made bird or make something from modelling clay, they are not creating. They are &lt;strong&gt;testing the material&lt;/strong&gt;, lowering the threshold of entry, afraid to make something new. This is no act of creation; it is the acquisition of skill and the first feedback.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>The Soul Is Not an Archive of Memories. It Is the Compressed Skill of All Lived Cycles</title>
+				<link>https://axiomchaos.com/en/articles/soul-as-compressed-skill/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/articles/soul-as-compressed-skill/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;Infinite memory is not necessarily a treasure. It can become an obstacle to development. And the process of freeing oneself from excess information has a very real physical price, measured in joules.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Before turning to the central idea of this article, I would like to agree on the meaning of one word. In what follows, I will use the term “impulse” to mean what humanity has spent millennia trying to comprehend through the concept of the soul.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>There Is No Point Envying Mozart. He Simply Started Paying the Price Before You Did</title>
+				<link>https://axiomchaos.com/en/articles/mozart-paid-earlier/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/articles/mozart-paid-earlier/</guid>
+				<description>&lt;p&gt;When we learn that Mozart began composing music at five, it is hard to shake the feeling that we are looking at a phenomenon that ordinary human experience cannot explain. It seems incredible that, in such a short time, a child could acquire abilities that take an adult decades to develop. This gives rise to the familiar idea of a gift as something a person receives at birth without making any effort.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>They Paid a Price Almost No One Can Afford: How Michael Jackson and Kurt Cobain Became Who They Were</title>
+				<link>https://axiomchaos.com/en/articles/michael-and-nirvana/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/articles/michael-and-nirvana/</guid>
+				<description>&lt;p&gt;When we look at people who changed the history of music, it is easy to explain their success through exceptional talent. It is far harder to imagine how much time, energy, and personal freedom stood behind what now seems to us a natural expression of genius. After all, the audience encounters the result, while the artist lives the entire journey toward it.&lt;/p&gt;&#xA;&lt;p&gt;At the heart of my model of creativity lies the idea of a transition from chaos to structure. For something new to emerge from a multitude of possibilities, a person must invest a certain amount of energy in the process. In life, this energy is expressed through involvement, and its price consists of time, effort, decisions made, and opportunities that have to be given up.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>We study one world but speak about it in different languages</title>
+				<link>https://axiomchaos.com/en/articles/locked-away/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/articles/locked-away/</guid>
+				<description>&lt;h2 id=&#34;за-закрытой-дверью&#34;&gt;Behind a locked door&lt;/h2&gt;&#xA;&lt;p&gt;In November 2026, neuroscientist Vera Tolchennikova told a story on the OSNOVA podcast that, in my view, deserves particular attention. To conduct an experiment, neuroscientists, physicists and mathematicians were gathered in a room. In her words, they were literally locked in. They argued, disagreed with one another and tried to find a way to measure the chaotic nature of human behaviour. It is precisely these moments of disagreement that she remembers as some of the happiest in her scientific work.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Why the market does not understand art: the anatomy of external evaluation of creativity</title>
+				<link>https://axiomchaos.com/en/articles/market-and-art/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/articles/market-and-art/</guid>
+				<description>&lt;p&gt;We are used to measuring success by views, likes and sales. So much so that we have gradually stopped distinguishing popularity from talent. If a painting does not sell, the artist must not be good enough. If a musician does not fill stadiums, their music must be of no use to anyone. But how fair is this logic?&lt;/p&gt;&#xA;&lt;p&gt;In 1890, Van Gogh sold The Red Vineyard for 400 francs. Today, collectors are prepared to pay hundreds of millions of dollars for this artist’s works. The most interesting thing about this story is that the paintings have stayed the same. What changed was the society looking at them.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Why the World Understood Michael Only After He Was Gone</title>
+				<link>https://axiomchaos.com/en/articles/understanding-michael/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/articles/understanding-michael/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;This is an article about why a genius is not understood during their lifetime—and why death removes the interference behind which they were hidden.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Recognized and Not Understood&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Let us begin with a strange fact that is usually overlooked.&lt;/p&gt;&#xA;&lt;p&gt;Michael Jackson was recognized from the very beginning. Not as a rising star—as a phenomenon. At eleven, his group topped the American charts. By twenty-five, “Thriller” had become the bestselling album in history, and that record remains unbeaten. He filled stadiums, appeared on prime-time television, and worked with all the biggest brands, the queen, and presidents. He had more fame than anyone of his era.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>The physics of galactic rotation — import control</title>
-				<link>https://example.invalid/en/articles/import-780c7544bc755f58/</link>
+				<link>https://axiomchaos.com/en/articles/import-780c7544bc755f58/</link>
 				<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/articles/import-780c7544bc755f58/</guid>
+				<guid>https://axiomchaos.com/en/articles/import-780c7544bc755f58/</guid>
 				<description>&lt;p&gt;This control material checks how the physics of galactic rotation is presented in the bilingual build. The values below are provided only to verify the format.&lt;/p&gt;&#xA;&lt;h2 id=&#34;проверка-записи&#34;&gt;Notation check&lt;/h2&gt;&lt;p&gt;Linear velocity is denoted by &lt;span class=&#34;katex&#34;&gt;&lt;math xmlns=&#34;http://www.w3.org/1998/Math/MathML&#34;&gt;&lt;semantics&gt;&lt;mrow&gt;&lt;mi&gt;v&lt;/mi&gt;&lt;/mrow&gt;&lt;annotation encoding=&#34;application/x-tex&#34;&gt;v&lt;/annotation&gt;&lt;/semantics&gt;&lt;/math&gt;&lt;/span&gt;. For the instructional example, use the equation&lt;/p&gt;&#xA;&lt;span class=&#34;katex&#34;&gt;&lt;math xmlns=&#34;http://www.w3.org/1998/Math/MathML&#34; display=&#34;block&#34;&gt;&lt;semantics&gt;&lt;mrow&gt;&lt;msup&gt;&lt;mi&gt;v&lt;/mi&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;/msup&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mi&gt;G&lt;/mi&gt;&lt;mi&gt;M&lt;/mi&gt;&lt;mi mathvariant=&#34;normal&#34;&gt;/&lt;/mi&gt;&lt;mi&gt;r&lt;/mi&gt;&lt;mi mathvariant=&#34;normal&#34;&gt;.&lt;/mi&gt;&lt;/mrow&gt;&lt;annotation encoding=&#34;application/x-tex&#34;&gt;v^{2} = GM/r.&lt;/annotation&gt;&lt;/semantics&gt;&lt;/math&gt;&lt;/span&gt;&lt;h2 id=&#34;проверка-таблицы&#34;&gt;Table check&lt;/h2&gt;&lt;div class=&#34;table-scroll&#34; role=&#34;region&#34; aria-label=&#34;Таблица исследования&#34; tabindex=&#34;0&#34;&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Quantity&lt;/th&gt;&lt;th&gt;Symbol&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;Velocity&lt;/td&gt;&lt;td&gt;&lt;span class=&#34;katex&#34;&gt;&lt;math xmlns=&#34;http://www.w3.org/1998/Math/MathML&#34;&gt;&lt;semantics&gt;&lt;mrow&gt;&lt;mi&gt;v&lt;/mi&gt;&lt;/mrow&gt;&lt;annotation encoding=&#34;application/x-tex&#34;&gt;v&lt;/annotation&gt;&lt;/semantics&gt;&lt;/math&gt;&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Radius&lt;/td&gt;&lt;td&gt;&lt;span class=&#34;katex&#34;&gt;&lt;math xmlns=&#34;http://www.w3.org/1998/Math/MathML&#34;&gt;&lt;semantics&gt;&lt;mrow&gt;&lt;mi&gt;r&lt;/mi&gt;&lt;/mrow&gt;&lt;annotation encoding=&#34;application/x-tex&#34;&gt;r&lt;/annotation&gt;&lt;/semantics&gt;&lt;/math&gt;&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;&lt;h2 id=&#34;порядок-проверки&#34;&gt;Verification procedure&lt;/h2&gt;&lt;ol&gt;&#xA;&lt;li&gt;Compare the formulas in both versions.&lt;/li&gt;&#xA;&lt;li&gt;Open the &lt;a href=&#34;https://gohugo.io/&#34;&gt;Hugo documentation&lt;/a&gt;.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Check the single photograph.&lt;/li&gt;&#xA;&lt;li&gt;Check the link to the translation.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
 			</item>
 			<item>
 				<title>The law of the gravity well: why comfort kills talent</title>
-				<link>https://example.invalid/en/articles/talent-and-comfort/</link>
+				<link>https://axiomchaos.com/en/articles/talent-and-comfort/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/articles/talent-and-comfort/</guid>
+				<guid>https://axiomchaos.com/en/articles/talent-and-comfort/</guid>
 				<description>&lt;p&gt;We tend to think that if parents achieve a great deal, their children will automatically inherit their success. Life often shows the opposite: children of rich and famous parents often remain in the shadows, while people from poor families become titans of industry. The USA system explains this through rigorous physics, the laws of topology and energy balance, rather than mysticism.&lt;/p&gt;&#xA;&lt;h2 id=&#34;inheritance-is-a-map-not-a-route&#34;&gt;Inheritance is a map, not a route&lt;/h2&gt;&lt;p&gt;Successful parents create around their family what we call a Channel or a “gravity well.” They have laid out a path and accumulated experience and knowledge. The child is born into protected conditions rather than a vacuum, with substantial starting resources: access to money, education, and connections. It is like being given a map to a vein of gold. But the map is not gold. This is where the main law comes in, the &lt;strong&gt;law of finitude&lt;/strong&gt;, or the limited nature of resources.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>What falls outside axiomatics: meaning, value, and the other person</title>
-				<link>https://example.invalid/en/articles/limits-of-axiomatics/</link>
+				<link>https://axiomchaos.com/en/articles/limits-of-axiomatics/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.invalid/en/articles/limits-of-axiomatics/</guid>
+				<guid>https://axiomchaos.com/en/articles/limits-of-axiomatics/</guid>
 				<description>&lt;p&gt;The USA system describes action through rigorous mechanisms: a state, a transition, the extraction of structure, a rule change, and an observation. These five objects suffice to describe any action as a process. But three things do not fit this scheme.&lt;/p&gt;&#xA;&lt;p&gt;Meaning, value, and the other person. This does not mean the system is wrong. It means the system has a boundary, and it is important to understand where that boundary lies. This article examines what remains outside axiomatics and why this is a property of the system rather than a flaw.&lt;/p&gt;</description>
 			</item>
 	</channel>

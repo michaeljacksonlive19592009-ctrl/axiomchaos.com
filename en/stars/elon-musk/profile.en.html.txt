@@ -1,0 +1,296 @@
+<canvas id="starfield"></canvas>
+<div class="nebula"></div>
+
+<div class="wrap">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="orbit-system">
+      <div class="orbit"></div>
+      <div class="orbit o2"></div>
+      <div class="orbit o3"></div>
+      <div class="orbit o4"></div>
+      <div class="orbit-core">
+        <div class="emblem">EM</div>
+      </div>
+    </div>
+    <div class="kicker">AXIOM · CHAOS · ARCHITECT</div>
+    <h1>Elon Musk</h1>
+    <div class="subtitle"><span class="typed" id="typed"></span></div>
+    <div class="stars-row"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+    <div class="years">1971 <span class="dash"></span> —</div>
+  </section>
+
+  <!-- QUOTE -->
+  <section class="quote reveal">
+    <span class="mark">“</span>
+    <p>When something is important enough, you do it even if the odds are not in your favour.</p>
+    <div class="author">— Elon Musk</div>
+  </section>
+
+  <!-- BIG NUMBER -->
+  <div class="big-number reveal">
+    <div class="num" data-target="400">$<span class="counter">0</span>B</div>
+    <div class="lbl">peak wealth · the richest person in history by the nominal value of assets</div>
+  </div>
+
+  <!-- COMPANIES -->
+  <h2 class="reveal">The empire</h2>
+  <p class="lead reveal">
+    Five companies, each of which redefined its industry. Five different fronts in one war —
+    for the electrification of the planet, for a multistage approach to space, for the neural synthesis of consciousness, for underground mobility,
+    for global internet from orbit.
+  </p>
+  <div class="companies">
+    <div class="company reveal">
+      <div class="year">2002</div>
+      <div class="name">SpaceX</div>
+      <div class="desc">A private space company. The first in history to land an orbital rocket stage back on Earth. Starship is the most powerful rocket ever built by humans.</div>
+      <span class="tag">Space</span>
+    </div>
+    <div class="company reveal">
+      <div class="year">2003 / 2004</div>
+      <div class="name">Tesla</div>
+      <div class="desc">Electric vehicles that forced the entire automotive industry to restructure. Energy storage batteries, solar roofs, robotaxis. Market capitalisation exceeded $1 trillion.</div>
+      <span class="tag">Energy</span>
+    </div>
+    <div class="company reveal">
+      <div class="year">2016</div>
+      <div class="name">Neuralink</div>
+      <div class="desc">Implantable brain–computer interfaces. The first person with a chip in his brain learned to control a computer by thought. A symbiosis of biology and silicon.</div>
+      <span class="tag">Neurotech</span>
+    </div>
+    <div class="company reveal">
+      <div class="year">2016</div>
+      <div class="name">The Boring Company</div>
+      <div class="desc">Underground transport tunnels. The Vegas Convention Loop is the first commercial line. The goal is to eliminate traffic jams through the city's third dimension.</div>
+      <span class="tag">Infrastructure</span>
+    </div>
+    <div class="company reveal">
+      <div class="year">2022 / 2023</div>
+      <div class="name">xAI · X</div>
+      <div class="desc">The Grok model and the X platform (formerly Twitter). An attempt to build an alternative to closed AI labs — with open source code and direct integration into a social network.</div>
+      <span class="tag">AI · Media</span>
+    </div>
+    <div class="company reveal">
+      <div class="year">1999</div>
+      <div class="name">PayPal (X.com)</div>
+      <div class="desc">The first major company. Online payments that changed internet commerce. Sold to eBay for $1.5 billion. The launch pad for the entire empire that followed.</div>
+      <span class="tag">Fintech · exit</span>
+    </div>
+  </div>
+
+  <!-- ACHIEVEMENTS -->
+  <h2 class="reveal">Numbers that rewrote the rules</h2>
+  <div class="achievements">
+    <div class="ach reveal">
+      <div class="icon">🚀</div>
+      <div class="title">Falcon 9 landings</div>
+      <div class="value">400+</div>
+      <div class="text">successful first-stage landings. No other country or company in history had done this even once before 2015.</div>
+    </div>
+    <div class="ach reveal">
+      <div class="icon">🛰</div>
+      <div class="title">Starlink</div>
+      <div class="value">7 000+</div>
+      <div class="text">satellites in orbit. The largest constellation in human history. Internet where it had never existed before.</div>
+    </div>
+    <div class="ach reveal">
+      <div class="icon">⚡</div>
+      <div class="title">Tesla vehicles produced</div>
+      <div class="value">6 million+</div>
+      <div class="text">electric vehicles. The company that forced Volkswagen, GM, Toyota and everyone else to go electric.</div>
+    </div>
+    <div class="ach reveal">
+      <div class="icon">🧠</div>
+      <div class="title">Neural chips</div>
+      <div class="value">3</div>
+      <div class="text">people with N1 implants in their brains live normal lives. Paralysed people play chess and control a cursor by thought.</div>
+    </div>
+  </div>
+
+  <!-- TIMELINE -->
+  <h2 class="reveal">Timeline</h2>
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-year">1971</div>
+      <div class="tl-title">Pretoria, South Africa</div>
+      <div class="tl-desc">Born on 28 June. A boy who assembled his first computer based on a Commodore VIC-20 at 10 and learned to program.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">1995</div>
+      <div class="tl-title">Zip2</div>
+      <div class="tl-desc">His first company, founded with his brother Kimbal. An online directory for newspapers. Sold to Compaq for $307 million.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">1999</div>
+      <div class="tl-title">X.com → PayPal</div>
+      <div class="tl-desc">The online payment revolution. Merger with Confinity. Sold to eBay for $1.5 billion in 2002. Musk received $165 million — the empire's seed capital.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">2002</div>
+      <div class="tl-title">SpaceX founded</div>
+      <div class="tl-desc">Invested $100 million of his own money. The goal is to make humanity an interplanetary species. Three rockets in a row exploded. The company was on the brink of bankruptcy.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">2004</div>
+      <div class="tl-title">Investment in Tesla</div>
+      <div class="tl-desc">Invested $6.5 million in Martin Eberhard's startup and became chairman of the board. Later, CEO. Risked everything.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">2008</div>
+      <div class="tl-title">A year on the brink</div>
+      <div class="tl-desc">Tesla on the brink of collapse; SpaceX after three failures. The fourth Falcon 1 launch succeeds. A $1.6 billion NASA contract saves both companies.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">2015</div>
+      <div class="tl-title">First Falcon 9 landing</div>
+      <div class="tl-desc">On 21 December, a rocket's first stage returned vertically to Earth. What all the experts had called impossible became routine.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">2020</div>
+      <div class="tl-title">Crew Dragon · people on the ISS</div>
+      <div class="tl-desc">The first private spacecraft delivered astronauts to the ISS. NASA depends on someone else's rocket again — but this time it belongs to a private company.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">2021</div>
+      <div class="tl-title">Tesla — $1 trillion</div>
+      <div class="tl-desc">Market capitalisation exceeds $1 trillion. Musk is the richest person on the planet. The company is worth more than the next 9 carmakers combined.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">2022</div>
+      <div class="tl-title">Purchase of Twitter</div>
+      <div class="tl-desc">$44 billion for a social network. Renamed X. The beginning of its transformation into an 'everything app' following the WeChat model.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">2024</div>
+      <div class="tl-title">Starship · Mechazilla</div>
+      <div class="tl-desc">The 'chopsticks' tower caught the returning 120-tonne Starship stage in mid-air. Images that went around the world.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">2024</div>
+      <div class="tl-title">First neural implant</div>
+      <div class="tl-desc">Noland Arbaugh, paralysed since 2016, plays Civilization VIII and chess through thought alone. The N1 chip is the size of a coin.</div>
+    </div>
+  </div>
+
+  <!-- STAR BLOCK 1 -->
+  <div class="star-block reveal">
+    <div class="big">★ CHANGELING ★</div>
+    <div class="txt">
+      In 2023, <i>Time</i> magazine named Elon Musk <b>'Person of the Year'</b> for the second time —
+      the first person in history to receive the title twice. The first time was in 2021, for
+      having 'influenced the lives of people on Earth, and possibly beyond it, more than anyone else'.
+    </div>
+  </div>
+
+  <!-- GEOGRAPHY -->
+  <h2 class="reveal">Geography of influence</h2>
+  <p class="reveal">
+    Born in South Africa, he left for Canada at 17, then moved to the USA. Today his companies operate on every continent,
+    and Starlink satellites cover 100 countries.
+  </p>
+  <div class="regions">
+    <div class="region reveal">
+      <h4>Roots</h4>
+      <ul>
+        <li>South Africa (Pretoria)</li>
+        <li>Canada (Kingston, Toronto)</li>
+        <li>USA (Philadelphia, Pennsylvania)</li>
+      </ul>
+    </div>
+    <div class="region reveal">
+      <h4>Headquarters</h4>
+      <ul>
+        <li>California (Hawthorne, Palo Alto, Fremont)</li>
+        <li>Texas (Boca Chica, Austin)</li>
+        <li>Florida (Cape Canaveral)</li>
+        <li>Washington (Redmond)</li>
+      </ul>
+    </div>
+    <div class="region reveal">
+      <h4>SpaceX launches</h4>
+      <ul>
+        <li>California (Vandenberg)</li>
+        <li>Florida (Kennedy, CCSFS)</li>
+        <li>Texas (Starbase)</li>
+        <li>Marshall Islands (offshore platform)</li>
+      </ul>
+    </div>
+    <div class="region reveal">
+      <h4>Starlink · 100+ countries</h4>
+      <ul>
+        <li>USA, Canada, Australia</li>
+        <li>European Union, United Kingdom</li>
+        <li>Japan, New Zealand</li>
+        <li>Brazil, Philippines, Nigeria</li>
+        <li>Ukraine (military Starlink)</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- IMPACT -->
+  <h2 class="reveal">How he changed the world</h2>
+  <div class="impact-list">
+    <div class="impact-item reveal">
+      <div class="impact-num">01</div>
+      <div class="impact-body">
+        <b>He made rockets reusable.</b>
+        <p>Before Falcon 9, every rocket cost as much as a Boeing 747 and burned up in the atmosphere after a single launch.
+        Musk proved otherwise — and reduced the cost of putting a kilogram into orbit by a factor of 20.
+        This is not an engineering improvement. It is a change in the economics of space.</p>
+      </div>
+    </div>
+    <div class="impact-item reveal">
+      <div class="impact-num">02</div>
+      <div class="impact-body">
+        <b>He forced the automotive industry to go electric.</b>
+        <p>Volkswagen, General Motors, Toyota, Hyundai — all publicly announced a complete phase-out of internal combustion engines
+        after Tesla proved that an electric car could be faster, more beautiful and more desirable than a petrol car.
+        One person against a century-old industry.</p>
+      </div>
+    </div>
+    <div class="impact-item reveal">
+      <div class="impact-num">03</div>
+      <div class="impact-body">
+        <b>He delivered internet from orbit.</b>
+        <p>Starlink provides connectivity where it had never existed — in African villages, in Nepal's mountains, in trenches near Bakhmut.
+        7 000 satellites — the largest constellation in history. This is not a business model.
+        It is an infrastructure shift on a planetary scale.</p>
+      </div>
+    </div>
+    <div class="impact-item reveal">
+      <div class="impact-num">04</div>
+      <div class="impact-body">
+        <b>He connected the brain to a computer.</b>
+        <p>Neuralink is the first company whose implant enabled a paralysed person
+        to control the digital world by thought. This is not a medical device.
+        It is the first step towards a symbiosis of biology and silicon — what cyberpunk wrote about and Musk is building.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TITLE -->
+  <div class="title-final reveal">THE ARCHITECT OF TOMORROW</div>
+  <div class="remember reveal">We remember that time</div>
+  <div class="dates reveal">28.06.1971 —</div>
+
+  <!-- STAR BLOCK 2 -->
+  <div class="star-block reveal">
+    <div class="big">★ MISSION ★</div>
+    <div class="txt">
+      'I want to die on Mars. Just not on impact.' This phrase became the manifesto of an entire generation of engineers.
+      Musk does not build companies — he builds bridges between the present and what has yet to happen.
+      SpaceX exists for one purpose: to make humanity an interplanetary species.
+      Neuralink for another: to keep up with AI. Tesla for a third: to stop climate catastrophe.
+      Each of his companies is an answer to an existential risk. And each is an attempt to rewrite the ontology of the possible.
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <div class="brand">AXIOM · CHAOS · SITE</div>
+  <div>Elon Musk · 1971 — · MMXXVI</div>
+</footer>
+

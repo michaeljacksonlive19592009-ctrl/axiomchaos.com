@@ -1,15 +1,31 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
-		<title>Душа on USA.site</title>
-		<link>https://example.invalid/topics/soul/</link>
-		<description>Recent content in Душа on USA.site</description>
+		<title>Душа on AXIOM CHAOS</title>
+		<link>https://axiomchaos.com/topics/soul/</link>
+		<description>Recent content in Душа on AXIOM CHAOS</description>
 		<generator>Hugo</generator>
 		<language>ru</language>
 		
 		
 		
 		
-			<atom:link href="https://example.invalid/topics/soul/index.xml" rel="self" type="application/rss+xml" />
+			<lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://axiomchaos.com/topics/soul/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Душа — это не архив воспоминаний. Это сжатый навык всех прожитых циклов</title>
+				<link>https://axiomchaos.com/articles/soul-as-compressed-skill/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/articles/soul-as-compressed-skill/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;Бесконечная память — не обязательно сокровище. Она может стать препятствием для развития. И у процесса освобождения от избыточной информации есть вполне реальная физическая цена, измеряемая в джоулях.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Прежде чем перейти к основной мысли этой статьи, я хотел бы договориться о значении одного слова. В дальнейшем я буду использовать понятие «импульс», подразумевая под ним то, что на протяжении тысячелетий человек пытался осмыслить через понятие души.&lt;/p&gt;&#xA;&lt;p&gt;Причина такого выбора заключается не столько в различии самих понятий, сколько в культурном наследии, которое стоит за каждым из них. Слово «душа» настолько тесно связано с религиозными представлениями, что порой вызывает у человека определённую реакцию ещё до того, как он успевает познакомиться с самой мыслью. Понятие импульса позволяет на некоторое время отойти от этих ассоциаций и рассмотреть предполагаемый механизм наследования опыта.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Экономика Души: Почему Вселенная не хранит мусор, а ошибки — это единственная валюта вечности</title>
+				<link>https://axiomchaos.com/articles/economy-of-the-soul/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/articles/economy-of-the-soul/</guid>
+				<description>&lt;p&gt;Мы привыкли думать, что наша память и наш опыт — это огромный склад. Мы тащим на себе груз прошлого, копим обиды, воспоминания, разрозненные знания. Нам кажется, что с каждым годом этот рюкзак становится только тяжелее.&lt;/p&gt;&#xA;&lt;p&gt;Но если посмотреть на устройство Вселенной и человеческой психики как на единую математическую систему, возникает парадокс. Если мы живем бесконечно, переходя из цикла в цикл, то массив данных, который мы должны накопить, должен стать настолько огромным, что он просто раздавит систему.&lt;/p&gt;</description>
+			</item>
 	</channel>
 </rss>

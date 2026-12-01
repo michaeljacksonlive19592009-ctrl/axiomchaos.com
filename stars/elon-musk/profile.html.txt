@@ -1,0 +1,296 @@
+<canvas id="starfield"></canvas>
+<div class="nebula"></div>
+
+<div class="wrap">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="orbit-system">
+      <div class="orbit"></div>
+      <div class="orbit o2"></div>
+      <div class="orbit o3"></div>
+      <div class="orbit o4"></div>
+      <div class="orbit-core">
+        <div class="emblem">EM</div>
+      </div>
+    </div>
+    <div class="kicker">AXIOM · CHAOS · ARCHITECT</div>
+    <h1>Elon Musk</h1>
+    <div class="subtitle"><span class="typed" id="typed"></span></div>
+    <div class="stars-row"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+    <div class="years">1971 <span class="dash"></span> —</div>
+  </section>
+
+  <!-- QUOTE -->
+  <section class="quote reveal">
+    <span class="mark">“</span>
+    <p>Когда что-то достаточно важно, ты делаешь это, даже если шансы не в твою пользу.</p>
+    <div class="author">— Elon Musk</div>
+  </section>
+
+  <!-- BIG NUMBER -->
+  <div class="big-number reveal">
+    <div class="num" data-target="400">$<span class="counter">0</span>B</div>
+    <div class="lbl">капитал на пике · самый богатый человек в истории по номинальной стоимости активов</div>
+  </div>
+
+  <!-- COMPANIES -->
+  <h2 class="reveal">Империя</h2>
+  <p class="lead reveal">
+    Пять компаний, каждая из которых переопределила свою индустрию. Пять разных фронтов одной войны —
+    за электрификацию планеты, за многоступенчатость космоса, за нейросинтез сознания, за подземную мобильность,
+    за глобальный интернет с орбиты.
+  </p>
+  <div class="companies">
+    <div class="company reveal">
+      <div class="year">2002</div>
+      <div class="name">SpaceX</div>
+      <div class="desc">Частная космическая компания. Первая в истории посадила орбитальную ступень ракеты обратно на землю. Starship — самая мощная ракета, когда-либо построенная человеком.</div>
+      <span class="tag">Космос</span>
+    </div>
+    <div class="company reveal">
+      <div class="year">2003 / 2004</div>
+      <div class="name">Tesla</div>
+      <div class="desc">Электромобили, которые заставили весь автопром перестроиться. Энергетические батареи, солнечные крыши, роботакси. Капитализация превысила $1 трлн.</div>
+      <span class="tag">Энергия</span>
+    </div>
+    <div class="company reveal">
+      <div class="year">2016</div>
+      <div class="name">Neuralink</div>
+      <div class="desc">Имплантируемые нейроинтерфейсы. Первый человек с чипом в мозге научился управлять компьютером силой мысли. Симбиоз биологии и кремния.</div>
+      <span class="tag">Нейротех</span>
+    </div>
+    <div class="company reveal">
+      <div class="year">2016</div>
+      <div class="name">The Boring Company</div>
+      <div class="desc">Подземные транспортные тоннели. Вегас-конвеншн-луп — первая коммерческая линия. Цель — избавиться от пробок через третий измерение города.</div>
+      <span class="tag">Инфра</span>
+    </div>
+    <div class="company reveal">
+      <div class="year">2022 / 2023</div>
+      <div class="name">xAI · X</div>
+      <div class="desc">Модель Grok и платформа X (бывший Twitter). Попытка построить альтернативу закрытым ИИ-лабораториям — с открытым кодом и прямой интеграцией в соцсеть.</div>
+      <span class="tag">ИИ · Медиа</span>
+    </div>
+    <div class="company reveal">
+      <div class="year">1999</div>
+      <div class="name">PayPal (X.com)</div>
+      <div class="desc">Первая большая компания. Онлайн-платежи, изменившие интернет-коммерцию. Продана eBay за $1.5 млрд. Стартовая площадка всей последующей империи.</div>
+      <span class="tag">Финтех · выход</span>
+    </div>
+  </div>
+
+  <!-- ACHIEVEMENTS -->
+  <h2 class="reveal">Цифры, которые переписали правила</h2>
+  <div class="achievements">
+    <div class="ach reveal">
+      <div class="icon">🚀</div>
+      <div class="title">Посадки Falcon 9</div>
+      <div class="value">400+</div>
+      <div class="text">успешных посадок первой ступени. Ни одна другая страна или компания в истории не делала этого ни разу до 2015 года.</div>
+    </div>
+    <div class="ach reveal">
+      <div class="icon">🛰</div>
+      <div class="title">Starlink</div>
+      <div class="value">7 000+</div>
+      <div class="text">спутников на орбите. Крупнейшая группировка в истории человечества. Интернет там, где его никогда не было.</div>
+    </div>
+    <div class="ach reveal">
+      <div class="icon">⚡</div>
+      <div class="title">Tesla выпущено</div>
+      <div class="value">6 млн+</div>
+      <div class="text">электромобилей. Компания, которая заставила Volkswagen, GM, Toyota и всех остальных перейти на электричество.</div>
+    </div>
+    <div class="ach reveal">
+      <div class="icon">🧠</div>
+      <div class="title">Нейрочипы</div>
+      <div class="value">3</div>
+      <div class="text">человека с имплантами N1 в мозге живут обычной жизнью. Парализованные играют в шахматы и управляют курсором силой мысли.</div>
+    </div>
+  </div>
+
+  <!-- TIMELINE -->
+  <h2 class="reveal">Хронология</h2>
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-year">1971</div>
+      <div class="tl-title">Претория, ЮАР</div>
+      <div class="tl-desc">Рождение 28 июня. Мальчик, который в 10 лет собрал свой первый компьютер на базе Commodore VIC-20 и научился программировать.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">1995</div>
+      <div class="tl-title">Zip2</div>
+      <div class="tl-desc">Первая компания, основанная вместе с братом Кимбалом. Онлайн-справочник для газет. Продана Compaq за $307 млн.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">1999</div>
+      <div class="tl-title">X.com → PayPal</div>
+      <div class="tl-desc">Революция онлайн-платежей. Слияние с Confinity. Продажа eBay за $1.5 млрд в 2002. Маск получил $165 млн — стартовый капитал империи.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">2002</div>
+      <div class="tl-title">SpaceX основана</div>
+      <div class="tl-desc">Вложил $100 млн собственных денег. Цель — сделать человечество межпланетным видом. Три ракеты подряд взорвались. Компания была на грани банкротства.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">2004</div>
+      <div class="tl-title">Инвестиции в Tesla</div>
+      <div class="tl-desc">Вложил $6.5 млн в стартап Мартина Эберхарда, стал председателем совета директоров. Позже — CEO. Рисковал всем.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">2008</div>
+      <div class="tl-title">Год на грани</div>
+      <div class="tl-desc">Tesla на грани краха, SpaceX после трёх неудач. Четвёртый запуск Falcon 1 — успех. Контракт с NASA на $1.6 млрд спасает обе компании.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">2015</div>
+      <div class="tl-title">Первая посадка Falcon 9</div>
+      <div class="tl-desc">21 декабря первая ступень ракеты вернулась на землю вертикально. То, что все эксперты называли невозможным, стало рутиной.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">2020</div>
+      <div class="tl-title">Crew Dragon · люди на МКС</div>
+      <div class="tl-desc">Первый частный корабль доставил астронавтов на МКС. NASA снова зависит от чьей-то ракеты — но это ракета частной компании.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">2021</div>
+      <div class="tl-title">Tesla — $1 трлн</div>
+      <div class="tl-desc">Капитализация превышает $1 трлн. Маск — самый богатый человек планеты. Компания стоит больше, чем следующие 9 автопроизводителей вместе взятых.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">2022</div>
+      <div class="tl-title">Покупка Twitter</div>
+      <div class="tl-desc">$44 млрд за соцсеть. Переименование в X. Начало трансформации в «приложение всего» по модели WeChat.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">2024</div>
+      <div class="tl-title">Starship · Mechazilla</div>
+      <div class="tl-desc">Башня-« палочки для еды» поймала возвращающуюся 120-тонную ступень Starship в воздухе. Кадры, которые облетели весь мир.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">2024</div>
+      <div class="tl-title">Первый нейроимплант</div>
+      <div class="tl-desc">Нолан Арбо, парализованный с 2016 года, играет в Civilization VIII и шахматы одним усилием мысли. Чип N1 размером с монету.</div>
+    </div>
+  </div>
+
+  <!-- STAR BLOCK 1 -->
+  <div class="star-block reveal">
+    <div class="big">★ CHANGELING ★</div>
+    <div class="txt">
+      В 2023 году журнал <i>Time</i> второй раз назвал Илона Маска <b>«Человеком года»</b> —
+      первым в истории, кто получил этот титул повторно. Первый раз был в 2021 — за то,
+      что «оказал большее влияние на жизни людей на Земле и, возможно, за её пределами, чем кто-либо другой».
+    </div>
+  </div>
+
+  <!-- GEOGRAPHY -->
+  <h2 class="reveal">География влияния</h2>
+  <p class="reveal">
+    Родился в ЮАР, уехал в Канаду в 17, затем в США. Сегодня его компании работают на всех континентах,
+    а спутники Starlink покрывают 100 стран.
+  </p>
+  <div class="regions">
+    <div class="region reveal">
+      <h4>Корни</h4>
+      <ul>
+        <li>ЮАР (Претория)</li>
+        <li>Канада (Кингстон, Торонто)</li>
+        <li>США (Филадельфия, Пенсильвания)</li>
+      </ul>
+    </div>
+    <div class="region reveal">
+      <h4>Штаб-квартиры</h4>
+      <ul>
+        <li>Калифорния (Хоторн, Пало-Альто, Фримонт)</li>
+        <li>Техас (Бока-Чика, Остин)</li>
+        <li>Флорида (Кейп-Канаверал)</li>
+        <li>Вашингтон (Redmond)</li>
+      </ul>
+    </div>
+    <div class="region reveal">
+      <h4>Запуски SpaceX</h4>
+      <ul>
+        <li>Калифорния (Ванденберг)</li>
+        <li>Флорида (Кеннеди, CCSFS)</li>
+        <li>Техас (Starbase)</li>
+        <li>Маршалловы Острова (морская платформа)</li>
+      </ul>
+    </div>
+    <div class="region reveal">
+      <h4>Starlink · 100+ стран</h4>
+      <ul>
+        <li>США, Канада, Австралия</li>
+        <li>Евросоюз, Великобритания</li>
+        <li>Япония, Новая Зеландия</li>
+        <li>Бразилия, Филиппины, Нигерия</li>
+        <li>Укралина (военный Starlink)</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- IMPACT -->
+  <h2 class="reveal">Как он изменил мир</h2>
+  <div class="impact-list">
+    <div class="impact-item reveal">
+      <div class="impact-num">01</div>
+      <div class="impact-body">
+        <b>Сделал ракеты многоразовыми.</b>
+        <p>До Falcon 9 каждая ракета стоила как Boeing 747 и сгорала в атмосфере после одного запуска.
+        Маск доказал обратное — и снизил стоимость вывода килограмма на орбиту в 20 раз.
+        Это не инженерное улучшение. Это смена экономики космоса.</p>
+      </div>
+    </div>
+    <div class="impact-item reveal">
+      <div class="impact-num">02</div>
+      <div class="impact-body">
+        <b>Заставил автопром перейти на электричество.</b>
+        <p>Volkswagen, General Motors, Toyota, Hyundai — все они публично объявили о полном отказе от ДВС
+        после того, как Tesla доказала: электромобиль может быть быстрее, красивее и желаннее бензинового.
+        Один человек против столетней индустрии.</p>
+      </div>
+    </div>
+    <div class="impact-item reveal">
+      <div class="impact-num">03</div>
+      <div class="impact-body">
+        <b>Проложил интернет с орбиты.</b>
+        <p>Starlink даёт связь там, где её никогда не было — в сёлах Африки, в горах Непала, в окопах под Бахмутом.
+        7 000 спутников — крупнейшая группировка в истории. Это не бизнес-модель.
+        Это инфраструктурный сдвиг планетарного масштаба.</p>
+      </div>
+    </div>
+    <div class="impact-item reveal">
+      <div class="impact-num">04</div>
+      <div class="impact-body">
+        <b>Соединил мозг с компьютером.</b>
+        <p>Neuralink — первая компания, чей имplant позволил парализованному человеку
+        управлять цифровым миром силой мысли. Это не медицинский прибор.
+        Это первый шаг к симбиозу биологии и кремния — то, о чём киберпанк писал, а Маск строит.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TITLE -->
+  <div class="title-final reveal">THE ARCHITECT OF TOMORROW</div>
+  <div class="remember reveal">We remember that time</div>
+  <div class="dates reveal">28.06.1971 —</div>
+
+  <!-- STAR BLOCK 2 -->
+  <div class="star-block reveal">
+    <div class="big">★ МИССИЯ ★</div>
+    <div class="txt">
+      «Я хочу умереть на Марсе. Только не при посадке». Эта фраза стала манифестом целого поколения инженеров.
+      Маск не строит компании — он строит мосты между настоящим и тем, что ещё не случилось.
+      SpaceX существует ради одной цели: сделать человечество межпланетным видом.
+      Neuralink — ради другой: не отстать от ИИ. Tesla — ради третьей: остановить климатическую катастрофу.
+      Каждая его компания — это ответ на экзистенциальный риск. И каждая — попытка переписать онтологию возможного.
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <div class="brand">AXIOM · CHAOS · SITE</div>
+  <div>Elon Musk · 1971 — · MMXXVI</div>
+</footer>
+

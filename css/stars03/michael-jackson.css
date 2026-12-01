@@ -1,0 +1,63 @@
+.star-document.star-michael-jackson *{box-sizing:border-box}
+.star-document.star-michael-jackson{margin:0;background:#090909;color:#e8e5df;font:16px/1.7 Manrope,Arial,sans-serif}
+.star-document.star-michael-jackson h1,.star-document.star-michael-jackson h2,.star-document.star-michael-jackson h3,.star-document.star-michael-jackson p{margin:0}
+.star-document.star-michael-jackson h1,.star-document.star-michael-jackson h2,.star-document.star-michael-jackson h3{font-family:Forum,Georgia,serif;font-weight:400;line-height:1.05}
+.star-document.star-michael-jackson h2{font-size:clamp(42px,6vw,94px)}
+.star-document.star-michael-jackson small,.star-document.star-michael-jackson .eyebrow{font:600 11px/1.5 Manrope,Arial,sans-serif;letter-spacing:.23em;text-transform:uppercase;color:#c3bdb5}
+.star-document.star-michael-jackson .hero{position:relative;min-height: min(900px,95svh);display:flex;flex-direction:column;justify-content:space-between;padding:5vw;isolation:isolate;overflow:hidden;background:#050505}
+.star-document.star-michael-jackson .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% center;z-index:-2}
+.star-document.star-michael-jackson .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#050505b0,transparent 50%),linear-gradient(0deg,#050505b0,transparent 30%);z-index:-1}
+.star-document.star-michael-jackson .hero h1{font-size:clamp(65px,11vw,180px);line-height:.78;letter-spacing:-.055em;max-width:60%;text-shadow:0 2px 30px #0008}
+.star-document.star-michael-jackson .hero h1 span{display:block;margin-left:8vw}
+.star-document.star-michael-jackson .hero .bottom{display:flex;justify-content:space-between;align-items:end}
+.star-document.star-michael-jackson .hero .bottom p{max-width:260px}
+.star-document.star-michael-jackson .red{color:#e4554c}
+.star-document.star-michael-jackson .wrap{max-width:1440px;margin:auto;padding:90px 7vw}
+.star-document.star-michael-jackson .intro{display:grid;grid-template-columns:1fr 1fr;gap:9vw;align-items:center}
+.star-document.star-michael-jackson .intro p{font-size:clamp(18px,2vw,26px);color:#bdbab5}
+.star-document.star-michael-jackson .disc{background:#141414;position:relative;overflow:hidden}
+.star-document.star-michael-jackson .disc:before{content:"";position:absolute;width:650px;height:650px;border-radius:50%;right:-300px;top:-200px;background:repeating-radial-gradient(circle,#222 0 1px,transparent 2px 7px);opacity:.55;pointer-events:none}
+.star-document.star-michael-jackson .track{position:relative;display:grid;grid-template-columns:100px 1fr 1fr;gap:25px;align-items:center;border-bottom:1px solid #393939;padding:24px 0}
+.star-document.star-michael-jackson .track h3{font-size:clamp(28px,4vw,58px)}
+.star-document.star-michael-jackson .track span{color:#e4554c;font-variant-numeric:tabular-nums}
+.star-document.star-michael-jackson .track p,.star-document.star-michael-jackson .note{color:#aaa}
+.star-document.star-michael-jackson .tour{background:#e4e0d8;color:#191919}
+.star-document.star-michael-jackson .tour .eyebrow{color:#8c2926}
+.star-document.star-michael-jackson .tour table{border-collapse:collapse;width:100%;margin:35px 0;font-size:14px}
+.star-document.star-michael-jackson .tour th,.star-document.star-michael-jackson .tour td{text-align:left;padding:16px 10px;border-bottom:1px solid #b4ada4}
+.star-document.star-michael-jackson .tour th{color:inherit!important}
+.star-document.star-michael-jackson .scroll{overflow-x:auto}
+.star-document.star-michael-jackson .records{columns:2;column-gap:45px}
+.star-document.star-michael-jackson .records p{break-inside:avoid;margin-bottom:20px}
+.star-document.star-michael-jackson .legacy{display:grid;grid-template-columns:1fr 1.2fr;gap:8vw}
+.star-document.star-michael-jackson .legacy p{border-top:1px solid #444;padding:24px 0;color:#c6c2bc}
+.star-document.star-michael-jackson .countries{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.star-document.star-michael-jackson .countries h3{font-size:24px}
+.star-document.star-michael-jackson .countries ul{padding-left:18px;color:#aaa;font-size:14px}
+.star-document.star-michael-jackson .final{text-align:center;border-top:1px solid #333;padding:100px 5vw}
+.star-document.star-michael-jackson .final h2{font-size:clamp(60px,13vw,180px)}
+.star-document.star-michael-jackson .line{height:2px;background:#e4554c;position:fixed;top:0;left:0;width:0;z-index:10}
+.star-document.star-michael-jackson details{margin-top:35px}
+.star-document.star-michael-jackson summary{cursor:pointer;color:#e4554c}
+.star-document.star-michael-jackson a{color:inherit}
+@media (max-width:700px){.star-document.star-michael-jackson .hero{min-height:80svh;padding:25px}
+.star-document.star-michael-jackson .hero img{object-position:57% center}
+.star-document.star-michael-jackson .hero h1{font-size:19vw;max-width:none;margin-top:40vh}
+.star-document.star-michael-jackson .hero h1 span{margin-left:0}
+.star-document.star-michael-jackson .hero .bottom{gap:15px;font-size:12px}
+.star-document.star-michael-jackson .wrap{padding:55px 6vw}
+.star-document.star-michael-jackson .intro,.star-document.star-michael-jackson .legacy{grid-template-columns:1fr;gap:25px}
+.star-document.star-michael-jackson .track{grid-template-columns:55px 1fr;gap:8px}
+.star-document.star-michael-jackson .track p{grid-column:2}
+.star-document.star-michael-jackson .records{columns:1}
+.star-document.star-michael-jackson .countries{grid-template-columns:1fr 1fr}
+.star-document.star-michael-jackson .tour table{min-width:560px}}
+@media (prefers-reduced-motion:no-preference){.star-document.star-michael-jackson .hero h1{animation:enter 1.2s ease both}
+@keyframes  enter{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}}
+.star-document.star-michael-jackson{position:relative;isolation:isolate;min-width:0;overflow-x:clip}
+.star-document.star-michael-jackson nav{z-index:20}
+.star-document.star-michael-jackson .rail{top:var(--site-header-height,80px);height:calc(100dvh - var(--site-header-height,80px))}
+
+.star-document.star-michael-jackson :is(#progress,.progress,.line){top:var(--site-header-height,80px)}
+
+@media(prefers-reduced-motion:reduce){.star-document.star-michael-jackson *{animation:none!important;transition:none!important}.star-document.star-michael-jackson .company{transform:none!important}}

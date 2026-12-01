@@ -1,0 +1,323 @@
+<div aria-hidden="true" class="progress"></div><header><div class="hero"><img alt="Matte black sculpture of the Buddha against an orange disc" src="__SITE_ROOT__/images/stars03/gautama-buddha/image-0.webp"></div><div class="mast"><div class="eyebrow">AXIOM · DHARMA</div><div class="sanskrit" lang="sa">बुद्ध</div><h1>Gautama Buddha</h1><div class="subtitle">The Awakened One · The path to liberation</div><div class="dates">6th–5th centuries BCE · traditional dating</div></div></header><main><section class="chapter" data-n="00"><section class="quote">
+<p>The mind is everything. What you think, you become.</p>
+<div class="author">— Dhammapada, verse 1</div>
+</section><div class="big-number">
+<div class="num">45 years</div>
+<div class="lbl">of continuous teaching after Enlightenment · more than 84 000 dharmas transmitted to disciples</div>
+</div></section><section class="chapter" data-n="01"><h2 class="">Life before Awakening</h2><p class="lead">
+    Siddhartha Gautama was born into the Shakya clan in the Himalayan foothills. His father, King Suddhodana,
+    kept his son in the luxury of the palace, shielding him from the world's suffering. But four encounters changed everything:
+    an old man, a sick man, a dead man and a wandering ascetic. At 29, the prince left the palace, his wife Yashodhara
+    and his newborn son Rahula, and set out to seek the path to liberation.
+  </p><div class="table-scroll"><table class="">
+<tr><th>Stage</th><th>Event</th><th>Significance</th></tr>
+<tr><td>Birth</td><td>Lumbini, Lumbini Park</td><td>According to tradition, the infant took seven steps and declared: 'I am the eldest in the world'</td></tr>
+<tr><td>Palace life</td><td>29 years in Kapilavastu</td><td>Three palaces, one for each season, his wife Yashodhara and son Rahula</td></tr>
+<tr><td>The four encounters</td><td>An old man, a sick man, a dead man, an ascetic</td><td>The first encounter with dukkha — suffering as the foundation of existence</td></tr>
+<tr><td>The Great Renunciation</td><td>The night he left the palace</td><td>Giving up kingdom, family and privileges to seek the truth</td></tr>
+<tr><td>Six years of asceticism</td><td>Forest teachers, extreme mortification of the flesh</td><td>The understanding that neither luxury nor asceticism leads to awakening</td></tr>
+<tr><td>The Middle Way</td><td>Rejection of extremes</td><td>Discovery of a path between sensual pleasure and self-torment</td></tr>
+</table></div></section><section class="chapter" data-n="02"><h2 class="">Awakening beneath the Bodhi tree</h2><p class="lead">
+    In Bodh Gaya, beneath a pipal tree (later called Bodhi — the 'tree of Awakening'),
+    Siddhartha sat in the lotus position and vowed not to rise until he had attained liberation.
+    He remained in deep meditation for seven weeks. On the final night, as the morning star appeared,
+    he saw all his past lives, understood the law of karma and the Four Noble Truths,
+    and became the Buddha, the Awakened One.
+  </p></section><section class="chapter" data-n="03"><h2 class="">The Four Noble Truths</h2><p class="lead">
+    The Buddha's first teaching, delivered in the Deer Park near Sarnath.
+    This is not dogma but a diagnosis and prescription: recognition of an illness, its cause, the possibility of a cure and the path to it.
+  </p><div class="truths">
+<div class="truth">
+<div class="num">I</div>
+<div class="pali">Dukkha ariyasacca</div>
+<div class="title">The truth of suffering</div>
+<div class="desc">Birth is suffering, ageing is suffering, illness is suffering, death is suffering. Union with the unpleasant is suffering; separation from the pleasant is suffering. Not getting what one wants is suffering.</div>
+</div>
+<div class="truth">
+<div class="num">II</div>
+<div class="pali">Samudaya ariyasacca</div>
+<div class="title">The truth of the cause</div>
+<div class="desc">Craving (tanha), leading to renewed existence, accompanied by pleasure and passion, finding delight here and there — craving for sensual pleasures, craving for existence, craving for non-existence.</div>
+</div>
+<div class="truth">
+<div class="num">III</div>
+<div class="pali">Nirodha ariyasacca</div>
+<div class="title">The truth of cessation</div>
+<div class="desc">The complete dispassionate fading and cessation, abandonment and relinquishment of that very craving, release from it, independence from it. This is Nibbana — Nirvana.</div>
+</div>
+<div class="truth">
+<div class="num">IV</div>
+<div class="pali">Magga ariyasacca</div>
+<div class="title">The truth of the path</div>
+<div class="desc">The Noble Eightfold Path: right view, right intention, right speech, right action, right livelihood, right effort, right mindfulness, right concentration.</div>
+</div>
+</div></section><section class="chapter" data-n="04"><h2 class="">The Noble Eightfold Path</h2><p class="lead">
+    A practical map to liberation. Three divisions: wisdom (panna), ethics (sila),
+    concentration (samadhi). Not stages, but eight complementary qualities cultivated simultaneously.
+  </p><div class="path">
+<div class="path-item">
+<div class="group">Wisdom · Panna</div>
+<div class="name">Right view</div>
+<div class="pali">Sammā diṭṭhi</div>
+<div class="desc">Understanding the Four Noble Truths, the law of karma and the three characteristics of existence. Seeing things as they are.</div>
+</div>
+<div class="path-item">
+<div class="group">Wisdom · Panna</div>
+<div class="name">Right intention</div>
+<div class="pali">Sammā saṅkappa</div>
+<div class="desc">The intention of renunciation, goodwill and non-violence. Letting go of sensual desires, ill will and cruelty.</div>
+</div>
+<div class="path-item">
+<div class="group">Ethics · Sila</div>
+<div class="name">Right speech</div>
+<div class="pali">Sammā vācā</div>
+<div class="desc">Abstaining from lies, slander, harsh speech and idle chatter. Speaking truthfully, reconciling people, speaking gently and purposefully.</div>
+</div>
+<div class="path-item">
+<div class="group">Ethics · Sila</div>
+<div class="name">Right action</div>
+<div class="pali">Sammā kammanta</div>
+<div class="desc">Abstaining from killing, stealing and sexual misconduct. Acting in accordance with ahimsa — non-violence.</div>
+</div>
+<div class="path-item">
+<div class="group">Ethics · Sila</div>
+<div class="name">Right livelihood</div>
+<div class="pali">Sammā ājīva</div>
+<div class="desc">Abstaining from trade in weapons, people, meat, intoxicants and poisons. Earning an honest living without harming others.</div>
+</div>
+<div class="path-item">
+<div class="group">Concentration · Samadhi</div>
+<div class="name">Right effort</div>
+<div class="pali">Sammā vāyāma</div>
+<div class="desc">The effort to prevent unwholesome states from arising, to abandon those already arisen, to develop wholesome states, and to sustain and strengthen them.</div>
+</div>
+<div class="path-item">
+<div class="group">Concentration · Samadhi</div>
+<div class="name">Right mindfulness</div>
+<div class="pali">Sammā sati</div>
+<div class="desc">Mindful observation of the body, feelings, mind and dhammas. The four foundations of mindfulness — satipatthana.</div>
+</div>
+<div class="path-item">
+<div class="group">Concentration · Samadhi</div>
+<div class="name">Right concentration</div>
+<div class="pali">Sammā samādhi</div>
+<div class="desc">The four dhyanas — states of deep absorption: from the initial application of the mind to pure awareness without an object.</div>
+</div>
+</div></section><section class="chapter" data-n="05"><h2 class="">The three characteristics of existence</h2><p class="lead">
+    Three universal properties of everything conditioned. Understanding them is the key to liberation.
+    Failure to understand them is the root of suffering.
+  </p><ul class="facts">
+<li><b>Anicca — Impermanence.</b> Everything conditioned arises and passes away. Nothing is permanent, either in the external world or within us. Every moment is a new birth and a new death. Attachment to the impermanent inevitably leads to suffering.</li>
+<li><b>Dukkha — Suffering / Dissatisfaction.</b> Even pleasure contains the seed of dissatisfaction, because it is finite. Dukkha is not pessimism but a sober recognition: no conditioned phenomenon can provide ultimate satisfaction.</li>
+<li><b>Anattā — Non-self.</b> There is no unchanging, independent essence that can be called 'self' or 'soul'. What we consider ourselves is a flow of five aggregates (skandhas): form, sensations, perceptions, mental formations and consciousness.</li>
+</ul></section><section class="chapter" data-n="06"><h2 class="">From the Dhammapada</h2><p class="lead">
+    The Dhammapada is a collection of 423 verses attributed to the Buddha.
+    One of the most widely read works of world spiritual literature.
+  </p><div class="dhammapada">
+<div class="dhamma-item">
+<div class="verse">'Hatred cannot overcome hatred. Only love overcomes hatred. This is an eternal law.'</div>
+<div class="ref">Dhammapada, verse 5 · Yamakavagga</div>
+</div>
+<div class="dhamma-item">
+<div class="verse">'Seek refuge in no one but yourself. Be a lamp unto yourself.'</div>
+<div class="ref">Mahaparinibbana Sutta, DN 16</div>
+</div>
+<div class="dhamma-item">
+<div class="verse">'You yourselves must make the effort. The Tathagatas only show the way.'</div>
+<div class="ref">Dhammapada, verse 276</div>
+</div>
+<div class="dhamma-item">
+<div class="verse">'The mind, wandering alone, bodiless, lies in a cave. Whoever tames it will be freed from Mara.'</div>
+<div class="ref">Dhammapada, verse 37</div>
+</div>
+<div class="dhamma-item">
+<div class="verse">'Better than a thousand empty words is one word that brings peace.'</div>
+<div class="ref">Dhammapada, verse 100</div>
+</div>
+<div class="dhamma-item">
+<div class="verse">'Drop by drop, a jar is filled. So the wise person, gathering drop by drop, is filled with goodness.'</div>
+<div class="ref">Dhammapada, verse 122</div>
+</div>
+<div class="dhamma-item">
+<div class="verse">'No one can purify another. Each must purify themselves.'</div>
+<div class="ref">Dhammapada, verse 165</div>
+</div>
+<div class="dhamma-item">
+<div class="verse">'Health is the greatest gain. Contentment is the greatest wealth. Trust is the greatest kinship. Nibbana is the greatest happiness.'</div>
+<div class="ref">Dhammapada, verse 204</div>
+</div>
+</div></section><section class="chapter" data-n="07"><h2 class="">Major suttas and teachings</h2><div class="table-scroll"><table class="">
+<tr><th>Sutta</th><th>Essence</th><th>Significance</th></tr>
+<tr><td>Dhammacakkappavattana Sutta</td><td>The first sermon in the Deer Park</td><td>Setting the Wheel of Dhamma in motion. Presentation of the Four Truths and the Middle Way</td></tr>
+<tr><td>Satipatthana Sutta</td><td>The four foundations of mindfulness</td><td>The direct path to the realisation of Nibbana. The foundation of vipassana practice</td></tr>
+<tr><td>Metta Sutta</td><td>On friendliness towards all beings</td><td>The practice of boundless loving-kindness as protection and a path</td></tr>
+<tr><td>Anapanasati Sutta</td><td>Mindfulness of breathing</td><td>16 steps of meditation leading from calm to awakening</td></tr>
+<tr><td>Mahaparinibbana Sutta</td><td>The Buddha's final days and death</td><td>Instructions before his passing: 'All compounded things are subject to decay. Work diligently for your liberation'</td></tr>
+<tr><td>Mangala Sutta</td><td>On the highest blessings</td><td>38 blessings: from avoiding fools to the realisation of Nibbana</td></tr>
+<tr><td>Ratana Sutta</td><td>On the Three Jewels</td><td>Refuge in the Buddha, Dhamma and Sangha</td></tr>
+<tr><td>Kalama Sutta</td><td>On free inquiry</td><td>'Do not believe on hearsay, tradition or authority. Test for yourselves'</td></tr>
+</table></div><section class="quote">
+<p>Do not believe something simply because you have heard it. Do not believe traditions only because they have been passed down from generation to generation. Do not believe anything only because it is written in sacred books. Do not believe anything only because your teacher has said it. But when you know for yourselves that certain things are wholesome, that they cause no regret, that the wise praise them, and when you accept and follow them — they will lead to your welfare and happiness.</p>
+<div class="author">— Kalama Sutta, AN 3.65</div>
+</section></section><section class="chapter" data-n="08"><h2 class="">Life timeline</h2><div class="table-scroll"><table class="">
+<tr><th>Age</th><th>Event</th><th>Significance</th></tr>
+<tr><td>0</td><td>Birth in Lumbini</td><td>Prince Siddhartha Gautama of the Shakya clan</td></tr>
+<tr><td>7 days</td><td>Death of his mother, Queen Maya</td><td>Raised by his aunt Mahapajapati Gotami</td></tr>
+<tr><td>16</td><td>Marriage to Yashodhara</td><td>His son Rahula is born later</td></tr>
+<tr><td>29</td><td>The Great Renunciation</td><td>Leaves the palace and begins his search</td></tr>
+<tr><td>29–35</td><td>Six years of wandering</td><td>Teachers Alara Kalama and Uddaka Ramaputta, then asceticism</td></tr>
+<tr><td>35</td><td>Awakening in Bodh Gaya</td><td>Becomes the Buddha beneath the Bodhi tree</td></tr>
+<tr><td>35</td><td>First sermon in Sarnath</td><td>The first five disciples, founding of the Sangha</td></tr>
+<tr><td>35–80</td><td>45 years of wandering and teaching</td><td>From Rajagriha to Kushinagar, thousands of disciples</td></tr>
+<tr><td>80</td><td>Parinibbana in Kushinagar</td><td>Last words: 'All compounded things are subject to decay. Work diligently for your liberation'</td></tr>
+</table></div><div class="star-block">
+<div class="big">☸ THE AWAKENED ONE ☸</div>
+<div class="txt">
+      The word 'Buddha' refers to a state rather than a name — <b>'the awakened one'</b>, one who has seen reality
+      as it is. Over 2500 years, Buddhism spread from India to Japan, from Sri Lanka to Tibet,
+      becoming one of the three world religions alongside Christianity and Islam. Today, more than 500 million people
+      consider themselves Buddhists. But the Buddha himself never called himself a god, a prophet or a messenger.
+      He called himself <i>'an awakened human being'</i> — and said that everyone could become the same.
+    </div>
+</div></section><section class="chapter" data-n="09"><h2 class="">Principal disciples</h2><p class="lead">
+    The Sangha — the community of monks and nuns — became the third refuge alongside the Buddha and Dhamma.
+    Among hundreds of direct disciples, some stood out as those the Buddha called 'foremost' in various qualities.
+  </p><div class="disciples">
+<div class="disciple">
+<div class="name">Sariputta</div>
+<div class="pali">Sāriputta</div>
+<div class="role">Foremost in wisdom</div>
+<div class="desc">The Buddha's chief disciple, his 'right hand'. Possessed a profound understanding of the Abhidhamma. Entered parinibbana six months before his teacher.</div>
+</div>
+<div class="disciple">
+<div class="name">Moggallana</div>
+<div class="pali">Moggallāna</div>
+<div class="role">Foremost in supernatural powers</div>
+<div class="desc">The Buddha's 'left hand'. A master of psychic powers and clairvoyance. Killed by hired assassins — an example of karmic retribution.</div>
+</div>
+<div class="disciple">
+<div class="name">Ananda</div>
+<div class="pali">Ānanda</div>
+<div class="role">Foremost in listening</div>
+<div class="desc">The Buddha's cousin and personal attendant. Keeper of memory: at the First Council, he recited almost all the suttas from memory.</div>
+</div>
+<div class="disciple">
+<div class="name">Mahakassapa</div>
+<div class="pali">Mahākassapa</div>
+<div class="role">Foremost in asceticism</div>
+<div class="desc">Convened and led the First Buddhist Council after the Buddha's parinibbana. A symbol of strict practice and continuity of the lineage.</div>
+</div>
+<div class="disciple">
+<div class="name">Upali</div>
+<div class="pali">Upāli</div>
+<div class="role">Foremost in knowledge of the Vinaya</div>
+<div class="desc">A former barber who became the chief guardian of the monastic code. At the First Council, he recited the Sangha's rules.</div>
+</div>
+<div class="disciple">
+<div class="name">Yashodhara</div>
+<div class="pali">Yasodharā</div>
+<div class="role">Foremost among nuns</div>
+<div class="desc">The Buddha's wife before his renunciation, later a bhikshuni. Attained arhatship. A symbol that the path is open to everyone, regardless of their past.</div>
+</div>
+</div></section><section class="chapter" data-n="10"><h2 class="">Geography of the teaching</h2><p class="lead">
+    Over 45 years of wandering, the Buddha travelled across northeastern India and southern Nepal.
+    Eight places became the principal pilgrimage sites — the 'Ashta Maha Thana'.
+  </p><div class="regions">
+<div class="col">
+<h4>The four principal sites</h4>
+<ul>
+<li>Lumbini — birth</li>
+<li>Bodh Gaya — awakening</li>
+<li>Sarnath — first sermon</li>
+<li>Kushinagar — parinibbana</li>
+</ul>
+</div>
+<div class="col">
+<h4>Four additional sites</h4>
+<ul>
+<li>Shravasti — the city of great miracles</li>
+<li>Sankashya — descent from the Tavatimsa heaven</li>
+<li>Rajagriha — taming of Nalagiri</li>
+<li>Vaishali — the final journey</li>
+</ul>
+</div>
+<div class="col">
+<h4>Major centres of teaching</h4>
+<ul>
+<li>Rajagriha (capital of Magadha)</li>
+<li>Shravasti (capital of Kosala)</li>
+<li>Vaishali (capital of the Licchavis)</li>
+<li>Kosambi (capital of Vatsa)</li>
+<li>Kapilavastu (homeland)</li>
+</ul>
+</div>
+<div class="col">
+<h4>Spread after the Buddha</h4>
+<ul>
+<li>Sri Lanka (3rd century BCE)</li>
+<li>Myanmar, Thailand, Cambodia</li>
+<li>China (1st century CE)</li>
+<li>Korea, Japan, Vietnam</li>
+<li>Tibet, Mongolia, Nepal</li>
+<li>The West (19th–21st centuries)</li>
+</ul>
+</div>
+</div><section class="quote">
+<p>A thousand words are not worth the one word that brings peace to the person who hears it.</p>
+<div class="author">— Dhammapada, verse 100</div>
+</section></section><section class="chapter" data-n="11"><h2 class="">How he changed humanity</h2><ol class="impact">
+<li>
+<b>He created history's first system of the psychology of consciousness.</b>
+      2500 years before Freud and Jung, the Buddha developed a detailed map of the mind: the five aggregates,
+      six sense bases and twelve links of dependent origination.
+      The Abhidhamma — the Buddhist 'psychology of realities' — remains one of the most subtle systems for analysing consciousness
+      ever created by humans.
+    </li>
+<li>
+<b>He laid the foundations of non-violence as an ethical principle.</b>
+      Ahimsa — the principle of doing no harm to any living being — became Buddhism's central ethical law.
+      Through Jainism, it influenced Mahatma Gandhi; through Buddhism, the US civil rights movement,
+      Thich Nhat Hanh and modern environmental ethics.
+    </li>
+<li>
+<b>He opened the path of meditation as a universal tool.</b>
+      Samatha and vipassana — calm and insight — became practices accessible outside any religion.
+      Today mindfulness, rooted in the Satipatthana Sutta, is taught in clinics,
+      schools, corporations and prisons around the world.
+    </li>
+<li>
+<b>He proposed a radically egalitarian model of the spiritual path.</b>
+      The Buddha admitted people of every caste to the Sangha — kings and cleaners, men and women.
+      He said: 'It is not by birth that one becomes an outcast or a brahmin. It is by one's deeds.'
+      This was a revolution in a society divided by varnas, 2000 years before modern movements for equality.
+    </li>
+<li>
+<b>He formulated the principle of dependent origination.</b>
+      'When this exists, that exists; with the arising of this, that arises. When this does not exist, that does not exist;
+      with the cessation of this, that ceases.' This formula (paticca-samuppada) became the Buddhist counterpart
+      of causality and anticipated modern systems thinking and network theory.
+    </li>
+<li>
+<b>He left the principle of free inquiry.</b>
+      The Kalama Sutta is a text unique in the history of religions, in which the teacher says: 'Do not take my word for it.
+      Test for yourselves.' This principle made Buddhism compatible with science and has attracted thinking people
+      in the West for two centuries.
+    </li>
+</ol><section class="quote">
+<p>All tremble before punishment; all fear death. Putting oneself in another's place, one should neither kill nor cause others to kill.</p>
+<div class="author">— Dhammapada, verse 129</div>
+</section><div class="title-final">THE AWAKENED ONE</div><div class="remember">We remember this path</div><div class="dates">~563 BCE — ~483 BCE</div><div class="star-block">
+<div class="big">☸ LEGACY ☸</div>
+<div class="txt">
+      2500 years after his parinibbana, the Buddha's words are still read, recited and lived by millions of people.
+      The Pali Canon — the Tipitaka — contains more than 10 000 suttas and remains one of the largest bodies
+      of spiritual literature in history. The three main traditions — Theravada, Mahayana and Vajrayana —
+      developed in different cultures, but all refer to the same teacher.
+      Statues of the Buddha stand from Angkor Wat to Bodh Gaya, from Kyoto to London.
+      But the greatest legacy is practice rather than monuments: everyone who sits in the lotus position and observes their breathing
+      continues the work begun beneath the Bodhi tree two and a half thousand years ago.
+    </div>
+</div><section class="quote">
+<p>All compounded things are subject to decay. Work diligently for your liberation.</p>
+<div class="author">— The Buddha's last words, Mahaparinibbana Sutta</div>
+</section></section></main><footer>AXIOM · GAUTAMA BUDDHA</footer>

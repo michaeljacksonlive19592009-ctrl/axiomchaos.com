@@ -1,0 +1,24 @@
+H: USA::Theory::Old::love
+id: USA::Theory::Old::love
+type: theory
+parent: AXIOM::Site
+source: pages/love.html
+references:
+- id: USA::Theory::Old::premise-3
+  page: /ttx/premise-3
+  basis: text-mention
+- id: USA::Theory::Old::premise-4
+  page: /ttx/premise-4
+  basis: text-mention
+- id: USA::Theory::Old::models-7
+  page: /ttx/models-7
+  basis: text-mention
+- id: USA::Theory::Old::glossary
+  page: /ttx/glossary
+  basis: navigation
+- id: USA::Theory::Old::manifest
+  page: /ttx
+  basis: navigation
+glossary:
+- '#price'
+- '#trace'

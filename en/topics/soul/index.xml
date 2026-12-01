@@ -1,15 +1,31 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
-		<title>Soul on USA.site</title>
-		<link>https://example.invalid/en/topics/soul/</link>
-		<description>Recent content in Soul on USA.site</description>
+		<title>Soul on AXIOM CHAOS</title>
+		<link>https://axiomchaos.com/en/topics/soul/</link>
+		<description>Recent content in Soul on AXIOM CHAOS</description>
 		<generator>Hugo</generator>
 		<language>en</language>
 		
 		
 		
 		
-			<atom:link href="https://example.invalid/en/topics/soul/index.xml" rel="self" type="application/rss+xml" />
+			<lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://axiomchaos.com/en/topics/soul/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>The Economy of the Soul: Why the Universe Does Not Store Junk, and Mistakes Are the Only Currency of Eternity</title>
+				<link>https://axiomchaos.com/en/articles/economy-of-the-soul/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/articles/economy-of-the-soul/</guid>
+				<description>&lt;p&gt;We are used to thinking of our memory and our experience as an enormous warehouse. We carry the burden of the past, accumulating grievances, memories, and scattered knowledge. It seems to us that this backpack only grows heavier with each passing year.&lt;/p&gt;&#xA;&lt;p&gt;But if we look at the workings of the Universe and the human psyche as a single mathematical system, a paradox emerges. If we live forever, passing from one cycle to another, the body of data we must accumulate should become so enormous that it simply crushes the system.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>The Soul Is Not an Archive of Memories. It Is the Compressed Skill of All Lived Cycles</title>
+				<link>https://axiomchaos.com/en/articles/soul-as-compressed-skill/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://axiomchaos.com/en/articles/soul-as-compressed-skill/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;Infinite memory is not necessarily a treasure. It can become an obstacle to development. And the process of freeing oneself from excess information has a very real physical price, measured in joules.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Before turning to the central idea of this article, I would like to agree on the meaning of one word. In what follows, I will use the term “impulse” to mean what humanity has spent millennia trying to comprehend through the concept of the soul.&lt;/p&gt;</description>
+			</item>
 	</channel>
 </rss>
