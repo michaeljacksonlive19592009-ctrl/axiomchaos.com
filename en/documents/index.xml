@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Documents on AXIOM CHAOS</title>
+		<link>https://axiomchaos.com/en/documents/</link>
+		<description>Recent content in Documents on AXIOM CHAOS</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://axiomchaos.com/en/documents/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>USA:: Box — Level I–II. Mathematical core and bridge to physics. Core Freeze v1.1 — attached</title>
+				<link>https://axiomchaos.com/en/documents/box-tasks-abc/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/documents/box-tasks-abc/</guid>
+				<description>&lt;p&gt;&lt;em&gt;Topological theory of structural actualization&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;Mathematical core · Bridge to physics · Phenomenology&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Version: 2.1 | Date: 04/10/2026&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;содержание&#34;&gt;Contents&lt;/h2&gt;&#xA;&lt;p&gt;Part I. Mathematical core (Level I)&lt;/p&gt;&#xA;&lt;p&gt;1. Separation of exponents&lt;/p&gt;&#xA;&lt;p&gt;2. Symbol glossary&lt;/p&gt;&#xA;&lt;p&gt;3. ODE for C_risk (Task 1)&lt;/p&gt;&#xA;&lt;p&gt;4. Cascade exponent Λ_cas (Task 2)&lt;/p&gt;&#xA;&lt;p&gt;5. Noncommutativity Ω_ij (Task 3)&lt;/p&gt;&#xA;&lt;p&gt;6. Actualization operator O (Task 4)&lt;/p&gt;&#xA;&lt;p&gt;7. Contour integral T̄[γ] (Task 5)&lt;/p&gt;&#xA;&lt;p&gt;8. Balance exponent Λ_bal (Task 6)&lt;/p&gt;&#xA;&lt;p&gt;9. Cascade exposure H_Σ (Task 7)&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>USA::Aggregator</title>
+				<link>https://axiomchaos.com/en/documents/aggregator/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/documents/aggregator/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;Ontological layer:&lt;br&gt;&#xA;agent dynamics in the field&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Iteration 1&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Version:&lt;/strong&gt; v1.0 | &lt;strong&gt;Date:&lt;/strong&gt; 11/10/2026&lt;br&gt;&#xA;&lt;strong&gt;Author:&lt;/strong&gt; USA::Architect&lt;br&gt;&#xA;&lt;strong&gt;Status:&lt;/strong&gt; ontological layer of the corpus&lt;br&gt;&#xA;&lt;strong&gt;For whom:&lt;/strong&gt; for understanding agent dynamics&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Connection to the corpus:&lt;/strong&gt;&lt;br&gt;&#xA;Core Freeze v1.1 → &lt;strong&gt;Aggregator&lt;/strong&gt; → Meta → Practice&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Connection to&lt;/strong&gt; ::&lt;br&gt;&#xA;USA::Core::Aggregator::Phases::Dynamics&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Part 0. Foundation: field, center, unfolding&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;What this is:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;This is &lt;strong&gt;the foundation&lt;/strong&gt; of the entire Aggregator. Not an “introduction.” Not a “preamble.” But &lt;strong&gt;that from which everything else follows&lt;/strong&gt;. Five postulates. The through graph. Phases. Cost. Will. Environment. Persistence. &lt;strong&gt;Everything follows from here.&lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>USA::Box</title>
+				<link>https://axiomchaos.com/en/documents/box-level-1/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/documents/box-level-1/</guid>
+				<description>&lt;p&gt;USA::Box — Level 1&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;&lt;strong&gt;Core normalization&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;9 tasks · distinguishing the exponents&lt;/p&gt;&#xA;&lt;p&gt;Version: v2&lt;/p&gt;&#xA;&lt;p&gt;Date: 30/09/2026&lt;/p&gt;&#xA;&lt;p&gt;Classification: USA core / internal document&lt;/p&gt;&#xA;&lt;h2 id=&#34;разведение-показателей&#34;&gt;Distinguishing the exponents&lt;/h2&gt;&#xA;&lt;p&gt;&lt;strong&gt;Cascade growth exponent: Λ_cas = limsup_{Z→∞} (1/Z) log‖M_Z‖&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;General case: Λ_cas can be negative.&lt;/p&gt;&#xA;&lt;p&gt;Λ_cas &amp;gt; 0—asymptotic amplification.&lt;/p&gt;&#xA;&lt;p&gt;Λ_cas = 0—neutral / critical regime.&lt;/p&gt;&#xA;&lt;p&gt;Λ_cas &amp;lt; 0—asymptotic decay.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Balance exponent: Λ_bal = Λ_cas − D_diss ≤ 0 under the adopted model D_diss = ξ(q)&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Partial sum of Lyapunov exponents: S_j = λ₁ + ··· + λ_j (enters Kaplan–Yorke)&lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>USA::Box</title>
+				<link>https://axiomchaos.com/en/documents/box-level-2/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/documents/box-level-2/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;Level II: Bridge to Physics&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;br&gt;&#xA;Version: v3.0 | Date: 30/09/2026 | Level: II (bridge to physics)&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;Default status: [H] hypothesis. Transition to [T] only after a complete derivation and numerical verification.&lt;/em&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;задача-10.-вывод-persr-из-h¹m-σ&#34;&gt;Task 10. Derivation of pers(r) from H¹(M \ Σ)&lt;/h2&gt;&#xA;&lt;p&gt;&lt;em&gt;What this closes: The central gap in USA_Dark_Matter_Rotation_Curves.&lt;/em&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;дано&#34;&gt;Given&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;p&gt;USA dark matter formula: ρ_DM(x) = A Σ_i pers([γ_i]) δ_ε(x − x_i)&lt;/p&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;p&gt;Topological space: H¹(M \ Σ) — the first cohomology group&lt;/p&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;p&gt;Persistence: pers([γ_i]) = d_i − b_i (barcode interval length)&lt;/p&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;p&gt;Gravitational potential: V(r) = −GM/r&lt;/p&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>USA::Box</title>
+				<link>https://axiomchaos.com/en/documents/box/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/documents/box/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;Canonical compilation&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Universal System of Actualization.&lt;br&gt;&#xA;Meta-document. Theory of the evolution of the connections of everything.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;System of epistemic labels&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;[D]&lt;/strong&gt; Definition — introduced as a construction.&lt;br&gt;&#xA;&lt;strong&gt;[A]&lt;/strong&gt; Axiom / Postulate — a basic assumption, not derived.&lt;br&gt;&#xA;&lt;strong&gt;[T]&lt;/strong&gt; Theorem — proved from previously accepted statements.&lt;br&gt;&#xA;&lt;strong&gt;[H]&lt;/strong&gt; Hypothesis — plausible but unproved.&lt;br&gt;&#xA;&lt;strong&gt;[E]&lt;/strong&gt; Experiment — empirical fact / observation.&lt;br&gt;&#xA;&lt;strong&gt;[C]&lt;/strong&gt; Conjecture — physical or interdisciplinary analogy.&lt;br&gt;&#xA;&lt;strong&gt;[R]&lt;/strong&gt; Reconstruction — recovery of structure from data.&lt;br&gt;&#xA;&lt;strong&gt;[X]&lt;/strong&gt; Structural analogy — between systems (not physical).&lt;br&gt;&#xA;&lt;strong&gt;[F]&lt;/strong&gt; Falsification test — testable prediction.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>USA::Cascade</title>
+				<link>https://axiomchaos.com/en/documents/cascade/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/documents/cascade/</guid>
+				<description>&lt;p&gt;&lt;em&gt;The cascade operator, metacascade, and energy applications&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;Version: v1.0 | Date: 30/09/2026 | Status: working document, open to growth&lt;/p&gt;&#xA;&lt;h2 id=&#34;преамбула&#34;&gt;Preamble&lt;/h2&gt;&#xA;&lt;p&gt;This document records the cascade layer of USA::Box as an independent object of research. It grows out of the mathematical core (Universal Map, sections 9–10) and the results of tasks A–F (Level II–III), but does not repeat them—it extends the cascade into application domains, starting with energy.&lt;/p&gt;&#xA;&lt;p&gt;Naming principle: the name of the process is separate from the mathematical quantities. The USA cascade is the name of a regime, rather than a single variable. This allows the term to be used in engineering and scientific contexts without conflating it with specific formulas.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>USA::Chaos</title>
+				<link>https://axiomchaos.com/en/documents/chaos/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/documents/chaos/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;Universal recursively self-continuing architecture&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;Working title: ‘Chaos Formula’&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;Version: v_06 (Autonomous Core Audit — Chaos Core)&lt;/p&gt;&#xA;&lt;p&gt;Date: 30/09/2026&lt;/p&gt;&#xA;&lt;p&gt;Classification: USA core / internal document&lt;/p&gt;&#xA;&lt;p&gt;Status: Candidate for a universal law of cascade amplification; the core requires local mathematical closure&lt;/p&gt;&#xA;&lt;p&gt;Epistemic labels: [D] definition · [A] axiom · [T] theorem · [H] hypothesis · [C] counterexample · [E] empirical · [M] metaphysics · [D] model — model choice&lt;/p&gt;&#xA;&lt;h3 id=&#34;журнал-версий&#34;&gt;Version history&lt;/h3&gt;&#xA;&lt;div class=&#34;table-scroll&#34; role=&#34;region&#34; tabindex=&#34;0&#34; aria-label=&#34;Таблица документа&#34;&gt;&lt;table&gt;&#xA;&lt;colgroup&gt;&#xA;&lt;col style=&#34;width: 33%&#34;&gt;&#xA;&lt;col style=&#34;width: 33%&#34;&gt;&#xA;&lt;col style=&#34;width: 33%&#34;&gt;&#xA;&lt;/colgroup&gt;&#xA;&lt;thead&gt;&#xA;&lt;tr class=&#34;header&#34;&gt;&#xA;&lt;th&gt;Version&lt;/th&gt;&#xA;&lt;th&gt;Work completed&lt;/th&gt;&#xA;&lt;th&gt;Audit&lt;/th&gt;&#xA;&lt;/tr&gt;&#xA;&lt;/thead&gt;&#xA;&lt;tbody&gt;&#xA;&lt;tr class=&#34;odd&#34;&gt;&#xA;&lt;td&gt;v_01&lt;/td&gt;&#xA;&lt;td&gt;Original document&lt;/td&gt;&#xA;&lt;td&gt;—&lt;/td&gt;&#xA;&lt;/tr&gt;&#xA;&lt;tr class=&#34;even&#34;&gt;&#xA;&lt;td&gt;v_02&lt;/td&gt;&#xA;&lt;td&gt;36 ChatGPT items + 12 Core Closure Audit items&lt;/td&gt;&#xA;&lt;td&gt;ChatGPT&lt;/td&gt;&#xA;&lt;/tr&gt;&#xA;&lt;tr class=&#34;odd&#34;&gt;&#xA;&lt;td&gt;v_03&lt;/td&gt;&#xA;&lt;td&gt;27 DeepSeek additions: A10–A12, W₁, coaxiality, κ, L_γ, Δ_nc, h_KS, δ, Λ_bal, glossary, conditions&lt;/td&gt;&#xA;&lt;td&gt;DeepSeek v1&lt;/td&gt;&#xA;&lt;/tr&gt;&#xA;&lt;tr class=&#34;even&#34;&gt;&#xA;&lt;td&gt;v_04&lt;/td&gt;&#xA;&lt;td&gt;10 DeepSeek v2 comments + 8 Level II tasks: pers(r), A∝√M_b, SPARC, Θ_μν, S_USA, G, ξ(q), uncomputability&lt;/td&gt;&#xA;&lt;td&gt;DeepSeek v2 + Level II&lt;/td&gt;&#xA;&lt;/tr&gt;&#xA;&lt;tr class=&#34;odd&#34;&gt;&#xA;&lt;td&gt;v_06&lt;/td&gt;&#xA;&lt;td&gt;Autonomous Core Audit: corrected Λ_cas, h_KS, product criterion, Δ_H, Λ_bal; added a core map and conditions for the next verification.&lt;/td&gt;&#xA;&lt;td&gt;Autonomous Core Audit&lt;/td&gt;&#xA;&lt;/tr&gt;&#xA;&lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;/div&gt;&lt;h3 id=&#34;оглавление&#34;&gt;Contents&lt;/h3&gt;&#xA;&lt;p&gt;0. Preamble: a new foundation&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>USA::Details&#43; Subtleties</title>
+				<link>https://axiomchaos.com/en/documents/details-plus/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/documents/details-plus/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;Block 1. Volitional and motivational qualities (continued)&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;1. Humility&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Slot:&lt;/strong&gt; δ &amp;lt; 0 without resistance. Acceptance of the Learner phase.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Formalization:&lt;/strong&gt; Humility = refusal to fight γ_eff. The agent does not try to reduce the burning of form, but accepts it as a condition of growth. dα/dt = −γ_eff · α, but without η-correction.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Operator:&lt;/strong&gt; Not “I endure.” But “I accept.” If the agent fights the phase, it spends α on resistance. If it accepts it, α goes into N. Action: stop fighting the crisis.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>USA::Galaxies</title>
+				<link>https://axiomchaos.com/en/documents/galaxies/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/documents/galaxies/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;A topological theory of structural actualization:&lt;br&gt;&#xA;from the mathematical core to empirical testing&lt;br&gt;&#xA;on SPARC data&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Version: 2.0 | Date: 02.10.2026 | Classification: internal document&lt;/p&gt;&#xA;&lt;p&gt;Structure: Section I—Empirics | Section II—TDA | Section III—Theory&lt;/p&gt;&#xA;&lt;h2 id=&#34;аннотация&#34;&gt;Abstract&lt;/h2&gt;&#xA;&lt;p&gt;This is an internal record document. It describes the path from the abstract mathematical structure of USA to real astrophysical data and back—to theory. The document consists of three sections. Section I (Empirics) records confirmed results: the derived g_† = 8π²Gk², USA outperforming MOND (ΔAIC = −533), the separateness function s(M_b) as a sigmoid, the phase transition S → S&#39; with separation d = 5.4, two independent channels (mass and history), and a series of negative results. Section II (TDA) records results of topological data analysis on the rotation curves of 175 SPARC galaxies (task series 12W-1 → 12Y-9): b1 as a topological discriminator of states, the transition boundary s_opt ≈ 0.30, classification accuracy of 94%, phase diagrams for all types, optimization for dwarfs, and analysis of borderline cases. Section III (Theory) records open theoretical tasks 13–17 (bridge to general relativity, variational principle, metacascade, ξ(q), uncomputability) in a balanced form—with enough context to continue, without dilution. The document is not intended for publication. It is a working tool for a cold start in a new session.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

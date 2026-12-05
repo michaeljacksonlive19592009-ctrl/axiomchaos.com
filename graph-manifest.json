@@ -47,230 +47,6 @@
     },
     {
       "demo": false,
-      "id": "AXIOM::Article::eight-stages-of-creativity",
-      "references": [],
-      "relations": [],
-      "title": "8 ступеней творчества: где заканчиваются зрители и начинаются авторы",
-      "url": "/articles/eight-stages-of-creativity/index.html"
-    },
-    {
-      "demo": false,
-      "id": "AXIOM::STARS::MichaelJackson",
-      "references": [],
-      "relations": [],
-      "title": "Michael Jackson",
-      "url": "/stars/michael-jackson/index.html"
-    },
-    {
-      "demo": false,
-      "id": "AXIOM::STARS::alexander-pushkin",
-      "references": [],
-      "relations": [],
-      "title": "Александр Пушкин",
-      "url": "/stars/alexander-pushkin/index.html"
-    },
-    {
-      "demo": false,
-      "id": "AXIOM::STARS::albert-einstein",
-      "references": [],
-      "relations": [],
-      "title": "Альберт Эйнштейн",
-      "url": "/stars/albert-einstein/index.html"
-    },
-    {
-      "demo": false,
-      "id": "AXIOM::Article::safety-without-cost",
-      "references": [],
-      "relations": [],
-      "title": "Безопасность без цены: как мы вырастили поколение, которое не едет",
-      "url": "/articles/safety-without-cost/index.html"
-    },
-    {
-      "demo": false,
-      "id": "AXIOM::Article::eight-billion-drivers",
-      "references": [],
-      "relations": [],
-      "title": "Восемь миллиардов водителей, которые не умеют водить",
-      "url": "/articles/eight-billion-drivers/index.html"
-    },
-    {
-      "demo": false,
-      "id": "AXIOM::STARS::gautama-buddha",
-      "references": [],
-      "relations": [],
-      "title": "Гаутама Будда",
-      "url": "/stars/gautama-buddha/index.html"
-    },
-    {
-      "demo": false,
-      "id": "AXIOM::Article::soul-as-compressed-skill",
-      "references": [],
-      "relations": [],
-      "title": "Душа — это не архив воспоминаний. Это сжатый навык всех прожитых циклов",
-      "url": "/articles/soul-as-compressed-skill/index.html"
-    },
-    {
-      "demo": false,
-      "id": "AXIOM::Article::mozart-paid-earlier",
-      "references": [],
-      "relations": [],
-      "title": "Завидовать Моцарту бессмысленно. Он просто начал платить цену раньше тебя",
-      "url": "/articles/mozart-paid-earlier/index.html"
-    },
-    {
-      "demo": false,
-      "id": "AXIOM::STARS::elon-musk",
-      "references": [],
-      "relations": [],
-      "title": "Илон Маск",
-      "url": "/stars/elon-musk/index.html"
-    },
-    {
-      "demo": false,
-      "id": "AXIOM::Article::publicity-and-understanding",
-      "references": [],
-      "relations": [],
-      "title": "Как медийность заменила понимание",
-      "url": "/articles/publicity-and-understanding/index.html"
-    },
-    {
-      "demo": false,
-      "id": "AXIOM::Article::magic-at-eye-level",
-      "references": [],
-      "relations": [],
-      "title": "Магия на уровне глаз: как на самом деле продаёт упаковка и почему вы думаете, что выбираете сами",
-      "url": "/articles/magic-at-eye-level/index.html"
-    },
-    {
-      "demo": false,
-      "id": "AXIOM::Article::locked-away",
-      "references": [],
-      "relations": [],
-      "title": "Мы изучаем один мир, но говорим о нём на разных языках",
-      "url": "/articles/locked-away/index.html"
-    },
-    {
-      "demo": false,
-      "id": "USA::Lecture::012",
-      "references": [],
-      "relations": [],
-      "title": "О творчестве, ошибках и наследовании опыта",
-      "url": "/lectures/012/index.html"
-    },
-    {
-      "demo": false,
-      "id": "AXIOM::Article::michael-and-nirvana",
-      "references": [],
-      "relations": [],
-      "title": "Они заплатили цену, которую не может потянуть почти никто: как Майкл Джексон и Курт Кобейн стали теми, кем стали",
-      "url": "/articles/michael-and-nirvana/index.html"
-    },
-    {
-      "demo": false,
-      "id": "AXIOM::Article::understanding-michael",
-      "references": [],
-      "relations": [],
-      "title": "Почему мир понял Майкла только когда его не стало",
-      "url": "/articles/understanding-michael/index.html"
-    },
-    {
-      "demo": false,
-      "id": "AXIOM::Article::market-and-art",
-      "references": [],
-      "relations": [],
-      "title": "Почему рынок не понимает искусство: анатомия внешней оценки творчества",
-      "url": "/articles/market-and-art/index.html"
-    },
-    {
-      "demo": false,
-      "id": "AXIOM::STARS::prince",
-      "references": [],
-      "relations": [],
-      "title": "Принс",
-      "url": "/stars/prince/index.html"
-    },
-    {
-      "demo": false,
-      "id": "USA::Lecture::013",
-      "references": [],
-      "relations": [],
-      "title": "Пульсация",
-      "url": "/lectures/013/index.html"
-    },
-    {
-      "demo": false,
-      "id": "AXIOM::Article::chance-and-causality",
-      "references": [],
-      "relations": [],
-      "title": "Случайности не случайны. И случайны тоже",
-      "url": "/articles/chance-and-causality/index.html"
-    },
-    {
-      "demo": false,
-      "id": "AXIOM::STARS::steve-jobs",
-      "references": [],
-      "relations": [],
-      "title": "Стив Джобс",
-      "url": "/stars/steve-jobs/index.html"
-    },
-    {
-      "demo": false,
-      "id": "AXIOM::Article::confidence",
-      "references": [],
-      "relations": [],
-      "title": "Уверенность — симптом некомпетентности. Сомнение — симптом роста. Проверьте, на каком вы этапе",
-      "url": "/articles/confidence/index.html"
-    },
-    {
-      "demo": false,
-      "id": "AXIOM::Article::one-world-many-languages",
-      "references": [],
-      "relations": [],
-      "title": "Учёные не понимают друг друга. Но язык, который их помирит, уже изобретён. Просто его надо принять как данность.",
-      "url": "/articles/one-world-many-languages/index.html"
-    },
-    {
-      "demo": false,
-      "id": "AXIOM::Article::formal-model-of-creativity",
-      "references": [],
-      "relations": [],
-      "title": "Формальная модель творчества: как его перевести на язык математики",
-      "url": "/articles/formal-model-of-creativity/index.html"
-    },
-    {
-      "demo": false,
-      "id": "AXIOM::Article::formula-of-creativity",
-      "references": [],
-      "relations": [],
-      "title": "Формула творчества: когда цена становится смыслом",
-      "url": "/articles/formula-of-creativity/index.html"
-    },
-    {
-      "demo": false,
-      "id": "AXIOM::Article::economy-of-the-soul",
-      "references": [],
-      "relations": [],
-      "title": "Экономика Души: Почему Вселенная не хранит мусор, а ошибки — это единственная валюта вечности",
-      "url": "/articles/economy-of-the-soul/index.html"
-    },
-    {
-      "demo": false,
-      "id": "USA::Article::import-780c7544bc755f58",
-      "references": [],
-      "relations": [],
-      "title": "Физика вращения галактик — контроль импорта",
-      "url": "/articles/import-780c7544bc755f58/index.html"
-    },
-    {
-      "demo": false,
-      "id": "USA::Article::topological-dnns",
-      "references": [],
-      "relations": [],
-      "title": "Топологическое измерение глубоких нейронных сетей с помощью персистентных гомологий",
-      "url": "/articles/topological-dnns/index.html"
-    },
-    {
-      "demo": false,
       "id": "USA::Box::TasksABC",
       "references": [],
       "relations": [],
@@ -384,6 +160,22 @@
       "relations": [],
       "title": "Автопилот",
       "url": "/ttx/models-3/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::axiomatics-soul",
+      "references": [],
+      "relations": [],
+      "title": "Аксиоматика души. Допущение, меняющее всё. Что, если душа — не объект, который необходимо обнаружить, а процесс, который необходимо описать?",
+      "url": "/articles/axiomatics-soul/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::axiomatics-ai",
+      "references": [],
+      "relations": [],
+      "title": "Аксиоматика и нейросети. От накопления знаний к обнаружению закономерностей",
+      "url": "/articles/axiomatics-ai/index.html"
     },
     {
       "demo": false,
@@ -653,6 +445,14 @@
     },
     {
       "demo": false,
+      "id": "AXIOM::Publication::deja-vu",
+      "references": [],
+      "relations": [],
+      "title": "Дежавю и детские воспоминания о прошлых жизнях: сбой матрицы или реальная память структуры?",
+      "url": "/articles/deja-vu/index.html"
+    },
+    {
+      "demo": false,
       "id": "USA::Theory::Old::premise-8",
       "references": [
         {
@@ -756,14 +556,6 @@
     },
     {
       "demo": false,
-      "id": null,
-      "references": [],
-      "relations": [],
-      "title": "Дизайн/Код",
-      "url": "/design-code/index.html"
-    },
-    {
-      "demo": false,
       "id": "USA::Article::talent-and-comfort",
       "references": [],
       "relations": [],
@@ -818,19 +610,12 @@
       "url": "/articles/cycle-into-conditions/index.html"
     },
     {
-      "demo": true,
-      "id": "demo::reading-status",
+      "demo": false,
+      "id": "AXIOM::Publication::quantum-afterlife",
       "references": [],
-      "relations": [
-        {
-          "evidence": "Демонстрация входящей связи; научное отношение не утверждается.",
-          "status": "DEMO",
-          "target": "USA::Meta::Language",
-          "type": "EXTENDS"
-        }
-      ],
-      "title": "Как читать статусы утверждений",
-      "url": "/articles/demo-method/index.html"
+      "relations": [],
+      "title": "Квантовая физика уже доказала загробную жизнь, но учёные боятся произнести это вслух",
+      "url": "/articles/quantum-afterlife/index.html"
     },
     {
       "demo": false,
@@ -878,6 +663,14 @@
       "relations": [],
       "title": "Кризис — это не падение цены: как топология видит обвал рынка за дни до его начала",
       "url": "/articles/market-connections/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::cancel-culture",
+      "references": [],
+      "relations": [],
+      "title": "Культура отмены и хейт в соцсетях: как древний грех осуждения стал главным топливом интернета",
+      "url": "/articles/cancel-culture/index.html"
     },
     {
       "demo": false,
@@ -1068,6 +861,14 @@
     },
     {
       "demo": false,
+      "id": "AXIOM::Publication::manifestation-marathons",
+      "references": [],
+      "relations": [],
+      "title": "Манифестация желаний и марафоны успеха: почему визуализация богатства ломает людям судьбу",
+      "url": "/articles/manifestation-marathons/index.html"
+    },
+    {
+      "demo": false,
       "id": "USA::Theory::Old::science-1",
       "references": [
         {
@@ -1141,6 +942,14 @@
     },
     {
       "demo": false,
+      "id": "AXIOM::Publication::billionaires-immortality",
+      "references": [],
+      "relations": [],
+      "title": "Миллиардеры покупают бессмертие, но боятся заглянуть за порог. Главная ошибка биохакинга",
+      "url": "/articles/billionaires-immortality/index.html"
+    },
+    {
+      "demo": false,
       "id": "USA::Theory::Old::models-7",
       "references": [
         {
@@ -1175,6 +984,14 @@
     },
     {
       "demo": false,
+      "id": "AXIOM::Publication::ai-took-your-soul",
+      "references": [],
+      "relations": [],
+      "title": "Нейросеть не украла твою работу — она забрала твою душу. Почему ИИ пугает нас сильнее смерти",
+      "url": "/articles/ai-took-your-soul/index.html"
+    },
+    {
+      "demo": false,
       "id": "USA::Theory::Old::phil-2",
       "references": [
         {
@@ -1204,14 +1021,6 @@
     },
     {
       "demo": false,
-      "id": null,
-      "references": [],
-      "relations": [],
-      "title": "О редакции",
-      "url": "/editorial/index.html"
-    },
-    {
-      "demo": false,
       "id": "USA::Article::absolute-coherence",
       "references": [],
       "relations": [],
@@ -1236,6 +1045,22 @@
     },
     {
       "demo": false,
+      "id": "AXIOM::Publication::chatgpt-genius",
+      "references": [],
+      "relations": [],
+      "title": "Почему ChatGPT умнее большинства людей, но никогда не станет гением",
+      "url": "/articles/chatgpt-genius/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::time-after-2020",
+      "references": [],
+      "relations": [],
+      "title": "Почему время ускорилось после 2020 года: как информационный шум сжимает нашу реальность",
+      "url": "/articles/time-after-2020/index.html"
+    },
+    {
+      "demo": false,
       "id": "USA::Article::ai-black-box",
       "references": [],
       "relations": [],
@@ -1257,21 +1082,6 @@
       "relations": [],
       "title": "Проблемы человечества в ИИ: почему мы уперлись в линейность, а решение лежит в топологии",
       "url": "/articles/combinatorial-explosion/index.html"
-    },
-    {
-      "demo": true,
-      "id": "demo::validation",
-      "references": [],
-      "relations": [
-        {
-          "evidence": "Только демонстрация навигации между документами.",
-          "status": "DEMO",
-          "target": "USA::Meta::Language",
-          "type": "USES_METHOD"
-        }
-      ],
-      "title": "Проверка на реальных данных: маршрут",
-      "url": "/articles/demo-question/index.html"
     },
     {
       "demo": false,
@@ -1597,66 +1407,6 @@
       "url": "/ttx/glossary/index.html"
     },
     {
-      "demo": true,
-      "id": "demo::demo-archive",
-      "references": [],
-      "relations": [
-        {
-          "evidence": "Только проверка интерфейса связей.",
-          "status": "DEMO",
-          "target": "USA::Meta::Language",
-          "type": "EXTENDS"
-        }
-      ],
-      "title": "Тест: Архив исследовательской версии",
-      "url": "/articles/demo-archive/index.html"
-    },
-    {
-      "demo": true,
-      "id": "demo::demo-source",
-      "references": [],
-      "relations": [
-        {
-          "evidence": "Только проверка интерфейса связей.",
-          "status": "DEMO",
-          "target": "USA::Meta::Language",
-          "type": "EXTENDS"
-        }
-      ],
-      "title": "Тест: Источники и воспроизводимость",
-      "url": "/articles/demo-source/index.html"
-    },
-    {
-      "demo": true,
-      "id": "demo::demo-model",
-      "references": [],
-      "relations": [
-        {
-          "evidence": "Только проверка интерфейса связей.",
-          "status": "DEMO",
-          "target": "USA::Meta::Language",
-          "type": "EXTENDS"
-        }
-      ],
-      "title": "Тест: Модель и условия применимости",
-      "url": "/articles/demo-model/index.html"
-    },
-    {
-      "demo": true,
-      "id": "demo::demo-limits",
-      "references": [],
-      "relations": [
-        {
-          "evidence": "Только проверка интерфейса связей.",
-          "status": "DEMO",
-          "target": "USA::Meta::Language",
-          "type": "EXTENDS"
-        }
-      ],
-      "title": "Тест: Ограничения интерпретации",
-      "url": "/articles/demo-limits/index.html"
-    },
-    {
       "demo": false,
       "id": "USA::Article::topology-instead-of-statistics",
       "references": [],
@@ -1957,6 +1707,344 @@
       "relations": [],
       "title": "Что не укладывается в аксиоматику: смысл, ценность и другой человек",
       "url": "/articles/limits-of-axiomatics/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::axiomatics-method",
+      "references": [],
+      "relations": [],
+      "title": "Аксиоматика. Истоки, применение и будущее",
+      "url": "/articles/axiomatics-method/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::eight-stages-of-creativity",
+      "references": [],
+      "relations": [],
+      "title": "8 ступеней творчества: где заканчиваются зрители и начинаются авторы",
+      "url": "/articles/eight-stages-of-creativity/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::STARS::MichaelJackson",
+      "references": [],
+      "relations": [],
+      "title": "Michael Jackson",
+      "url": "/stars/michael-jackson/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::STARS::alexander-pushkin",
+      "references": [],
+      "relations": [],
+      "title": "Александр Пушкин",
+      "url": "/stars/alexander-pushkin/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::STARS::albert-einstein",
+      "references": [],
+      "relations": [],
+      "title": "Альберт Эйнштейн",
+      "url": "/stars/albert-einstein/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::safety-without-cost",
+      "references": [],
+      "relations": [],
+      "title": "Безопасность без цены: как мы вырастили поколение, которое не едет",
+      "url": "/articles/safety-without-cost/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::eight-billion-drivers",
+      "references": [],
+      "relations": [],
+      "title": "Восемь миллиардов водителей, которые не умеют водить",
+      "url": "/articles/eight-billion-drivers/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::STARS::gautama-buddha",
+      "references": [],
+      "relations": [],
+      "title": "Гаутама Будда",
+      "url": "/stars/gautama-buddha/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::soul-as-compressed-skill",
+      "references": [],
+      "relations": [],
+      "title": "Душа — это не архив воспоминаний. Это сжатый навык всех прожитых циклов",
+      "url": "/articles/soul-as-compressed-skill/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::mozart-paid-earlier",
+      "references": [],
+      "relations": [],
+      "title": "Завидовать Моцарту бессмысленно. Он просто начал платить цену раньше тебя",
+      "url": "/articles/mozart-paid-earlier/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::STARS::elon-musk",
+      "references": [],
+      "relations": [],
+      "title": "Илон Маск",
+      "url": "/stars/elon-musk/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::publicity-and-understanding",
+      "references": [],
+      "relations": [],
+      "title": "Как медийность заменила понимание",
+      "url": "/articles/publicity-and-understanding/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::magic-at-eye-level",
+      "references": [],
+      "relations": [],
+      "title": "Магия на уровне глаз: как на самом деле продаёт упаковка и почему вы думаете, что выбираете сами",
+      "url": "/articles/magic-at-eye-level/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::locked-away",
+      "references": [],
+      "relations": [],
+      "title": "Мы изучаем один мир, но говорим о нём на разных языках",
+      "url": "/articles/locked-away/index.html"
+    },
+    {
+      "demo": false,
+      "id": "USA::Lecture::012",
+      "references": [],
+      "relations": [],
+      "title": "О творчестве, ошибках и наследовании опыта",
+      "url": "/lectures/012/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::michael-and-nirvana",
+      "references": [],
+      "relations": [],
+      "title": "Они заплатили цену, которую не может потянуть почти никто: как Майкл Джексон и Курт Кобейн стали теми, кем стали",
+      "url": "/articles/michael-and-nirvana/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::understanding-michael",
+      "references": [],
+      "relations": [],
+      "title": "Почему мир понял Майкла только когда его не стало",
+      "url": "/articles/understanding-michael/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::market-and-art",
+      "references": [],
+      "relations": [],
+      "title": "Почему рынок не понимает искусство: анатомия внешней оценки творчества",
+      "url": "/articles/market-and-art/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::STARS::prince",
+      "references": [],
+      "relations": [],
+      "title": "Принс",
+      "url": "/stars/prince/index.html"
+    },
+    {
+      "demo": false,
+      "id": "USA::Lecture::013",
+      "references": [],
+      "relations": [],
+      "title": "Пульсация",
+      "url": "/lectures/013/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::chance-and-causality",
+      "references": [],
+      "relations": [],
+      "title": "Случайности не случайны. И случайны тоже",
+      "url": "/articles/chance-and-causality/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::STARS::steve-jobs",
+      "references": [],
+      "relations": [],
+      "title": "Стив Джобс",
+      "url": "/stars/steve-jobs/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::confidence",
+      "references": [],
+      "relations": [],
+      "title": "Уверенность — симптом некомпетентности. Сомнение — симптом роста. Проверьте, на каком вы этапе",
+      "url": "/articles/confidence/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::one-world-many-languages",
+      "references": [],
+      "relations": [],
+      "title": "Учёные не понимают друг друга. Но язык, который их помирит, уже изобретён. Просто его надо принять как данность.",
+      "url": "/articles/one-world-many-languages/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::formal-model-of-creativity",
+      "references": [],
+      "relations": [],
+      "title": "Формальная модель творчества: как его перевести на язык математики",
+      "url": "/articles/formal-model-of-creativity/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::formula-of-creativity",
+      "references": [],
+      "relations": [],
+      "title": "Формула творчества: когда цена становится смыслом",
+      "url": "/articles/formula-of-creativity/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Article::economy-of-the-soul",
+      "references": [],
+      "relations": [],
+      "title": "Экономика Души: Почему Вселенная не хранит мусор, а ошибки — это единственная валюта вечности",
+      "url": "/articles/economy-of-the-soul/index.html"
+    },
+    {
+      "demo": false,
+      "id": "USA::Article::import-780c7544bc755f58",
+      "references": [],
+      "relations": [],
+      "title": "Физика вращения галактик — контроль импорта",
+      "url": "/articles/import-780c7544bc755f58/index.html"
+    },
+    {
+      "demo": false,
+      "id": "USA::Article::topological-dnns",
+      "references": [],
+      "relations": [],
+      "title": "Топологическое измерение глубоких нейронных сетей с помощью персистентных гомологий",
+      "url": "/articles/topological-dnns/index.html"
+    },
+    {
+      "demo": false,
+      "id": null,
+      "references": [],
+      "relations": [],
+      "title": "Дизайн/Код",
+      "url": "/design-code/index.html"
+    },
+    {
+      "demo": true,
+      "id": "demo::reading-status",
+      "references": [],
+      "relations": [
+        {
+          "evidence": "Демонстрация входящей связи; научное отношение не утверждается.",
+          "status": "DEMO",
+          "target": "USA::Meta::Language",
+          "type": "EXTENDS"
+        }
+      ],
+      "title": "Как читать статусы утверждений",
+      "url": "/articles/demo-method/index.html"
+    },
+    {
+      "demo": false,
+      "id": null,
+      "references": [],
+      "relations": [],
+      "title": "О редакции",
+      "url": "/editorial/index.html"
+    },
+    {
+      "demo": true,
+      "id": "demo::validation",
+      "references": [],
+      "relations": [
+        {
+          "evidence": "Только демонстрация навигации между документами.",
+          "status": "DEMO",
+          "target": "USA::Meta::Language",
+          "type": "USES_METHOD"
+        }
+      ],
+      "title": "Проверка на реальных данных: маршрут",
+      "url": "/articles/demo-question/index.html"
+    },
+    {
+      "demo": true,
+      "id": "demo::demo-archive",
+      "references": [],
+      "relations": [
+        {
+          "evidence": "Только проверка интерфейса связей.",
+          "status": "DEMO",
+          "target": "USA::Meta::Language",
+          "type": "EXTENDS"
+        }
+      ],
+      "title": "Тест: Архив исследовательской версии",
+      "url": "/articles/demo-archive/index.html"
+    },
+    {
+      "demo": true,
+      "id": "demo::demo-source",
+      "references": [],
+      "relations": [
+        {
+          "evidence": "Только проверка интерфейса связей.",
+          "status": "DEMO",
+          "target": "USA::Meta::Language",
+          "type": "EXTENDS"
+        }
+      ],
+      "title": "Тест: Источники и воспроизводимость",
+      "url": "/articles/demo-source/index.html"
+    },
+    {
+      "demo": true,
+      "id": "demo::demo-model",
+      "references": [],
+      "relations": [
+        {
+          "evidence": "Только проверка интерфейса связей.",
+          "status": "DEMO",
+          "target": "USA::Meta::Language",
+          "type": "EXTENDS"
+        }
+      ],
+      "title": "Тест: Модель и условия применимости",
+      "url": "/articles/demo-model/index.html"
+    },
+    {
+      "demo": true,
+      "id": "demo::demo-limits",
+      "references": [],
+      "relations": [
+        {
+          "evidence": "Только проверка интерфейса связей.",
+          "status": "DEMO",
+          "target": "USA::Meta::Language",
+          "type": "EXTENDS"
+        }
+      ],
+      "title": "Тест: Ограничения интерпретации",
+      "url": "/articles/demo-limits/index.html"
     },
     {
       "demo": false,

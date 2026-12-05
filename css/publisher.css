@@ -1,0 +1,16 @@
+.publisher-format{display:inline-block;color:#333;font:inherit;letter-spacing:inherit;margin-left:1em}.publisher-passport{padding:16px clamp(20px,5vw,80px);border-bottom:1px solid #b7b7b7;background:white;font-size:13px;color:#333}.publisher-passport .membership-line{display:flex;gap:8px;flex-wrap:wrap}.publisher-passport .publisher-format{margin-left:12px}
+
+.footer-telegram{display:inline-flex;align-items:center;gap:12px;color:#111;text-decoration:none;white-space:nowrap}.footer-telegram img{width:30px;height:30px;flex:none}.footer-telegram:hover span{text-decoration:underline}
+
+/* Isolated passport component: legacy .material-meta column/grid rules must not apply. */
+.axiom-passport{width:100%;max-width:none}
+.publication-meta-strip{display:flex;flex-flow:row nowrap;align-items:baseline;gap:0;width:100%;max-width:100%;min-width:0;margin:24px 0 0;padding:0 0 8px;border:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;font:13px/1.6 var(--ui-sans);color:#111;background:transparent;letter-spacing:.03em}
+.publication-meta-strip>.publication-meta-field{display:inline-flex;flex:0 0 auto;flex-flow:row nowrap;align-items:baseline;gap:7px;min-width:max-content;margin:0;padding:0;border:0;white-space:nowrap}
+.publication-meta-strip>.publication-meta-field+.publication-meta-field{margin-inline-start:24px;padding-inline-start:24px;border-inline-start:1px solid var(--line,#b7b7b7)}
+.publication-meta-label{font:8px/1.5 var(--ui-sans);color:#777;letter-spacing:.02em;text-transform:uppercase;white-space:nowrap;background:transparent}
+.publication-meta-value,.publication-meta-topics{font:inherit;white-space:nowrap;background:transparent}
+.publication-meta-strip a,.publication-meta-strip .graph-trigger{font:inherit;color:inherit;white-space:nowrap;overflow-wrap:normal;word-break:normal;background:transparent}
+.publication-meta-topics a{text-decoration:none}.publication-meta-topics a:hover,.publication-meta-topics a:focus-visible{text-decoration:underline}
+.prose [data-toc-landmark],.prose :is(h5,h6){scroll-margin-top:calc(var(--site-header-height,80px) + 35px)}
+
+.publisher-passport{display:flex;align-items:center;gap:36px;flex-wrap:wrap}.publisher-date{white-space:nowrap;font:inherit}

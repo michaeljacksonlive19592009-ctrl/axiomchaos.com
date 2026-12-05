@@ -10,98 +10,154 @@
 		
 		
 		
-			<lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sat, 05 Dec 2026 06:15:21 +0000</lastBuildDate>
 		
 			<atom:link href="https://axiomchaos.com/topics/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>Creativity</title>
-				<link>https://axiomchaos.com/topics/creativity/</link>
-				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://axiomchaos.com/topics/creativity/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>PR</title>
-				<link>https://axiomchaos.com/topics/pr/</link>
-				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://axiomchaos.com/topics/pr/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Дизайн</title>
-				<link>https://axiomchaos.com/topics/design/</link>
-				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://axiomchaos.com/topics/design/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Душа</title>
-				<link>https://axiomchaos.com/topics/soul/</link>
-				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://axiomchaos.com/topics/soul/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Искусство</title>
-				<link>https://axiomchaos.com/topics/art/</link>
-				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://axiomchaos.com/topics/art/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Мета-язык</title>
-				<link>https://axiomchaos.com/topics/meta/</link>
-				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://axiomchaos.com/topics/meta/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Методология</title>
-				<link>https://axiomchaos.com/topics/methodology/</link>
-				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://axiomchaos.com/topics/methodology/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Разборы</title>
-				<link>https://axiomchaos.com/topics/analysis/</link>
-				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://axiomchaos.com/topics/analysis/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Физика</title>
-				<link>https://axiomchaos.com/topics/physics/</link>
-				<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-				<guid>https://axiomchaos.com/topics/physics/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>USA::Box</title>
 				<link>https://axiomchaos.com/topics/box/</link>
-				<pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
 				<guid>https://axiomchaos.com/topics/box/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>USA::Core</title>
 				<link>https://axiomchaos.com/topics/core/</link>
-				<pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
 				<guid>https://axiomchaos.com/topics/core/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Топология</title>
-				<link>https://axiomchaos.com/topics/topology/</link>
-				<pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-				<guid>https://axiomchaos.com/topics/topology/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Аксиоматика</title>
 				<link>https://axiomchaos.com/topics/axiomatics/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
 				<guid>https://axiomchaos.com/topics/axiomatics/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Биология</title>
+				<link>https://axiomchaos.com/topics/biology/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/topics/biology/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Душа</title>
+				<link>https://axiomchaos.com/topics/soul/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/topics/soul/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Искусство</title>
+				<link>https://axiomchaos.com/topics/art/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/topics/art/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Карма</title>
+				<link>https://axiomchaos.com/topics/karma/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/topics/karma/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Кибернетика</title>
+				<link>https://axiomchaos.com/topics/cybernetics/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/topics/cybernetics/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Мета-язык</title>
+				<link>https://axiomchaos.com/topics/meta/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/topics/meta/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Методология</title>
+				<link>https://axiomchaos.com/topics/methodology/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/topics/methodology/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Оккультизм</title>
+				<link>https://axiomchaos.com/topics/occultism/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/topics/occultism/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Про нейросети</title>
+				<link>https://axiomchaos.com/topics/neural-networks/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/topics/neural-networks/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Психология</title>
+				<link>https://axiomchaos.com/topics/psychology/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/topics/psychology/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Реинкарнация</title>
+				<link>https://axiomchaos.com/topics/reincarnation/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/topics/reincarnation/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Религия</title>
+				<link>https://axiomchaos.com/topics/religion/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/topics/religion/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Топология</title>
+				<link>https://axiomchaos.com/topics/topology/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/topics/topology/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Физика</title>
+				<link>https://axiomchaos.com/topics/physics/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/topics/physics/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Creativity</title>
+				<link>https://axiomchaos.com/topics/creativity/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/topics/creativity/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>PR</title>
+				<link>https://axiomchaos.com/topics/pr/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/topics/pr/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Дизайн</title>
+				<link>https://axiomchaos.com/topics/design/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/topics/design/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Разборы</title>
+				<link>https://axiomchaos.com/topics/analysis/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/topics/analysis/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -126,13 +182,6 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Биология</title>
-				<link>https://axiomchaos.com/topics/biology/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://axiomchaos.com/topics/biology/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Буддизм</title>
 				<link>https://axiomchaos.com/topics/buddhism/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -154,24 +203,10 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Карма</title>
-				<link>https://axiomchaos.com/topics/karma/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://axiomchaos.com/topics/karma/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Карточки</title>
 				<link>https://axiomchaos.com/topics/cards/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://axiomchaos.com/topics/cards/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Кибернетика</title>
-				<link>https://axiomchaos.com/topics/cybernetics/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://axiomchaos.com/topics/cybernetics/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -196,24 +231,10 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Оккультизм</title>
-				<link>https://axiomchaos.com/topics/occultism/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://axiomchaos.com/topics/occultism/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Педагогика</title>
 				<link>https://axiomchaos.com/topics/pedagogy/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://axiomchaos.com/topics/pedagogy/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Про нейросети</title>
-				<link>https://axiomchaos.com/topics/neural-networks/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://axiomchaos.com/topics/neural-networks/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -224,31 +245,10 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Психология</title>
-				<link>https://axiomchaos.com/topics/psychology/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://axiomchaos.com/topics/psychology/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Реинкарнация</title>
-				<link>https://axiomchaos.com/topics/reincarnation/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://axiomchaos.com/topics/reincarnation/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Реклама</title>
 				<link>https://axiomchaos.com/topics/advertising/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://axiomchaos.com/topics/advertising/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Религия</title>
-				<link>https://axiomchaos.com/topics/religion/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://axiomchaos.com/topics/religion/</guid>
 				<description></description>
 			</item>
 			<item>

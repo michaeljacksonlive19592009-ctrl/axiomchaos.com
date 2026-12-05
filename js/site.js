@@ -25,7 +25,7 @@ function initArticleToc() {
   const article = $('#article-text');
   if (!toc || !list || !article) return;
 
-  const mobile = matchMedia('(max-width:680px)');
+  const mobile = matchMedia('(max-width:720px)');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const header = $('.owner-header');
   const links = new Map();
@@ -41,7 +41,7 @@ function initArticleToc() {
     });
   }
 
-  const sections = $$('h2[id],h3[id],h4[id]', article)
+  const sections = $$('h2[id],h3[id],h4[id],h5[id],h6[id],[data-toc-landmark][id]', article)
     .filter(heading => links.has(heading.id));
   if (!sections.length) return;
   toc.open = !mobile.matches;

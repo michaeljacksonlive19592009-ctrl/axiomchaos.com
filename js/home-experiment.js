@@ -30,43 +30,6 @@
   button.addEventListener('click',()=>setExpanded(!expanded));apply(expanded);
   const controller={element:root,setExpanded,get expanded(){return expanded},settle:animation.stop};photos.push(controller);return controller;
  }
- function fitExcerpt(slot){
-  const output=slot.querySelector('[data-excerpt-text]');
-  const words=slot.querySelector('[data-excerpt-source]').content.textContent.trim().split(/\s+/u);
-  const continued=slot.hasAttribute('data-excerpt-continued');
-  function fit(){
-   const limit=slot.getBoundingClientRect().height;
-   output.style.maxHeight='none';
-   function render(count){
-    output.textContent=count ? words.slice(0,count).join(' ')+(count<words.length||continued?'…':'') : '';
-    return output.getBoundingClientRect().height<=limit+.5;
-   }
-   if(!limit){
-    output.textContent='';
-   }else if(!render(words.length)){
-    let low=0,high=words.length;
-    while(high-low>1){
-     const mid=Math.floor((low+high)/2);
-     if(render(mid))low=mid;
-     else high=mid;
-    }
-    render(low);
-   }
-   output.style.maxHeight='';
-  }
-  return fit;
- }
- const excerpts=new Map(Array.from(document.querySelectorAll('[data-fit-excerpt]'),slot=>[slot,fitExcerpt(slot)]));
- if(excerpts.size){
-  excerpts.forEach(fit=>fit());
-  if(typeof ResizeObserver==='function'){
-   const observer=new ResizeObserver(entries=>entries.forEach(({target})=>excerpts.get(target)()));
-   excerpts.forEach((_,slot)=>observer.observe(slot));
-  }else{
-   addEventListener('resize',()=>excerpts.forEach(fit=>fit()),{passive:true});
-  }
-  document.fonts?.ready.then(()=>excerpts.forEach(fit=>fit()));
- }
  document.querySelectorAll('[data-xp-photo]').forEach(photo);
  if(typeof addEventListener==='function')addEventListener('resize',()=>photos.forEach(c=>c.settle()),{passive:true});
  globalThis.USAHomeExperiment={intros,photos};

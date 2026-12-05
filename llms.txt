@@ -1,47 +1,127 @@
 # AXIOM / CHAOS
+Двуязычная исследовательская и редакционная платформа.
 
-> Author research, scientific documents, lectures and an accessible Theory of Creative Chaos archive. Statements retain their author-provided research status.
+- [USA-Meta: мета-язык, ядро, мост к физике](https://axiomchaos.com/articles/meta/): Единый документ: мета-язык, математическое ядро и мост к физике. Iteration 8 — интеграция результатов Level I–III.
+- [USA:: Box — Level I–II. Математическое ядро и мост к физике. Core Freeze v1.1 — прилагается](https://axiomchaos.com/documents/box-tasks-abc/): Математическое ядро и мост к физике. Задачи A–C.
+- [USA::Aggregator](https://axiomchaos.com/documents/aggregator/): Онтологический слой: динамика агента в поле.
+- [USA::Box](https://axiomchaos.com/documents/box-level-1/): USA::Box — Level 1
+- [USA::Box](https://axiomchaos.com/documents/box-level-2/): Level II: мост к физике.
+- [USA::Box](https://axiomchaos.com/documents/box/): Каноническая сборка универсальной системы USA::Box.
+- [USA::Cascade](https://axiomchaos.com/documents/cascade/): Каскадный оператор, метакаскад и энергетические применения.
+- [USA::Chaos](https://axiomchaos.com/documents/chaos/): Универсальная рекурсивно-самопродолжающаяся архитектура.
+- [USA::Details+ Тонкости](https://axiomchaos.com/documents/details-plus/): Волевые и мотивационные качества. Тонкости.
+- [USA::Galaxies](https://axiomchaos.com/documents/galaxies/): От математического ядра до эмпирической проверки на данных SPARC.
+- [Автопилот](https://axiomchaos.com/ttx/models-3/): Автопилот
+- [Аксиоматика души. Допущение, меняющее всё. Что, если душа — не объект, который необходимо обнаружить, а процесс, который необходимо описать?](https://axiomchaos.com/articles/axiomatics-soul/): Предположим, что душа — это непрекращающийся импульс, существовавший до рождения человека и продолжающий существовать после его смерти.
+- [Аксиоматика и нейросети. От накопления знаний к обнаружению закономерностей](https://axiomchaos.com/articles/axiomatics-ai/): Наука, философия, искусственный интеллект
+- [Архитектор](https://axiomchaos.com/architect/): Роль, ответственность и исследование в процессе.
+- [Бергсон](https://axiomchaos.com/ttx/phil-3/): Бергсон
+- [Бердяев](https://axiomchaos.com/ttx/phil-5/): Бердяев
+- [Биология](https://axiomchaos.com/ttx/science-4/): Биология
+- [Будда как системный архитектор: как буддизм учит управлять процессором сознания](https://axiomchaos.com/articles/buddhism-cybernetic-driver/): Буддизм как кибернетический драйвер: почему Будда был первым системным архитектором и как работает Восьмеричный путь
+- [Буквы как действия: как научить ребенка видеть структуру мира с детского сада](https://axiomchaos.com/articles/letters-as-actions/): Мы привыкли учить детей буквам как символам.
+- [Водитель и пассажир](https://axiomchaos.com/ttx/models-1/): Водитель и пассажир
+- [Гераклит](https://axiomchaos.com/ttx/phil-1/): Гераклит
+- [ГЛОССАРИЙ](https://axiomchaos.com/glossary/): 
+- [Двухколёсный и трёхколёсный велосипед](https://axiomchaos.com/ttx/models-2/): Двухколёсный и трёхколёсный велосипед
+- [Дежавю и детские воспоминания о прошлых жизнях: сбой матрицы или реальная память структуры?](https://axiomchaos.com/articles/deja-vu/): Вы заходите в незнакомый город, сворачиваете в узкий переулок — и на долю секунды мир словно замирает.
+- [Делай что хочешь. Неси ответственность](https://axiomchaos.com/ttx/premise-8/): Делай что хочешь. Неси ответственность
+- [Дзен-буддизм](https://axiomchaos.com/ttx/phil-8/): Дзен-буддизм
+- [Закон гравитационной ямы: почему комфорт убивает талант](https://axiomchaos.com/articles/talent-and-comfort/): Почему дети гениев часто не становятся гениями, а дети из трущоб добиваются успеха
+- [Импульс или душа](https://axiomchaos.com/ttx/premise-2/): Импульс или душа
+- [Как цикл записывает себя в условия следующего цикла: универсальный механизм, который работает везде](https://axiomchaos.com/articles/cycle-into-conditions/): Универсальный вопрос о том, как цикл записывает себя в условия.
+- [Квантовая физика уже доказала загробную жизнь, но учёные боятся произнести это вслух](https://axiomchaos.com/articles/quantum-afterlife/): На протяжении последних двух столетий наука и религия вели изнурительную холодную войну.
+- [Космология](https://axiomchaos.com/ttx/science-6/): Космология
+- [Кризис — это не падение цены: как топология видит обвал рынка за дни до его начала](https://axiomchaos.com/articles/market-connections/): Разрыв связей вместо обвала котировок.
+- [Культура отмены и хейт в соцсетях: как древний грех осуждения стал главным топливом интернета](https://axiomchaos.com/articles/cancel-culture/): Откройте комментарии под любым резонансным постом в социальной сети.
+- [ЛЕКЦИЯ 001. КАК НАУЧИТЬСЯ ВИДЕТЬ ЦЕЛОЕ](https://axiomchaos.com/lectures/001/): От трёх законов и кубика Рубика — к структурной предсказательности и Агентности наблюдателя
+- [ЛЕКЦИЯ 002. Действующее прошлое](https://axiomchaos.com/lectures/002/): Опыт, поле сопряжения, тёмная материя и пространство возможных ответов
+- [ЛЕКЦИЯ 003. Незавершённое настоящее](https://axiomchaos.com/lectures/003/): От необратимости решения — к навыку Вселенной и неисчерпаемости познания
+- [ЛЕКЦИЯ 004. Исчезнувшая река](https://axiomchaos.com/lectures/004/): Наука, универсальный метаязык и русло исчезнувшей реки
+- [ЛЕКЦИЯ 005. До того, как возник вопрос](https://axiomchaos.com/lectures/005/): Тёмная материя, переходы и пространство научных ответов
+- [ЛЕКЦИЯ 006. Вечность без часов](https://axiomchaos.com/lectures/006/): От структурной необходимости — к новым условиям познания
+- [ЛЕКЦИЯ 007. Словарь котый разворачивает вселенную](https://axiomchaos.com/lectures/007/): От вилки и мухи — к нераскрытым отношениям, структурному тождеству и доказательным маршрутам
+- [ЛЕКЦИЯ 008. Обращение к ученым](https://axiomchaos.com/lectures/008/): 
+- [ЛЕКЦИЯ 009. ДУША, ИМПУЛЬС И СВОБОДА СОБСТВЕННОГО ПУТИ](https://axiomchaos.com/lectures/009/): О человеке: как опыт становится навыком, ошибка — точкой ветвления, а покой — свободным выбором
+- [ЛЕКЦИЯ 010.ДЕЛАЙ ЧТО ХОЧЕШЬ И НЕСИ ОТВЕТСТВЕННОСТЬ](https://axiomchaos.com/lectures/010/): О желании и поиске себя, творчестве как способе познания,
+    когерентности, цене поступка и Корректоре завершённой жизни
+- [ЛЕКЦИЯ 011.О ЛЮБВИ И КОГЕРЕНТНОСТИ](https://axiomchaos.com/lectures/011/): О влюблённости и любви, красоте и гармонии, понимании процесса, глубине вовлечения, творчестве и изменении собственной структуры.
+- [Ловушка «псевдодетскости»: почему чрезмерная защита детей разрушает фундамент их будущего](https://axiomchaos.com/articles/pseudo-childhood/): Как гиперопека, «стерильный» контент и цифровые суррогаты лишают детей необходимого жизненного опыта, программируя целое поколение на тревожность, инфантильность и неспособность к самостоятельной жизни.
+- [Ложь и правда](https://axiomchaos.com/ttx/premise-5/): Ложь и правда
+- [Любовь](https://axiomchaos.com/ttx/love/): Любовь
+- [Манифест :: четырёхточия](https://axiomchaos.com/articles/manifest-four-dots/): Как опечатка стала четвёртым метасимволом интернета
+- [Манифестация желаний и марафоны успеха: почему визуализация богатства ломает людям судьбу](https://axiomchaos.com/articles/manifestation-marathons/): «Закрой глаза, ярко представь пачку денег или ключи от новой машины, отпусти шарик в небо, пропиши аффирмацию сто раз — и Вселенная обязана это исполнить».
+- [Математика хаоса](https://axiomchaos.com/ttx/science-1/): Математика хаоса
+- [Методологическая позиция](https://axiomchaos.com/ttx/framework/): Методологическая позиция
+- [Миллиардеры покупают бессмертие, но боятся заглянуть за порог. Главная ошибка биохакинга](https://axiomchaos.com/articles/billionaires-immortality/): В Кремниевой долине сегодня разворачивается самая дорогая гонка в истории человечества.
+- [Моцарт и предпосылки прошлых циклов](https://axiomchaos.com/ttx/models-7/): Моцарт и предпосылки прошлых циклов
+- [Нейросеть не украла твою работу — она забрала твою душу. Почему ИИ пугает нас сильнее смерти](https://axiomchaos.com/articles/ai-took-your-soul/): Когда в начале XIX века ткачи в Англии громили механические станки, ими двигал понятный, осязаемый страх — страх голода.
+- [Ницше](https://axiomchaos.com/ttx/phil-2/): Ницше
+- [Оператор абсолютной когерентности: как математика описывает просветление и почему Нирвана — это не мистика](https://axiomchaos.com/articles/absolute-coherence/): Оператор абсолютной когерентности — математическое описание Нирваны через дивергенцию Кульбака–Лейблера.
+- [Ошибка индуизма: почему вечная душа — это топологический тупик, а карма — не приговор](https://axiomchaos.com/articles/hinduism-topological-limit/): Индуизм был первой системой, которая нащупала главный закон реальности: информация переживает смерть тела.
+- [Почему «Репка» — это модель порогового перехода, и как сказка учит структуре](https://axiomchaos.com/articles/turnip-threshold/): Мы привыкли считать сказки просто историями для детей.
+- [Почему ChatGPT умнее большинства людей, но никогда не станет гением](https://axiomchaos.com/articles/chatgpt-genius/): Попробуйте задать современной языковой модели вопрос из квантовой электродинамики, попросить перевести сложный юридический контракт на три языка, написать код для нейронной сети и заодно пересказать ключевые идеи Нагарджуны простым языком.
+- [Почему время ускорилось после 2020 года: как информационный шум сжимает нашу реальность](https://axiomchaos.com/articles/time-after-2020/): Вы наверняка ловили себя на этом странном, почти пугающем ощущении: ещё вчера на календаре был январь, вы строили планы на весну — а сегодня вы уже снова покупаете подарки к Новому году.
+- [Почему ИИ — это черный ящик и как топология вскрывает его изнутри](https://axiomchaos.com/articles/ai-black-box/): В этой статье мы разберем, почему трансформеры стали стандартом, почему они превратились в черный ящик и как топологический подход, описанный в системе USA, позволяет вскрыть этот ящик изнутри.
+- [Почему сон сжимает прошлое и расширяет будущее: механика пустоты и полноты](https://axiomchaos.com/articles/sleep-past-future/): Мы привыкли думать, что сон — это пауза между двумя днями.
+- [Проблемы человечества в ИИ: почему мы уперлись в линейность, а решение лежит в топологии](https://axiomchaos.com/articles/combinatorial-explosion/): Комбинаторный взрыв: количество возможных состояний системы растет экспоненциально от числа переменных.
+- [Путь как процесс](https://axiomchaos.com/ttx/premise-7/): Путь как процесс
+- [Риск предмета и язык способа: как не убить сказку, обучая структуре](https://axiomchaos.com/articles/subject-risk-method-language/): Идея учить детей структуре через сказки и буквы сильна.
+- [Сартр](https://axiomchaos.com/ttx/phil-6/): Сартр
+- [Семь параметров, которые отличают Мастера от генератора картинок](https://axiomchaos.com/articles/creator-audit/): Почему количество работ не равно таланту и как это измерить.
+- [Синергетика. Хакен](https://axiomchaos.com/ttx/science-2/): Синергетика. Хакен
+- [Сначала математика, потом цифры: как «Репка» учит ребенка структурному мышлению раньше, чем он научится считать](https://axiomchaos.com/articles/meaning-before-numbers/): Это работает прямо сейчас — в одной очень простой вещи. В сказке.
+- [Сон и галактики: общий оператор превращения истории в условия будущего](https://axiomchaos.com/articles/sleep-and-galaxies/): Параллель между сном и галактиками. Почему галактики не видят сны?
+- [Сон как бухгалтерия души: почему утром ты уже не тот, кто заснул](https://axiomchaos.com/articles/sleep-accounting/): Мы привыкли думать о сне как об отдыхе.
+- [Структура как взаимодействие](https://axiomchaos.com/ttx/premise-4/): Структура как взаимодействие
+- [Творчество как вовлечённость](https://axiomchaos.com/ttx/premise-6/): Творчество как вовлечённость
+- [Теория игр](https://axiomchaos.com/ttx/science-3/): Теория игр
+- [Термины и определения](https://axiomchaos.com/ttx/glossary/): Термины и определения
+- [Топология вместо статистики: почему точные цифры оказались бесполезны там, где решается судьба](https://axiomchaos.com/articles/topology-instead-of-statistics/): Почему точные цифры оказались бесполезны там, где решается судьба, и что приходит им на смену.
+- [Топология души: как работает перерождение, почему Шанти Дэви помнила прошлую жизнь и что такое Нирвана](https://axiomchaos.com/articles/soul-topology/): Механика смерти и перерождения: почему Шанти Дэви помнила прошлую жизнь и что такое Нирвана с точки зрения системы».
+- [Три уровня действия: сделал, вернулся с обратной связью, выстроил отношения](https://axiomchaos.com/articles/three-levels-of-action/): Мы привыкли думать о действии как о чем-то простом.
+- [Уайтхед](https://axiomchaos.com/ttx/phil-4/): Уайтхед
+- [Физиология](https://axiomchaos.com/ttx/science-5/): Физиология
+- [Формула нивелирования талантов: почему комфорт убивает гениальность и как стресс создает титанов](https://axiomchaos.com/articles/talent-leveling/): Формулу нивелирования талантов
+- [Фотон и флуктуации солнца](https://axiomchaos.com/ttx/models-4/): Фотон и флуктуации солнца
+- [Франкл](https://axiomchaos.com/ttx/phil-7/): Франкл
+- [Хаос как фундамент](https://axiomchaos.com/ttx/premise-3/): Хаос как фундамент
+- [Циклическая вселенная](https://axiomchaos.com/ttx/premise-1/): Циклическая вселенная
+- [Цифровое бессмертие или кристалл памяти: к чему приведет накопление мертвых траекторий](https://axiomchaos.com/articles/digital-memory-crystal/): Инвариант навыка сохраняется после обнуления формы.
+- [Что не укладывается в аксиоматику: смысл, ценность и другой человек](https://axiomchaos.com/articles/limits-of-axiomatics/): Система USA описывает действие через строгие механизмы.
+- [Аксиоматика. Истоки, применение и будущее](https://axiomchaos.com/articles/axiomatics-method/): Что такое аксиоматика, как возник аксиоматический метод, кто его развивал и как он используется в современной математике и формальной проверке.
+- [8 ступеней творчества: где заканчиваются зрители и начинаются авторы](https://axiomchaos.com/articles/eight-stages-of-creativity/): Мы привыкли делить мир на две категории: «творческие люди» и «обычные»
+- [Michael Jackson](https://axiomchaos.com/stars/michael-jackson/): Michael Jackson — STARS
+- [Александр Пушкин](https://axiomchaos.com/stars/alexander-pushkin/): Александр Пушкин — STARS
+- [Альберт Эйнштейн](https://axiomchaos.com/stars/albert-einstein/): Альберт Эйнштейн — STARS
+- [Безопасность без цены: как мы вырастили поколение, которое не едет](https://axiomchaos.com/articles/safety-without-cost/): О том, почему безопасность без цены не даёт навыка
+- [Восемь миллиардов водителей, которые не умеют водить](https://axiomchaos.com/articles/eight-billion-drivers/): О том, как навык умирает, а слово остаётся
+- [Гаутама Будда](https://axiomchaos.com/stars/gautama-buddha/): Гаутама Будда — STARS
+- [Душа — это не архив воспоминаний. Это сжатый навык всех прожитых циклов](https://axiomchaos.com/articles/soul-as-compressed-skill/): Бесконечная память — не обязательно сокровище
+- [Завидовать Моцарту бессмысленно. Он просто начал платить цену раньше тебя](https://axiomchaos.com/articles/mozart-paid-earlier/): О Моцарте, накоплении и о том, почему дар — это результат
+- [Илон Маск](https://axiomchaos.com/stars/elon-musk/): Илон Маск — STARS
+- [Как медийность заменила понимание](https://axiomchaos.com/articles/publicity-and-understanding/): Искусство не умерло, но мы постепенно разучились отличать произведение от проекта, построенного вокруг него
+- [Магия на уровне глаз: как на самом деле продаёт упаковка и почему вы думаете, что выбираете сами](https://axiomchaos.com/articles/magic-at-eye-level/): Почему покупатель выбирает ваш товар за секунды до того, как посмотрит на цену, и как я научился управлять этим процессом
+- [Мы изучаем один мир, но говорим о нём на разных языках](https://axiomchaos.com/articles/locked-away/): Почему самые интересные открытия могут скрываться не внутри отдельных наук, а между ними.
+- [О творчестве, ошибках и наследовании опыта](https://axiomchaos.com/lectures/012/): О желании, цене вовлечения, случайности, превращении опыта в навык и о том, что может продолжаться после исчезновения формы.
+- [Они заплатили цену, которую не может потянуть почти никто: как Майкл Джексон и Курт Кобейн стали теми, кем стали](https://axiomchaos.com/articles/michael-and-nirvana/): Когда мы смотрим на людей, изменивших историю музыки, нам легко объяснить их успех исключительным талантом
+- [Почему мир понял Майкла только когда его не стало](https://axiomchaos.com/articles/understanding-michael/): Это статья о том, почему гения не понимают при жизни — и почему смерть снимает помехи, за которыми он был скрыт
+- [Почему рынок не понимает искусство: анатомия внешней оценки творчества](https://axiomchaos.com/articles/market-and-art/): Мы привыкли измерять успех количеством просмотров, лайков и продаж
+- [Принс](https://axiomchaos.com/stars/prince/): Принс — STARS
+- [Пульсация](https://axiomchaos.com/lectures/013/): О первичном сдвиге, фазовых состояниях, Импульсе и Корректоре, границах религиозных и космологических интерпретаций.
+- [Случайности не случайны. И случайны тоже](https://axiomchaos.com/articles/chance-and-causality/): Одна из странностей человеческой жизни заключается в том, что совершенно разные события иногда приводят к одним и тем же результатам
+- [Стив Джобс](https://axiomchaos.com/stars/steve-jobs/): Стив Джобс — STARS
+- [Уверенность — симптом некомпетентности. Сомнение — симптом роста. Проверьте, на каком вы этапе](https://axiomchaos.com/articles/confidence/): Почему одинаковый жизненный путь не означает одинакового развития.
+- [Учёные не понимают друг друга. Но язык, который их помирит, уже изобретён. Просто его надо принять как данность.](https://axiomchaos.com/articles/one-world-many-languages/): Жанр: научпоп · Время чтения: 5 минут
+В 2026 году нейробиолог Вера Толченникова рассказала в подкасте ОСНОВА, как делалась её статья об измерении хаоса в поведении человека:
+«Мы собрали в одной комнате нейробиологов, физиков и математиков
+- [Формальная модель творчества: как его перевести на язык математики](https://axiomchaos.com/articles/formal-model-of-creativity/): Почему одни события бесследно исчезают из памяти, а другие меняют всю дальнейшую жизнь? Почему человек иногда годами возвращается к одной и той же проблеме, а затем неожиданно перестаёт с ней сталкиваться? Что общего между любовью, творчеством и ощущением времени?
+За этими вопросами могут стоять гор
+- [Формула творчества: когда цена становится смыслом](https://axiomchaos.com/articles/formula-of-creativity/): Мы привыкли называть творчеством всё, что делается руками или рождается в голове
+- [Экономика Души: Почему Вселенная не хранит мусор, а ошибки — это единственная валюта вечности](https://axiomchaos.com/articles/economy-of-the-soul/): Мы привыкли думать, что наша память и наш опыт — это огромный склад
+- [Физика вращения галактик — контроль импорта](https://axiomchaos.com/articles/import-780c7544bc755f58/): Технический пример для проверки публикации.
+- [Топологическое измерение глубоких нейронных сетей с помощью персистентных гомологий](https://axiomchaos.com/articles/topological-dnns/): Внутреннее представление глубоких нейронных сетей (DNN) является труднорасшифруемым, что усложняет настройку моделей DNN, контроль процесса их обучения и интерпретацию их выходных данных.
+- [Дизайн/Код](https://axiomchaos.com/design-code/): Дизайн/Код — AXIOM / CHAOS
+- [О редакции](https://axiomchaos.com/editorial/): О редакции — AXIOM / CHAOS
+- [Теория творческого хаоса](https://axiomchaos.com/ttx/): Более поэтическое изложение теории для тех, кто хочет начать с облегчённой версии.
 
-## Main sections
-- [Science](https://axiomchaos.com/science/)
-- [Creativity](https://axiomchaos.com/creativity/)
-- [For scientists](https://axiomchaos.com/meta/)
-- [Lectures](https://axiomchaos.com/lectures/)
-- [Glossary](https://axiomchaos.com/glossary/)
-- [STARS](https://axiomchaos.com/stars/)
-
-## Theory of Creative Chaos
-- [A new vision of creativity as the core of the universe](https://axiomchaos.com/ttx/)
-- [On the theory as a framework for describing all processes](https://axiomchaos.com/ttx/framework/)
-- [1. Premise 1](https://axiomchaos.com/ttx/premise-1/)
-- [2. Impulse or soul](https://axiomchaos.com/ttx/premise-2/)
-- [3. Premise 3](https://axiomchaos.com/ttx/premise-3/)
-- [4. Premise 4](https://axiomchaos.com/ttx/premise-4/)
-- [5. Falsehood as a variable and truth as a constant](https://axiomchaos.com/ttx/premise-5/)
-- [6. Premise 6](https://axiomchaos.com/ttx/premise-6/)
-- [7. Premise 7](https://axiomchaos.com/ttx/premise-7/)
-- [8. Do what you want and take responsibility for it](https://axiomchaos.com/ttx/premise-8/)
-- [1. The Mathematics of Chaos. Theories Supporting Our Position](https://axiomchaos.com/ttx/science-1/)
-- [2. Science 2](https://axiomchaos.com/ttx/science-2/)
-- [3. Science 3](https://axiomchaos.com/ttx/science-3/)
-- [4. Science 4](https://axiomchaos.com/ttx/science-4/)
-- [5. Science 5](https://axiomchaos.com/ttx/science-5/)
-- [6. Science 6](https://axiomchaos.com/ttx/science-6/)
-- [1. Philosophy 1](https://axiomchaos.com/ttx/phil-1/)
-- [2. Philosophy 2](https://axiomchaos.com/ttx/phil-2/)
-- [3. Philosophy 3](https://axiomchaos.com/ttx/phil-3/)
-- [4. Philosophy 4](https://axiomchaos.com/ttx/phil-4/)
-- [5. Philosophy 5](https://axiomchaos.com/ttx/phil-5/)
-- [6. Philosophy 6](https://axiomchaos.com/ttx/phil-6/)
-- [7. Philosophy 7](https://axiomchaos.com/ttx/phil-7/)
-- [8. Philosophy 8](https://axiomchaos.com/ttx/phil-8/)
-- [1. Driver and passenger](https://axiomchaos.com/ttx/models-1/)
-- [2. Two-wheeled and three-wheeled bicycles](https://axiomchaos.com/ttx/models-2/)
-- [3. Autopilot](https://axiomchaos.com/ttx/models-3/)
-- [4. The photon and the Sun’s fluctuations](https://axiomchaos.com/ttx/models-4/)
-- [5. Mozart and the prerequisites of past cycles](https://axiomchaos.com/ttx/models-7/)
-
-## Machine-readable indexes
-- [Sitemap](https://axiomchaos.com/sitemap.xml)
-- [Document graph](https://axiomchaos.com/graph-manifest.json)
-- [English document graph](https://axiomchaos.com/en/graph-manifest.json)

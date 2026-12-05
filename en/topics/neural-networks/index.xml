@@ -10,6 +10,29 @@
 		
 		
 		
+			<lastBuildDate>Sat, 05 Dec 2026 00:49:34 +0000</lastBuildDate>
+		
 			<atom:link href="https://axiomchaos.com/en/topics/neural-networks/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Axiomatics and Neural Networks. From Accumulating Knowledge to Discovering Regularities</title>
+				<link>https://axiomchaos.com/en/articles/axiomatics-ai/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/articles/axiomatics-ai/</guid>
+				<description>&lt;p&gt;&lt;em&gt;Science, philosophy, artificial intelligence&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;In the beginning was the word. But before the word appeared, the letter had to appear. And before the letter—the possibility of distinguishing, connecting, and establishing relationships.&lt;/p&gt;&#xA;&lt;p&gt;This is precisely where axiomatics begins.&lt;/p&gt;&#xA;&lt;p&gt;Humanity created an alphabet of a few dozen symbols with which it became possible to describe a virtually unlimited number of phenomena. The power of the alphabet lies in the potential of its elements to interact, rather than in their number.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>The Neural Network Did Not Steal Your Job—It Took Your Soul. Why AI Frightens Us More Than Death</title>
+				<link>https://axiomchaos.com/en/articles/ai-took-your-soul/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/articles/ai-took-your-soul/</guid>
+				<description>&lt;p&gt;When weavers in England smashed mechanical looms in the early nineteenth century, they were driven by an understandable, tangible fear—the fear of hunger. The loom worked faster than hands, and people feared being left without a crust of bread. But when calculators, ATMs, and automated factory lines appeared in the twentieth century, the world took it calmly. Nobody was gripped by existential horror because a machine multiplied six-digit numbers faster than a mathematics professor.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Why ChatGPT Is Smarter Than Most People but Will Never Become a Genius</title>
+				<link>https://axiomchaos.com/en/articles/chatgpt-genius/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/articles/chatgpt-genius/</guid>
+				<description>&lt;p&gt;Try asking a modern language model a question about quantum electrodynamics, asking it to translate a complex legal contract into three languages, write code for a neural network, and, while it is at it, explain Nagarjuna’s key ideas in simple terms. It will handle all of this in ten seconds. Without fatigue, without irritation, and with an accuracy beyond the reach of ninety-nine percent of the people on the planet.&lt;/p&gt;</description>
+			</item>
 	</channel>
 </rss>
