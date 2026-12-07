@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Комбинаторный взрыв: количество возможных состояний системы растет экспоненциально от числа переменных."><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://axiomchaos.com/articles/combinatorial-explosion/"><link rel="alternate" hreflang="ru" href="https://axiomchaos.com/articles/combinatorial-explosion/"><link rel="alternate" hreflang="en" href="https://axiomchaos.com/en/articles/combinatorial-explosion/"><script type="application/ld+json">{"@context":"https://schema.org","@id":"https://axiomchaos.com/articles/combinatorial-explosion/","@type":"Article","author":{"@type":"Organization","name":"Редакция"},"datePublished":"2026-12-05","description":"Комбинаторный взрыв: количество возможных состояний системы растет экспоненциально от числа переменных.","headline":"Проблемы человечества в ИИ: почему мы уперлись в линейность, а решение лежит в топологии","identifier":"USA::Article::combinatorial-explosion","inLanguage":"ru","isPartOf":{"@id":"https://axiomchaos.com/#website","@type":"WebSite","name":"AXIOM / CHAOS","url":"https://axiomchaos.com/"},"name":"Проблемы человечества в ИИ: почему мы уперлись в линейность, а решение лежит в топологии","publisher":{"@id":"https://axiomchaos.com/#editorial","@type":"Organization","name":"AXIOM / CHAOS","url":"https://axiomchaos.com/"},"url":"https://axiomchaos.com/articles/combinatorial-explosion/"}</script><meta property="og:type" content="article"><meta property="og:title" content="Проблемы человечества в ИИ: почему мы уперлись в линейность, а решение лежит в топологии"><meta property="og:description" content="Комбинаторный взрыв: количество возможных состояний системы растет экспоненциально от числа переменных."><meta property="og:url" content="https://axiomchaos.com/articles/combinatorial-explosion/"><meta property="og:locale" content="ru_RU"><meta name="twitter:card" content="summary_large_image"><title>Проблемы человечества в ИИ: почему мы уперлись в линейность, а решение лежит в топологии · AXIOM CHAOS</title><link rel="stylesheet" href="../../fonts/fonts.css"><link rel="stylesheet" href="../../css/site.css"><link rel="stylesheet" href="../../css/home.css"><link rel="stylesheet" href="../../css/site-navigation.css"><link rel="stylesheet" href="../../css/material-font.css"><script defer src="https://axiomchaos.com/search-index/ru.d74f5f0c7abe25f2cac0b6a2b638f82b885782e1079a3f2e0ba7df50df683838.js"></script><script defer src="../../js/ui-core.js"></script><script defer src="../../js/site.js"></script><script defer src="../../js/header.js"></script><script defer src="../../js/home-rubrics.js"></script>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Комбинаторный взрыв: количество возможных состояний системы растет экспоненциально от числа переменных."><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://axiomchaos.com/articles/combinatorial-explosion/"><link rel="alternate" hreflang="ru" href="https://axiomchaos.com/articles/combinatorial-explosion/"><link rel="alternate" hreflang="en" href="https://axiomchaos.com/en/articles/combinatorial-explosion/"><script type="application/ld+json">{"@context":"https://schema.org","@id":"https://axiomchaos.com/articles/combinatorial-explosion/","@type":"Article","author":{"@type":"Organization","name":"Редакция"},"datePublished":"2026-12-05","description":"Комбинаторный взрыв: количество возможных состояний системы растет экспоненциально от числа переменных.","headline":"Проблемы человечества в ИИ: почему мы уперлись в линейность, а решение лежит в топологии","identifier":"USA::Article::combinatorial-explosion","inLanguage":"ru","isPartOf":{"@id":"https://axiomchaos.com/#website","@type":"WebSite","name":"AXIOM / CHAOS","url":"https://axiomchaos.com/"},"name":"Проблемы человечества в ИИ: почему мы уперлись в линейность, а решение лежит в топологии","publisher":{"@id":"https://axiomchaos.com/#editorial","@type":"Organization","name":"AXIOM / CHAOS","url":"https://axiomchaos.com/"},"url":"https://axiomchaos.com/articles/combinatorial-explosion/"}</script><meta property="og:type" content="article"><meta property="og:title" content="Проблемы человечества в ИИ: почему мы уперлись в линейность, а решение лежит в топологии"><meta property="og:description" content="Комбинаторный взрыв: количество возможных состояний системы растет экспоненциально от числа переменных."><meta property="og:url" content="https://axiomchaos.com/articles/combinatorial-explosion/"><meta property="og:locale" content="ru_RU"><meta name="twitter:card" content="summary_large_image"><title>Проблемы человечества в ИИ: почему мы уперлись в линейность, а решение лежит в топологии · AXIOM CHAOS</title><link rel="stylesheet" href="../../fonts/fonts.css"><link rel="stylesheet" href="../../css/site.css"><link rel="stylesheet" href="../../css/home.css"><link rel="stylesheet" href="../../css/site-navigation.css"><link rel="stylesheet" href="../../css/material-font.css"><script defer src="https://axiomchaos.com/search-index/ru.054492a94f30d99aaf69b1b4aaade38d632a793500bd6c9160fd7f457295e614.js"></script><script defer src="../../js/ui-core.js"></script><script defer src="../../js/site.js"></script><script defer src="../../js/header.js"></script><script defer src="../../js/home-rubrics.js"></script>
 <link rel="stylesheet" href="../../css/entry-block.css">
 <link rel="stylesheet" href="../../css/home-experiment.css">
 <script defer src="../../js/home-experiment.js"></script>
-<link rel="stylesheet" href="../../css/owner-corrections.css"><script data-axiom-analytics>(()=>{if(location.protocol!=="https:"||!['axiomchaos.com','www.axiomchaos.com'].includes(location.hostname)||window.__axiomAnalyticsStarted)return;window.__axiomAnalyticsStarted=true;window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){window.dataLayer.push(arguments)};window.gtag('js',new Date());window.gtag('config',"G-PYGHCRXE42");const g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id='+"G-PYGHCRXE42";document.head.append(g);const id= 114367970 ;window.ym=window.ym||function(){(window.ym.a=window.ym.a||[]).push(arguments)};window.ym.l=Date.now();const m=document.createElement('script');m.async=true;m.src='https://mc.yandex.ru/metrika/tag.js';document.head.append(m);window.ym(id,'init',{webvisor:true,clickmap:true,ecommerce:'dataLayer',accurateTrackBounce:true,trackLinks:true});})();</script><link rel="stylesheet" href="../../css/axiom-tokens.css"><link rel="stylesheet" href="../../css/axiom.css"><link rel="stylesheet" href="../../css/axiom02.css"><script defer src="../../js/axiom02.js"></script><link rel="stylesheet" href="../../css/axiom03.css"><link rel="stylesheet" href="../../css/publisher.css"><link rel="stylesheet" href="../../css/card-excerpts.css"><script defer src="https://axiomchaos.com/card-excerpts/ru.92856ab7847366fd560d11fb94818fe28b595acb581df597e851baac90fae51b.js"></script><script defer src="../../js/card-excerpts.js"></script></head>
+<link rel="stylesheet" href="../../css/owner-corrections.css"><script data-axiom-analytics>(()=>{if(location.protocol!=="https:"||!['axiomchaos.com','www.axiomchaos.com'].includes(location.hostname)||window.__axiomAnalyticsStarted)return;window.__axiomAnalyticsStarted=true;window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){window.dataLayer.push(arguments)};window.gtag('js',new Date());window.gtag('config',"G-PYGHCRXE42");const g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id='+"G-PYGHCRXE42";document.head.append(g);const id= 114367970 ;window.ym=window.ym||function(){(window.ym.a=window.ym.a||[]).push(arguments)};window.ym.l=Date.now();const m=document.createElement('script');m.async=true;m.src='https://mc.yandex.ru/metrika/tag.js';document.head.append(m);window.ym(id,'init',{webvisor:true,clickmap:true,ecommerce:'dataLayer',accurateTrackBounce:true,trackLinks:true});})();</script><link rel="stylesheet" href="../../css/axiom-tokens.css"><link rel="stylesheet" href="../../css/axiom.css"><link rel="stylesheet" href="../../css/axiom02.css"><script defer src="../../js/axiom02.js"></script><link rel="stylesheet" href="../../css/axiom03.css"><link rel="stylesheet" href="../../css/publisher.css"><link rel="stylesheet" href="../../css/card-excerpts.css"><script defer src="https://axiomchaos.com/card-excerpts/ru.41773d09aab502f48de8b39f66c780a81023ae72011f0c691c5d894fa748eac8.js"></script><script defer src="../../js/card-excerpts.js"></script></head>
 <body data-axiom-theme="material" style="--page-accent:#B3B3B3" data-publication-id="USA::Article::combinatorial-explosion" data-page="research" class="design-merge"><a class="skip" href="#main">К содержанию</a>
 <header class="owner-header usa-header axiom-header"><div class="usa-header-shell"><a class="axiom-brand" href="../../index.html" aria-label="AXIOM CHAOS"><span class="axiom-logo" aria-hidden="true"><img src="../../images/axiom02/wordmark.svg" width="347" height="25" alt=""><svg class="axiom-logo-sign" viewBox="0 0 0.39 0.63" xmlns="http://www.w3.org/2000/svg" focusable="false"><polygon points="0,0.63 0.12,0.63 0.39,0 0.25,0 " fill="currentColor" />
  </svg></span></a><div class="axiom-nav-area" data-search-shell><div class="axiom-search"><form class="usa-search" data-inline-search data-expanding-search role="search"><button type="button" class="search-expand" aria-expanded="false" aria-controls="header-search" aria-label="Поиск по сайту"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="m15.5 15.5 6 6"/></svg></button><label class="sr-only" for="header-search">Поиск по сайту</label><input id="header-search" type="search" placeholder="Поиск по сайту" autocomplete="off" tabindex="-1"><button type="submit" class="sr-only">Найти</button></form></div><nav class="usa-section-navigation axiom-navigation" aria-label="Основные разделы"><div class="usa-section" data-section="science" data-active="true">
@@ -153,10 +153,26 @@
 
 
 
-<article class="xp-item xp-span-2 xp-card xp-card-compact xp-tone-light xp-full-card" data-xp-card data-document-id="AXIOM::Publication::chatgpt-genius" data-span="2" data-layout="compact" aria-labelledby="xp-title-related-1">
-  <div class="xp-media"><img src="../../publications/chatgpt-genius/cover.webp" alt="Почему ChatGPT умнее большинства людей, но никогда не станет гением" width="1536" height="1024" loading="lazy" decoding="async" style="object-position:50% 50%"></div>
-  <div class="xp-copy"><h3 class="xp-card-title" id="xp-title-related-1"><a href="../../articles/chatgpt-genius/index.html">Почему ChatGPT умнее большинства людей, но никогда не станет гением</a></h3><div class="xp-excerpt card-excerpt" data-fit-excerpt data-excerpt-continued>
+<article class="xp-item xp-span-2 xp-card xp-card-compact xp-tone-light xp-full-card" data-xp-card data-document-id="AXIOM::Publication::pub-36b5238aa121" data-span="2" data-layout="compact" aria-labelledby="xp-title-related-1">
+  <div class="xp-media"><img src="../../publications/pub-36b5238aa121/cover.webp" alt="Цифровые клоны умерших: зачем мы строим цифровой ад для тех, кого любили" width="1536" height="1024" loading="lazy" decoding="async" style="object-position:50% 50%"></div>
+  <div class="xp-copy"><h3 class="xp-card-title" id="xp-title-related-1"><a href="../../articles/pub-36b5238aa121/index.html">Цифровые клоны умерших: зачем мы строим цифровой ад для тех, кого любили</a></h3><div class="xp-excerpt card-excerpt" data-fit-excerpt data-excerpt-continued>
     <p class="xp-description xp-excerpt-size card-excerpt-reserve" aria-hidden="true"></p>
+    <p class="xp-description xp-excerpt-text card-excerpt-text" data-excerpt-text>Что именно сохраняет цифровая копия умершего: человека, его манеру общения или наше желание не расставаться? Статья рассматривает чат-ботов памяти через авторскую модель AXIOM / CHAOS, различающую внешний информационный след и накопленный опыт…</p>
+    <template data-excerpt-source data-excerpt-key="/articles/pub-36b5238aa121/">Что именно сохраняет цифровая копия умершего: человека, его манеру общения или наше желание не расставаться? Статья рассматривает чат-ботов памяти через авторскую модель AXIOM / CHAOS, различающую внешний информационный след и накопленный опыт</template>
+  </div><div class="xp-meta"><span class="membership-line" style="--category-accent:#CD7DD5"><a class="membership-menu" href="../../disputed/index.html">Спорное</a><span class="membership-slash">/</span><a class="membership-rubric" href="../../topics/neural-networks/index.html">Про нейросети</a></span>
+</div></div>
+  
+</article>
+
+    
+
+
+
+
+<article class="xp-item xp-span-2 xp-card xp-card-text xp-tone-light xp-full-card" data-xp-card data-document-id="AXIOM::Publication::chatgpt-genius" data-span="2" data-layout="text" aria-labelledby="xp-title-related-2">
+  
+  <div class="xp-copy"><h3 class="xp-card-title" id="xp-title-related-2"><a href="../../articles/chatgpt-genius/index.html">Почему ChatGPT умнее большинства людей, но никогда не станет гением</a></h3><div class="xp-excerpt card-excerpt" data-fit-excerpt data-excerpt-continued>
+    <p class="xp-description xp-excerpt-size card-excerpt-reserve" aria-hidden="true">Попробуйте задать современной языковой модели вопрос из квантовой электродинамики, попросить перевести сложный юридический контракт на три языка, написать код для нейронной сети и заодно пересказать ключевые идеи Нагарджуны простым языком.</p>
     <p class="xp-description xp-excerpt-text card-excerpt-text" data-excerpt-text>Попробуйте задать современной языковой модели вопрос из квантовой электродинамики, попросить перевести сложный юридический контракт на три языка, написать код для нейронной сети и заодно пересказать ключевые идеи Нагарджуны простым языком. Она справится…</p>
     <template data-excerpt-source data-excerpt-key="/articles/chatgpt-genius/">Попробуйте задать современной языковой модели вопрос из квантовой электродинамики, попросить перевести сложный юридический контракт на три языка, написать код для нейронной сети и заодно пересказать ключевые идеи Нагарджуны простым языком. Она справится</template>
   </div><div class="xp-meta"><span class="membership-line" style="--category-accent:#6699FF"><a class="membership-menu" href="../../science/index.html">Наука</a><span class="membership-slash">/</span><a class="membership-rubric" href="../../topics/neural-networks/index.html">Про нейросети</a></span>
@@ -169,10 +185,10 @@
 
 
 
-<article class="xp-item xp-span-2 xp-card xp-card-text xp-tone-light xp-full-card" data-xp-card data-document-id="USA::Article::market-connections" data-span="2" data-layout="text" aria-labelledby="xp-title-related-2">
+<article class="xp-item xp-span-1 xp-card xp-card-text xp-tone-light xp-full-card" data-xp-card data-document-id="USA::Article::market-connections" data-span="1" data-layout="text" aria-labelledby="xp-title-related-3">
   
-  <div class="xp-copy"><h3 class="xp-card-title" id="xp-title-related-2"><a href="../../articles/market-connections/index.html">Кризис — это не падение цены: как топология видит обвал рынка за дни до его начала</a></h3><div class="xp-excerpt card-excerpt" data-fit-excerpt data-excerpt-continued>
-    <p class="xp-description xp-excerpt-size card-excerpt-reserve" aria-hidden="true">Разрыв связей вместо обвала котировок.</p>
+  <div class="xp-copy"><h3 class="xp-card-title" id="xp-title-related-3"><a href="../../articles/market-connections/index.html">Кризис — это не падение цены: как топология видит обвал рынка за дни до его начала</a></h3><div class="xp-excerpt card-excerpt" data-fit-excerpt data-excerpt-continued>
+    <p class="xp-description xp-excerpt-size card-excerpt-reserve" aria-hidden="true"></p>
     <p class="xp-description xp-excerpt-text card-excerpt-text" data-excerpt-text>Мы привыкли думать, что кризис на рынке — это когда цены падают. Графики краснеют, индексы рушатся, паника нарастает. Но что если это лишь внешний симптом, а настоящий кризис начинается гораздо раньше, когда…</p>
     <template data-excerpt-source data-excerpt-key="/articles/market-connections/">Мы привыкли думать, что кризис на рынке — это когда цены падают. Графики краснеют, индексы рушатся, паника нарастает. Но что если это лишь внешний симптом, а настоящий кризис начинается гораздо раньше, когда</template>
   </div><div class="xp-meta"><span class="membership-line" style="--category-accent:#92BC98"><a class="membership-menu" href="../../formats/index.html">Материалы</a><span class="membership-slash">/</span><a class="membership-rubric" href="../../topics/analytics/index.html">Аналитика</a></span>
@@ -185,13 +201,13 @@
 
 
 
-<article class="xp-item xp-span-1 xp-card xp-card-text xp-tone-light xp-full-card" data-xp-card data-document-id="AXIOM::STARS::albert-einstein" data-span="1" data-layout="text" aria-labelledby="xp-title-related-3">
+<article class="xp-item xp-span-1 xp-card xp-card-text xp-tone-light xp-full-card" data-xp-card data-document-id="AXIOM::Publication::pub-3ca73ae8fbf4" data-span="1" data-layout="text" aria-labelledby="xp-title-related-4">
   
-  <div class="xp-copy"><h3 class="xp-card-title" id="xp-title-related-3"><a href="../../stars/albert-einstein/index.html">Альберт Эйнштейн</a></h3><div class="xp-excerpt card-excerpt" data-fit-excerpt data-excerpt-continued>
+  <div class="xp-copy"><h3 class="xp-card-title" id="xp-title-related-4"><a href="../../articles/pub-3ca73ae8fbf4/index.html">В поисках души…</a></h3><div class="xp-excerpt card-excerpt" data-fit-excerpt data-excerpt-continued>
     <p class="xp-description xp-excerpt-size card-excerpt-reserve" aria-hidden="true"></p>
-    <p class="xp-description xp-excerpt-text card-excerpt-text" data-excerpt-text>В 26 лет, работая патентным клерком в Берне, Эйнштейн публикует четыре статьи в Annalen der Physik. Каждая из них — отдельная революция. Вместе они перестраивают онтологию XX века. За свою жизнь Эйнштейн…</p>
-    <template data-excerpt-source data-excerpt-key="/stars/albert-einstein/">В 26 лет, работая патентным клерком в Берне, Эйнштейн публикует четыре статьи в Annalen der Physik. Каждая из них — отдельная революция. Вместе они перестраивают онтологию XX века. За свою жизнь Эйнштейн</template>
-  </div><div class="xp-meta"><span class="membership-line" style="--category-accent:#92BC98"><a class="membership-menu" href="../../formats/index.html">Материалы</a><span class="membership-slash">/</span><a class="membership-rubric" href="../../stars/index.html">STARS</a></span>
+    <p class="xp-description xp-excerpt-text card-excerpt-text" data-excerpt-text>История одного человеческого вопроса Как её называли, где искали и от чего пытались спасти Один человек уходит, другой рождается. Между этими событиями — жизнь, в которой мы учимся, ошибаемся, меняемся и узнаём…</p>
+    <template data-excerpt-source data-excerpt-key="/articles/pub-3ca73ae8fbf4/">История одного человеческого вопроса Как её называли, где искали и от чего пытались спасти Один человек уходит, другой рождается. Между этими событиями — жизнь, в которой мы учимся, ошибаемся, меняемся и узнаём</template>
+  </div><div class="xp-meta"><span class="membership-line" style="--category-accent:#92BC98"><a class="membership-menu" href="../../formats/index.html">Материалы</a><span class="membership-slash">/</span><a class="membership-rubric" href="../../topics/soul/index.html">Душа</a></span>
 </div></div>
   
 </article>
@@ -201,9 +217,25 @@
 
 
 
-<article class="xp-item xp-span-1 xp-card xp-card-text xp-tone-light xp-full-card" data-xp-card data-document-id="AXIOM::STARS::alexander-pushkin" data-span="1" data-layout="text" aria-labelledby="xp-title-related-4">
+<article class="xp-item xp-span-3 xp-card xp-card-panel xp-tone-dark xp-full-card" data-xp-card data-document-id="AXIOM::STARS::albert-einstein" data-span="3" data-layout="panel" aria-labelledby="xp-title-related-5">
+  <div class="xp-media"><img src="../../images/stars03/albert-einstein/image-0.webp" alt="Альберт Эйнштейн" width="800" height="520" loading="lazy" decoding="async" style="object-position:50% 50%"></div>
+  <div class="xp-copy"><h3 class="xp-card-title" id="xp-title-related-5"><a href="../../stars/albert-einstein/index.html">Альберт Эйнштейн</a></h3><div class="xp-excerpt card-excerpt" data-fit-excerpt data-excerpt-continued>
+    <p class="xp-description xp-excerpt-size card-excerpt-reserve" aria-hidden="true">Альберт Эйнштейн — STARS</p>
+    <p class="xp-description xp-excerpt-text card-excerpt-text" data-excerpt-text>В 26 лет, работая патентным клерком в Берне, Эйнштейн публикует четыре статьи в Annalen der Physik. Каждая из них — отдельная революция. Вместе они перестраивают онтологию XX века. За свою жизнь Эйнштейн…</p>
+    <template data-excerpt-source data-excerpt-key="/stars/albert-einstein/">В 26 лет, работая патентным клерком в Берне, Эйнштейн публикует четыре статьи в Annalen der Physik. Каждая из них — отдельная революция. Вместе они перестраивают онтологию XX века. За свою жизнь Эйнштейн</template>
+  </div></div>
+  <div class="xp-meta"><span class="membership-line" style="--category-accent:#92BC98"><a class="membership-menu" href="../../formats/index.html">Материалы</a><span class="membership-slash">/</span><a class="membership-rubric" href="../../stars/index.html">STARS</a></span>
+</div>
+</article>
+
+    
+
+
+
+
+<article class="xp-item xp-span-1 xp-card xp-card-text xp-tone-light xp-full-card" data-xp-card data-document-id="AXIOM::STARS::alexander-pushkin" data-span="1" data-layout="text" aria-labelledby="xp-title-related-6">
   
-  <div class="xp-copy"><h3 class="xp-card-title" id="xp-title-related-4"><a href="../../stars/alexander-pushkin/index.html">Александр Пушкин</a></h3><div class="xp-excerpt card-excerpt" data-fit-excerpt data-excerpt-continued>
+  <div class="xp-copy"><h3 class="xp-card-title" id="xp-title-related-6"><a href="../../stars/alexander-pushkin/index.html">Александр Пушкин</a></h3><div class="xp-excerpt card-excerpt" data-fit-excerpt data-excerpt-continued>
     <p class="xp-description xp-excerpt-size card-excerpt-reserve" aria-hidden="true"></p>
     <p class="xp-description xp-excerpt-text card-excerpt-text" data-excerpt-text>Жизнь, свобода и бессмертие слова Александр Сергеевич Пушкин прожил всего тридцать семь лет. За это время он преобразил русскую поэзию, драму и прозу, соединив разговорную речь, книжную традицию и европейскую литературу. Он…</p>
     <template data-excerpt-source data-excerpt-key="/stars/alexander-pushkin/">Жизнь, свобода и бессмертие слова Александр Сергеевич Пушкин прожил всего тридцать семь лет. За это время он преобразил русскую поэзию, драму и прозу, соединив разговорную речь, книжную традицию и европейскую литературу. Он</template>
@@ -217,9 +249,9 @@
 
 
 
-<article class="xp-item xp-span-2 xp-card xp-card-text xp-tone-light xp-full-card" data-xp-card data-document-id="AXIOM::STARS::elon-musk" data-span="2" data-layout="text" aria-labelledby="xp-title-related-5">
+<article class="xp-item xp-span-2 xp-card xp-card-text xp-tone-light xp-full-card" data-xp-card data-document-id="AXIOM::STARS::elon-musk" data-span="2" data-layout="text" aria-labelledby="xp-title-related-7">
   
-  <div class="xp-copy"><h3 class="xp-card-title" id="xp-title-related-5"><a href="../../stars/elon-musk/index.html">Илон Маск</a></h3><div class="xp-excerpt card-excerpt" data-fit-excerpt data-excerpt-continued>
+  <div class="xp-copy"><h3 class="xp-card-title" id="xp-title-related-7"><a href="../../stars/elon-musk/index.html">Илон Маск</a></h3><div class="xp-excerpt card-excerpt" data-fit-excerpt data-excerpt-continued>
     <p class="xp-description xp-excerpt-size card-excerpt-reserve" aria-hidden="true"></p>
     <p class="xp-description xp-excerpt-text card-excerpt-text" data-excerpt-text>Когда что-то достаточно важно, ты делаешь это, даже если шансы не в твою пользу. Пять компаний, каждая из которых переопределила свою индустрию. Пять разных фронтов одной войны — за электрификацию планеты, за…</p>
     <template data-excerpt-source data-excerpt-key="/stars/elon-musk/">Когда что-то достаточно важно, ты делаешь это, даже если шансы не в твою пользу. Пять компаний, каждая из которых переопределила свою индустрию. Пять разных фронтов одной войны — за электрификацию планеты, за</template>
@@ -233,9 +265,9 @@
 
 
 
-<article class="xp-item xp-span-1 xp-card xp-card-text xp-tone-light xp-full-card" data-xp-card data-document-id="AXIOM::STARS::gautama-buddha" data-span="1" data-layout="text" aria-labelledby="xp-title-related-6">
-  
-  <div class="xp-copy"><h3 class="xp-card-title" id="xp-title-related-6"><a href="../../stars/gautama-buddha/index.html">Гаутама Будда</a></h3><div class="xp-excerpt card-excerpt" data-fit-excerpt data-excerpt-continued>
+<article class="xp-item xp-span-2 xp-card xp-card-compact xp-tone-light xp-full-card" data-xp-card data-document-id="AXIOM::STARS::gautama-buddha" data-span="2" data-layout="compact" aria-labelledby="xp-title-related-8">
+  <div class="xp-media"><img src="../../images/stars03/gautama-buddha/image-0.webp" alt="Гаутама Будда" width="800" height="520" loading="lazy" decoding="async" style="object-position:50% 50%"></div>
+  <div class="xp-copy"><h3 class="xp-card-title" id="xp-title-related-8"><a href="../../stars/gautama-buddha/index.html">Гаутама Будда</a></h3><div class="xp-excerpt card-excerpt" data-fit-excerpt data-excerpt-continued>
     <p class="xp-description xp-excerpt-size card-excerpt-reserve" aria-hidden="true"></p>
     <p class="xp-description xp-excerpt-text card-excerpt-text" data-excerpt-text>Ум — это всё. То, чем ты думаешь, тем ты и становишься. Сиддхартха Гаутама родился в клане Шакья в предгорьях Гималаев. Его отец, царь Шуддходана, держал сына в роскоши дворца, ограждая от…</p>
     <template data-excerpt-source data-excerpt-key="/stars/gautama-buddha/">Ум — это всё. То, чем ты думаешь, тем ты и становишься. Сиддхартха Гаутама родился в клане Шакья в предгорьях Гималаев. Его отец, царь Шуддходана, держал сына в роскоши дворца, ограждая от</template>
@@ -249,10 +281,10 @@
 
 
 
-<article class="xp-item xp-span-4 xp-card xp-card-split xp-tone-light xp-full-card" data-xp-card data-document-id="AXIOM::STARS::MichaelJackson" data-span="4" data-layout="split" aria-labelledby="xp-title-related-7">
+<article class="xp-item xp-span-2 xp-card xp-card-compact xp-tone-dark xp-full-card" data-xp-card data-document-id="AXIOM::STARS::MichaelJackson" data-span="2" data-layout="compact" aria-labelledby="xp-title-related-9">
   <div class="xp-media"><img src="../../images/stars03/michael-jackson/image-0.webp" alt="Michael Jackson" width="800" height="520" loading="lazy" decoding="async" style="object-position:50% 50%"></div>
-  <div class="xp-copy"><h3 class="xp-card-title" id="xp-title-related-7"><a href="../../stars/michael-jackson/index.html">Michael Jackson</a></h3><div class="xp-excerpt card-excerpt" data-fit-excerpt data-excerpt-continued>
-    <p class="xp-description xp-excerpt-size card-excerpt-reserve" aria-hidden="true">Michael Jackson — STARS</p>
+  <div class="xp-copy"><h3 class="xp-card-title" id="xp-title-related-9"><a href="../../stars/michael-jackson/index.html">Michael Jackson</a></h3><div class="xp-excerpt card-excerpt" data-fit-excerpt data-excerpt-continued>
+    <p class="xp-description xp-excerpt-size card-excerpt-reserve" aria-hidden="true"></p>
     <p class="xp-description xp-excerpt-text card-excerpt-text" data-excerpt-text>Музыка. Движение. Искусство быть на сцене. Майкл Джексон изменил язык популярной музыки, объединив вокал, танец, кино и сценическое искусство. От The Jackson 5 до мировых сольных турне — его творчество стало частью…</p>
     <template data-excerpt-source data-excerpt-key="/stars/michael-jackson/">Музыка. Движение. Искусство быть на сцене. Майкл Джексон изменил язык популярной музыки, объединив вокал, танец, кино и сценическое искусство. От The Jackson 5 до мировых сольных турне — его творчество стало частью</template>
   </div><div class="xp-meta"><span class="membership-line" style="--category-accent:#92BC98"><a class="membership-menu" href="../../formats/index.html">Материалы</a><span class="membership-slash">/</span><a class="membership-rubric" href="../../stars/index.html">STARS</a></span>
@@ -265,9 +297,9 @@
 
 
 
-<article class="xp-item xp-span-2 xp-card xp-card-text xp-tone-light xp-full-card" data-xp-card data-document-id="AXIOM::STARS::prince" data-span="2" data-layout="text" aria-labelledby="xp-title-related-8">
+<article class="xp-item xp-span-2 xp-card xp-card-text xp-tone-light xp-full-card" data-xp-card data-document-id="AXIOM::STARS::prince" data-span="2" data-layout="text" aria-labelledby="xp-title-related-10">
   
-  <div class="xp-copy"><h3 class="xp-card-title" id="xp-title-related-8"><a href="../../stars/prince/index.html">Принс</a></h3><div class="xp-excerpt card-excerpt" data-fit-excerpt data-excerpt-continued>
+  <div class="xp-copy"><h3 class="xp-card-title" id="xp-title-related-10"><a href="../../stars/prince/index.html">Принс</a></h3><div class="xp-excerpt card-excerpt" data-fit-excerpt data-excerpt-continued>
     <p class="xp-description xp-excerpt-size card-excerpt-reserve" aria-hidden="true"></p>
     <p class="xp-description xp-excerpt-text card-excerpt-text" data-excerpt-text>Музыка — это единственное, что я могу контролировать. Всё остальное — хаос. Принс Роджерс Нельсон родился 7 июня 1958 года в Миннеаполисе, штат Миннесота. Его отец, Джон Л. Нельсон, был пианистом и…</p>
     <template data-excerpt-source data-excerpt-key="/stars/prince/">Музыка — это единственное, что я могу контролировать. Всё остальное — хаос. Принс Роджерс Нельсон родился 7 июня 1958 года в Миннеаполисе, штат Миннесота. Его отец, Джон Л. Нельсон, был пианистом и</template>
@@ -281,9 +313,9 @@
 
 
 
-<article class="xp-item xp-span-2 xp-card xp-card-text xp-tone-light xp-full-card" data-xp-card data-document-id="AXIOM::STARS::steve-jobs" data-span="2" data-layout="text" aria-labelledby="xp-title-related-9">
+<article class="xp-item xp-span-1 xp-card xp-card-text xp-tone-light xp-full-card" data-xp-card data-document-id="AXIOM::STARS::steve-jobs" data-span="1" data-layout="text" aria-labelledby="xp-title-related-11">
   
-  <div class="xp-copy"><h3 class="xp-card-title" id="xp-title-related-9"><a href="../../stars/steve-jobs/index.html">Стив Джобс</a></h3><div class="xp-excerpt card-excerpt" data-fit-excerpt data-excerpt-continued>
+  <div class="xp-copy"><h3 class="xp-card-title" id="xp-title-related-11"><a href="../../stars/steve-jobs/index.html">Стив Джобс</a></h3><div class="xp-excerpt card-excerpt" data-fit-excerpt data-excerpt-continued>
     <p class="xp-description xp-excerpt-size card-excerpt-reserve" aria-hidden="true"></p>
     <p class="xp-description xp-excerpt-text card-excerpt-text" data-excerpt-text>Стивен Пол Джобс родился 24 февраля 1955 года в Сан-Франциско. Его биологические родители — сириец Абдулфаттах Джандали и американка Джоан Шибле — отдали его на усыновление Полу и Кларе Джобс, рабочей семье…</p>
     <template data-excerpt-source data-excerpt-key="/stars/steve-jobs/">Стивен Пол Джобс родился 24 февраля 1955 года в Сан-Франциско. Его биологические родители — сириец Абдулфаттах Джандали и американка Джоан Шибле — отдали его на усыновление Полу и Кларе Джобс, рабочей семье</template>
@@ -297,10 +329,10 @@
 
 
 
-<article class="xp-item xp-span-2 xp-card xp-card-text xp-tone-light xp-full-card" data-xp-card data-document-id="USA::Article::digital-memory-crystal" data-span="2" data-layout="text" aria-labelledby="xp-title-related-10">
+<article class="xp-item xp-span-1 xp-card xp-card-text xp-tone-light xp-full-card" data-xp-card data-document-id="USA::Article::digital-memory-crystal" data-span="1" data-layout="text" aria-labelledby="xp-title-related-12">
   
-  <div class="xp-copy"><h3 class="xp-card-title" id="xp-title-related-10"><a href="../../articles/digital-memory-crystal/index.html">Цифровое бессмертие или кристалл памяти: к чему приведет накопление мертвых траекторий</a></h3><div class="xp-excerpt card-excerpt" data-fit-excerpt data-excerpt-continued>
-    <p class="xp-description xp-excerpt-size card-excerpt-reserve" aria-hidden="true">Инвариант навыка сохраняется после обнуления формы.</p>
+  <div class="xp-copy"><h3 class="xp-card-title" id="xp-title-related-12"><a href="../../articles/digital-memory-crystal/index.html">Цифровое бессмертие или кристалл памяти: к чему приведет накопление мертвых траекторий</a></h3><div class="xp-excerpt card-excerpt" data-fit-excerpt data-excerpt-continued>
+    <p class="xp-description xp-excerpt-size card-excerpt-reserve" aria-hidden="true"></p>
     <p class="xp-description xp-excerpt-text card-excerpt-text" data-excerpt-text>Человечество впервые в истории столкнулось с ситуацией, когда биологическая смерть перестала означать полное исчезновение. Цифровой след, банковские транзакции, социальные графы, переписки и алгоритмы продолжают жить после того, как тело умерло. В системе…</p>
     <template data-excerpt-source data-excerpt-key="/articles/digital-memory-crystal/">Человечество впервые в истории столкнулось с ситуацией, когда биологическая смерть перестала означать полное исчезновение. Цифровой след, банковские транзакции, социальные графы, переписки и алгоритмы продолжают жить после того, как тело умерло. В системе</template>
   </div><div class="xp-meta"><span class="membership-line" style="--category-accent:#92BC98"><a class="membership-menu" href="../../formats/index.html">Материалы</a><span class="membership-slash">/</span><a class="membership-rubric" href="../../topics/forecasts/index.html">Прогнозы</a></span>
@@ -312,47 +344,15 @@
 
 
 
-
-<article class="xp-item xp-span-1 xp-card xp-card-text xp-tone-light xp-full-card" data-xp-card data-document-id="USA::Meta::Language" data-span="1" data-layout="text" aria-labelledby="xp-title-related-11">
-  
-  <div class="xp-copy"><h3 class="xp-card-title" id="xp-title-related-11"><a href="../../articles/meta/index.html">Мета-язык, ядро, мост к физике</a></h3><div class="xp-excerpt card-excerpt" data-fit-excerpt data-excerpt-continued>
-    <p class="xp-description xp-excerpt-size card-excerpt-reserve" aria-hidden="true"></p>
+<article class="xp-item xp-span-4 xp-photo xp-tone-dark xp-full-card" data-xp-card data-xp-photo data-photo-state="expanded" data-document-id="USA::Meta::Language" data-span="4" data-layout="photo" aria-labelledby="xp-title-related-13" style="--xp-ratio:1000 / 411">
+<div class="xp-photo-stage"><div class="xp-photo-visual" id="xp-visual-related-13" aria-hidden="false"><img src="../../images/photos/article.jpg" alt="Предоставленная владельцем иллюстрация к материалу" width="1000" height="411" loading="lazy" decoding="async" style="object-position:50% 50%"></div>
+<div class="xp-photo-content" data-photo-caption><h3 class="xp-card-title" id="xp-title-related-13"><a href="../../articles/meta/index.html">Мета-язык, ядро, мост к физике</a></h3><div class="xp-excerpt card-excerpt" data-fit-excerpt data-excerpt-continued>
+    <p class="xp-description xp-excerpt-size card-excerpt-reserve" aria-hidden="true">Единый документ: мета-язык, математическое ядро и мост к физике. Iteration 8 — интеграция результатов Level I–III.</p>
     <p class="xp-description xp-excerpt-text card-excerpt-text" data-excerpt-text>Единый документ: мета-язык, математическое ядро и мост к физике. Iteration 8 — интеграция результатов Level I–III. До сих пор документ рассматривался изнутри — как математика, физика, кибернетика, проверяя каждый слой на корректность.…</p>
     <template data-excerpt-source data-excerpt-key="/articles/meta/">Единый документ: мета-язык, математическое ядро и мост к физике. Iteration 8 — интеграция результатов Level I–III. До сих пор документ рассматривался изнутри — как математика, физика, кибернетика, проверяя каждый слой на корректность.</template>
   </div><div class="xp-meta"><span class="membership-line" style="--category-accent:#48C1F1"><a class="membership-menu" href="../../meta/index.html">Для учёных</a><span class="membership-slash">/</span><a class="membership-rubric" href="../../articles/meta/index.html">USA-Meta: мета-язык, ядро, мост к физике</a></span>
-</div></div>
-  
-</article>
-
-    
-
-
-
-
-<article class="xp-item xp-span-1 xp-card xp-card-text xp-tone-light xp-full-card" data-xp-card data-document-id="AXIOM::Publication::quantum-afterlife" data-span="1" data-layout="text" aria-labelledby="xp-title-related-12">
-  
-  <div class="xp-copy"><h3 class="xp-card-title" id="xp-title-related-12"><a href="../../articles/quantum-afterlife/index.html">Квантовая физика уже доказала загробную жизнь, но учёные боятся произнести это вслух</a></h3><div class="xp-excerpt card-excerpt" data-fit-excerpt data-excerpt-continued>
-    <p class="xp-description xp-excerpt-size card-excerpt-reserve" aria-hidden="true"></p>
-    <p class="xp-description xp-excerpt-text card-excerpt-text" data-excerpt-text>На протяжении последних двух столетий наука и религия вели изнурительную холодную войну. Учёные с трибун университетов требовали: «Покажите нам душу под микроскопом, взвесьте её на весах, сфотографируйте в камере Вильсона — тогда…</p>
-    <template data-excerpt-source data-excerpt-key="/articles/quantum-afterlife/">На протяжении последних двух столетий наука и религия вели изнурительную холодную войну. Учёные с трибун университетов требовали: «Покажите нам душу под микроскопом, взвесьте её на весах, сфотографируйте в камере Вильсона — тогда</template>
-  </div><div class="xp-meta"><span class="membership-line" style="--category-accent:#CD7DD5"><a class="membership-menu" href="../../disputed/index.html">Спорное</a><span class="membership-slash">/</span><a class="membership-rubric" href="../../topics/soul/index.html">Душа</a></span>
-</div></div>
-  
-</article>
-
-    
-
-
-
-<article class="xp-item xp-span-4 xp-photo xp-tone-dark xp-full-card" data-xp-card data-xp-photo data-photo-state="expanded" data-document-id="USA::Article::topological-dnns" data-span="4" data-layout="photo" aria-labelledby="xp-title-related-13" style="--xp-ratio:500 / 337">
-<div class="xp-photo-stage"><div class="xp-photo-visual" id="xp-visual-related-13" aria-hidden="false"><img src="../../images/photos/8.jpg" alt="Предоставленная редактором космическая иллюстрация" width="500" height="337" loading="lazy" decoding="async" style="object-position:50% 50%"></div>
-<div class="xp-photo-content" data-photo-caption><h3 class="xp-card-title" id="xp-title-related-13"><a href="../../articles/topological-dnns/index.html">Топологическое измерение глубоких нейронных сетей с помощью персистентных гомологий</a></h3><div class="xp-excerpt card-excerpt" data-fit-excerpt data-excerpt-continued>
-    <p class="xp-description xp-excerpt-size card-excerpt-reserve" aria-hidden="true">Внутреннее представление глубоких нейронных сетей (DNN) является труднорасшифруемым, что усложняет настройку моделей DNN, контроль процесса их обучения и интерпретацию их выходных данных.</p>
-    <p class="xp-description xp-excerpt-text card-excerpt-text" data-excerpt-text>Сатору Ватанабе¹ · Хаято Ямана¹ Принято: 10 июня 2021 г. / Опубликовано в сети: 3 июля 2021 г. © Автор(ы) 2021 Внутреннее представление глубоких нейронных сетей (DNN) является труднорасшифруемым, что усложняет настройку…</p>
-    <template data-excerpt-source data-excerpt-key="/articles/topological-dnns/">Сатору Ватанабе¹ · Хаято Ямана¹ Принято: 10 июня 2021 г. / Опубликовано в сети: 3 июля 2021 г. © Автор(ы) 2021 Внутреннее представление глубоких нейронных сетей (DNN) является труднорасшифруемым, что усложняет настройку</template>
-  </div><div class="xp-meta"><span class="membership-line" style="--category-accent:#6699FF"><a class="membership-menu" href="../../science/index.html">Наука</a><span class="membership-slash">/</span><a class="membership-rubric" href="../../topics/topology/index.html">Топология</a></span>
 </div>
-<button type="button" class="xp-control xp-photo-toggle" data-photo-toggle aria-controls="xp-visual-related-13" aria-expanded="true" aria-label="Свернуть фотографию: Топологическое измерение глубоких нейронных сетей с помощью персистентных гомологий" hidden><span data-photo-label>Свернуть</span><span data-photo-icon aria-hidden="true">×</span><template data-photo-chevron><svg class="menu-chevron" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="1.2" /></svg></template></button>
+<button type="button" class="xp-control xp-photo-toggle" data-photo-toggle aria-controls="xp-visual-related-13" aria-expanded="true" aria-label="Свернуть фотографию: USA-Meta: мета-язык, ядро, мост к физике" hidden><span data-photo-label>Свернуть</span><span data-photo-icon aria-hidden="true">×</span><template data-photo-chevron><svg class="menu-chevron" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="1.2" /></svg></template></button>
 </div></div></article>
 
 
@@ -361,13 +361,13 @@
 
 
 
-<article class="xp-item xp-span-2 xp-card xp-card-compact xp-tone-light xp-full-card" data-xp-card data-document-id="USA::Article::creator-audit" data-span="2" data-layout="compact" aria-labelledby="xp-title-related-14">
-  <div class="xp-media"><img src="../../images/photos/5.jpg" alt="Предоставленная редактором иллюстрация: архитектура и природные формы" width="500" height="324" loading="lazy" decoding="async" style="object-position:50% 50%"></div>
-  <div class="xp-copy"><h3 class="xp-card-title" id="xp-title-related-14"><a href="../../articles/creator-audit/index.html">Семь параметров, которые отличают Мастера от генератора картинок</a></h3><div class="xp-excerpt card-excerpt" data-fit-excerpt data-excerpt-continued>
+<article class="xp-item xp-span-2 xp-card xp-card-compact xp-tone-light xp-full-card" data-xp-card data-document-id="AXIOM::Publication::pub-7bae7bf23c9b" data-span="2" data-layout="compact" aria-labelledby="xp-title-related-14">
+  <div class="xp-media"><img src="../../publications/pub-7bae7bf23c9b/cover.webp" alt="Рай и ад существуют прямо сейчас — и они находятся в твоей голове. Топология состояний сознания" width="1536" height="1024" loading="lazy" decoding="async" style="object-position:50% 50%"></div>
+  <div class="xp-copy"><h3 class="xp-card-title" id="xp-title-related-14"><a href="../../articles/pub-7bae7bf23c9b/index.html">Рай и ад существуют прямо сейчас — и они находятся в твоей голове. Топология состояний сознания</a></h3><div class="xp-excerpt card-excerpt" data-fit-excerpt data-excerpt-continued>
     <p class="xp-description xp-excerpt-size card-excerpt-reserve" aria-hidden="true"></p>
-    <p class="xp-description xp-excerpt-text card-excerpt-text" data-excerpt-text>Мы живем в эпоху, когда любой человек может загрузить в нейросеть промпт и получить пять тысяч изображений за один день. Технически он становится автором пяти тысяч работ. Но является ли он творцом?…</p>
-    <template data-excerpt-source data-excerpt-key="/articles/creator-audit/">Мы живем в эпоху, когда любой человек может загрузить в нейросеть промпт и получить пять тысяч изображений за один день. Технически он становится автором пяти тысяч работ. Но является ли он творцом?</template>
-  </div><div class="xp-meta"><span class="membership-line" style="--category-accent:#E2B089"><a class="membership-menu" href="../../creativity/index.html">Творчество</a><span class="membership-slash">/</span><a class="membership-rubric" href="../../topics/art/index.html">Искусство</a></span>
+    <p class="xp-description xp-excerpt-text card-excerpt-text" data-excerpt-text>Можно ли понимать рай и ад как состояния сознания, а не только как картины загробного мира? Эта статья предлагает авторскую интерпретацию AXIOM / CHAOS: ад связан с внутренним разрывом, рай — с…</p>
+    <template data-excerpt-source data-excerpt-key="/articles/pub-7bae7bf23c9b/">Можно ли понимать рай и ад как состояния сознания, а не только как картины загробного мира? Эта статья предлагает авторскую интерпретацию AXIOM / CHAOS: ад связан с внутренним разрывом, рай — с</template>
+  </div><div class="xp-meta"><span class="membership-line" style="--category-accent:#CD7DD5"><a class="membership-menu" href="../../disputed/index.html">Спорное</a><span class="membership-slash">/</span><a class="membership-rubric" href="../../topics/religion/index.html">Религия</a></span>
 </div></div>
   
 </article>

@@ -47,6 +47,150 @@
     },
     {
       "demo": false,
+      "id": "AXIOM::Publication::pub-3ca73ae8fbf4",
+      "references": [],
+      "relations": [],
+      "title": "В поисках души…",
+      "url": "/articles/pub-3ca73ae8fbf4/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::pub-03414d10ba44",
+      "references": [],
+      "relations": [],
+      "title": "Душу не нашли. Работу, кстати, тоже",
+      "url": "/articles/pub-03414d10ba44/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::pub-b893ba515b36",
+      "references": [],
+      "relations": [],
+      "title": "Как физика стала королевой наук",
+      "url": "/articles/pub-b893ba515b36/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::pub-0781763cd1fa",
+      "references": [],
+      "relations": [],
+      "title": "Как эволюция породила науки",
+      "url": "/articles/pub-0781763cd1fa/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::pub-dcdf52a7f493",
+      "references": [],
+      "relations": [],
+      "title": "Каллиграфия: красивый почерк, профессия, инструмент творца для самовыражения — или что-то большее?",
+      "url": "/articles/pub-dcdf52a7f493/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::pub-321720cbdf26",
+      "references": [],
+      "relations": [],
+      "title": "Кто решил, что это искусство?",
+      "url": "/articles/pub-321720cbdf26/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::pub-8f5c02e72e9f",
+      "references": [],
+      "relations": [],
+      "title": "Почему психологи не могут тебя вылечить: где заканчивается терапия и начинается работа с душой",
+      "url": "/articles/pub-8f5c02e72e9f/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::pub-a3a6d7110f07",
+      "references": [],
+      "relations": [],
+      "title": "Прошлая жизнь не обязана помнить твоё имя",
+      "url": "/articles/pub-a3a6d7110f07/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::pub-7bae7bf23c9b",
+      "references": [],
+      "relations": [],
+      "title": "Рай и ад существуют прямо сейчас — и они находятся в твоей голове. Топология состояний сознания",
+      "url": "/articles/pub-7bae7bf23c9b/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::pub-c873372d90b4",
+      "references": [],
+      "relations": [],
+      "title": "Роль учителя в каллиграфии — и не только",
+      "url": "/articles/pub-c873372d90b4/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::pub-14cb4274ac9d",
+      "references": [],
+      "relations": [],
+      "title": "Талант — ещё не судьба. Даже если ты принёс его из прошлой жизни",
+      "url": "/articles/pub-14cb4274ac9d/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::pub-77b3809d4060",
+      "references": [],
+      "relations": [],
+      "title": "Творчество и искусство: в чём разница и чем похожи",
+      "url": "/articles/pub-77b3809d4060/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::pub-5b0b796a73dd",
+      "references": [],
+      "relations": [],
+      "title": "Токсичные бывшие и «кармические партнёры»: почему ты наступаешь на одни и те же грабли в разных декорациях",
+      "url": "/articles/pub-5b0b796a73dd/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::pub-a9a6ec010eb5",
+      "references": [],
+      "relations": [],
+      "title": "У собак есть душа, а у большинства людей она спит. Где проходит граница живого",
+      "url": "/articles/pub-a9a6ec010eb5/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::pub-36b5238aa121",
+      "references": [],
+      "relations": [],
+      "title": "Цифровые клоны умерших: зачем мы строим цифровой ад для тех, кого любили",
+      "url": "/articles/pub-36b5238aa121/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::pub-6c7713a25404",
+      "references": [],
+      "relations": [],
+      "title": "Что такое душа и есть ли научные доказательства её существования",
+      "url": "/articles/pub-6c7713a25404/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::pub-57267e2df179",
+      "references": [],
+      "relations": [],
+      "title": "Что такое любовь",
+      "url": "/articles/pub-57267e2df179/index.html"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::pub-ff14b64feb4d",
+      "references": [],
+      "relations": [],
+      "title": "Эпидемия выгорания — это не усталость. Это протест души против жизни в рамках одного цикла",
+      "url": "/articles/pub-ff14b64feb4d/index.html"
+    },
+    {
+      "demo": false,
       "id": "USA::Box::TasksABC",
       "references": [],
       "relations": [],
@@ -1949,102 +2093,12 @@
       "url": "/design-code/index.html"
     },
     {
-      "demo": true,
-      "id": "demo::reading-status",
-      "references": [],
-      "relations": [
-        {
-          "evidence": "Демонстрация входящей связи; научное отношение не утверждается.",
-          "status": "DEMO",
-          "target": "USA::Meta::Language",
-          "type": "EXTENDS"
-        }
-      ],
-      "title": "Как читать статусы утверждений",
-      "url": "/articles/demo-method/index.html"
-    },
-    {
       "demo": false,
       "id": null,
       "references": [],
       "relations": [],
       "title": "О редакции",
       "url": "/editorial/index.html"
-    },
-    {
-      "demo": true,
-      "id": "demo::validation",
-      "references": [],
-      "relations": [
-        {
-          "evidence": "Только демонстрация навигации между документами.",
-          "status": "DEMO",
-          "target": "USA::Meta::Language",
-          "type": "USES_METHOD"
-        }
-      ],
-      "title": "Проверка на реальных данных: маршрут",
-      "url": "/articles/demo-question/index.html"
-    },
-    {
-      "demo": true,
-      "id": "demo::demo-archive",
-      "references": [],
-      "relations": [
-        {
-          "evidence": "Только проверка интерфейса связей.",
-          "status": "DEMO",
-          "target": "USA::Meta::Language",
-          "type": "EXTENDS"
-        }
-      ],
-      "title": "Тест: Архив исследовательской версии",
-      "url": "/articles/demo-archive/index.html"
-    },
-    {
-      "demo": true,
-      "id": "demo::demo-source",
-      "references": [],
-      "relations": [
-        {
-          "evidence": "Только проверка интерфейса связей.",
-          "status": "DEMO",
-          "target": "USA::Meta::Language",
-          "type": "EXTENDS"
-        }
-      ],
-      "title": "Тест: Источники и воспроизводимость",
-      "url": "/articles/demo-source/index.html"
-    },
-    {
-      "demo": true,
-      "id": "demo::demo-model",
-      "references": [],
-      "relations": [
-        {
-          "evidence": "Только проверка интерфейса связей.",
-          "status": "DEMO",
-          "target": "USA::Meta::Language",
-          "type": "EXTENDS"
-        }
-      ],
-      "title": "Тест: Модель и условия применимости",
-      "url": "/articles/demo-model/index.html"
-    },
-    {
-      "demo": true,
-      "id": "demo::demo-limits",
-      "references": [],
-      "relations": [
-        {
-          "evidence": "Только проверка интерфейса связей.",
-          "status": "DEMO",
-          "target": "USA::Meta::Language",
-          "type": "EXTENDS"
-        }
-      ],
-      "title": "Тест: Ограничения интерпретации",
-      "url": "/articles/demo-limits/index.html"
     },
     {
       "demo": false,

@@ -65,51 +65,11 @@
       }
     },
     {
-      "id": "AXIOM::topic::topology",
+      "id": "AXIOM::topic::advertising",
       "kind": "topic",
       "labels": {
-        "en": "Topology",
-        "ru": "Топология"
-      }
-    },
-    {
-      "id": "AXIOM::topic::religion",
-      "kind": "topic",
-      "labels": {
-        "en": "Religion",
-        "ru": "Религия"
-      }
-    },
-    {
-      "id": "AXIOM::topic::karma",
-      "kind": "topic",
-      "labels": {
-        "en": "Karma",
-        "ru": "Карма"
-      }
-    },
-    {
-      "id": "AXIOM::topic::cards",
-      "kind": "topic",
-      "labels": {
-        "en": "Cards",
-        "ru": "Карточки"
-      }
-    },
-    {
-      "id": "AXIOM::topic::occultism",
-      "kind": "topic",
-      "labels": {
-        "en": "Occultism",
-        "ru": "Оккультизм"
-      }
-    },
-    {
-      "id": "AXIOM::topic::axiomatics",
-      "kind": "topic",
-      "labels": {
-        "en": "Axiomatics",
-        "ru": "Аксиоматика"
+        "en": "Advertising",
+        "ru": "Реклама"
       }
     },
     {
@@ -121,51 +81,11 @@
       }
     },
     {
-      "id": "AXIOM::topic::neural-networks",
+      "id": "AXIOM::topic::analysis",
       "kind": "topic",
       "labels": {
-        "en": "About neural networks",
-        "ru": "Про нейросети"
-      }
-    },
-    {
-      "id": "AXIOM::topic::physics",
-      "kind": "topic",
-      "labels": {
-        "en": "Physics",
-        "ru": "Физика"
-      }
-    },
-    {
-      "id": "AXIOM::topic::cosmology",
-      "kind": "topic",
-      "labels": {
-        "en": "Cosmology",
-        "ru": "Космология"
-      }
-    },
-    {
-      "id": "AXIOM::topic::forecasts",
-      "kind": "topic",
-      "labels": {
-        "en": "Forecasts",
-        "ru": "Прогнозы"
-      }
-    },
-    {
-      "id": "AXIOM::topic::core",
-      "kind": "topic",
-      "labels": {
-        "en": "USA::Core",
-        "ru": "USA::Core"
-      }
-    },
-    {
-      "id": "AXIOM::topic::controversial",
-      "kind": "topic",
-      "labels": {
-        "en": "What science finds most contentious!",
-        "ru": "Самое спорное для науки!"
+        "en": "Analyses",
+        "ru": "Разборы"
       }
     },
     {
@@ -177,35 +97,11 @@
       }
     },
     {
-      "id": "AXIOM::topic::psychology",
+      "id": "AXIOM::topic::art",
       "kind": "topic",
       "labels": {
-        "en": "Psychology",
-        "ru": "Психология"
-      }
-    },
-    {
-      "id": "AXIOM::topic::buddhism",
-      "kind": "topic",
-      "labels": {
-        "en": "Buddhism",
-        "ru": "Буддизм"
-      }
-    },
-    {
-      "id": "AXIOM::topic::cybernetics",
-      "kind": "topic",
-      "labels": {
-        "en": "Cybernetics",
-        "ru": "Кибернетика"
-      }
-    },
-    {
-      "id": "AXIOM::topic::analysis",
-      "kind": "topic",
-      "labels": {
-        "en": "Analyses",
-        "ru": "Разборы"
+        "en": "Art",
+        "ru": "Искусство"
       }
     },
     {
@@ -217,83 +113,11 @@
       }
     },
     {
-      "id": "AXIOM::topic::design",
+      "id": "AXIOM::topic::axiomatics",
       "kind": "topic",
       "labels": {
-        "en": "Design",
-        "ru": "Дизайн"
-      }
-    },
-    {
-      "id": "AXIOM::topic::shamanism",
-      "kind": "topic",
-      "labels": {
-        "en": "Shamanism",
-        "ru": "Шаманизм"
-      }
-    },
-    {
-      "id": "AXIOM::topic::fairy-tales",
-      "kind": "topic",
-      "labels": {
-        "en": "Fairy tales",
-        "ru": "Сказки"
-      }
-    },
-    {
-      "id": "AXIOM::topic::reincarnation",
-      "kind": "topic",
-      "labels": {
-        "en": "Reincarnation",
-        "ru": "Реинкарнация"
-      }
-    },
-    {
-      "id": "AXIOM::topic::pr",
-      "kind": "topic",
-      "labels": {
-        "en": "PR",
-        "ru": "PR"
-      }
-    },
-    {
-      "id": "AXIOM::topic::advertising",
-      "kind": "topic",
-      "labels": {
-        "en": "Advertising",
-        "ru": "Реклама"
-      }
-    },
-    {
-      "id": "AXIOM::topic::soul",
-      "kind": "topic",
-      "labels": {
-        "en": "Soul",
-        "ru": "Душа"
-      }
-    },
-    {
-      "id": "AXIOM::topic::methodology",
-      "kind": "topic",
-      "labels": {
-        "en": "Methodology",
-        "ru": "Методология"
-      }
-    },
-    {
-      "id": "AXIOM::topic::mathematics",
-      "kind": "topic",
-      "labels": {
-        "en": "Mathematics",
-        "ru": "Математика"
-      }
-    },
-    {
-      "id": "AXIOM::topic::art",
-      "kind": "topic",
-      "labels": {
-        "en": "Art",
-        "ru": "Искусство"
+        "en": "Axiomatics",
+        "ru": "Аксиоматика"
       }
     },
     {
@@ -305,27 +129,99 @@
       }
     },
     {
-      "id": "AXIOM::topic::pedagogy",
-      "kind": "topic",
-      "labels": {
-        "en": "Education",
-        "ru": "Педагогика"
-      }
-    },
-    {
-      "id": "AXIOM::topic::visual-art",
-      "kind": "topic",
-      "labels": {
-        "en": "Artworks",
-        "ru": "Арт"
-      }
-    },
-    {
       "id": "AXIOM::topic::box",
       "kind": "topic",
       "labels": {
         "en": "box",
         "ru": "USA::Box"
+      }
+    },
+    {
+      "id": "AXIOM::topic::buddhism",
+      "kind": "topic",
+      "labels": {
+        "en": "Buddhism",
+        "ru": "Буддизм"
+      }
+    },
+    {
+      "id": "AXIOM::topic::calligraphy",
+      "kind": "topic",
+      "labels": {
+        "en": "Calligraphy",
+        "ru": "Каллиграфия"
+      }
+    },
+    {
+      "id": "AXIOM::topic::cards",
+      "kind": "topic",
+      "labels": {
+        "en": "Cards",
+        "ru": "Карточки"
+      }
+    },
+    {
+      "id": "AXIOM::topic::controversial",
+      "kind": "topic",
+      "labels": {
+        "en": "What science finds most contentious!",
+        "ru": "Самое спорное для науки!"
+      }
+    },
+    {
+      "id": "AXIOM::topic::core",
+      "kind": "topic",
+      "labels": {
+        "en": "USA::Core",
+        "ru": "USA::Core"
+      }
+    },
+    {
+      "id": "AXIOM::topic::cosmology",
+      "kind": "topic",
+      "labels": {
+        "en": "Cosmology",
+        "ru": "Космология"
+      }
+    },
+    {
+      "id": "AXIOM::topic::cybernetics",
+      "kind": "topic",
+      "labels": {
+        "en": "Cybernetics",
+        "ru": "Кибернетика"
+      }
+    },
+    {
+      "id": "AXIOM::topic::design",
+      "kind": "topic",
+      "labels": {
+        "en": "Design",
+        "ru": "Дизайн"
+      }
+    },
+    {
+      "id": "AXIOM::topic::fairy-tales",
+      "kind": "topic",
+      "labels": {
+        "en": "Fairy tales",
+        "ru": "Сказки"
+      }
+    },
+    {
+      "id": "AXIOM::topic::forecasts",
+      "kind": "topic",
+      "labels": {
+        "en": "Forecasts",
+        "ru": "Прогнозы"
+      }
+    },
+    {
+      "id": "AXIOM::topic::karma",
+      "kind": "topic",
+      "labels": {
+        "en": "Karma",
+        "ru": "Карма"
       }
     },
     {
@@ -337,11 +233,11 @@
       }
     },
     {
-      "id": "AXIOM::topic::photo-analysis",
+      "id": "AXIOM::topic::mathematics",
       "kind": "topic",
       "labels": {
-        "en": "Photo analyses",
-        "ru": "Фото/разборы"
+        "en": "Mathematics",
+        "ru": "Математика"
       }
     },
     {
@@ -353,11 +249,115 @@
       }
     },
     {
-      "id": "AXIOM::topic::calligraphy",
+      "id": "AXIOM::topic::methodology",
       "kind": "topic",
       "labels": {
-        "en": "Calligraphy",
-        "ru": "Каллиграфия"
+        "en": "Methodology",
+        "ru": "Методология"
+      }
+    },
+    {
+      "id": "AXIOM::topic::neural-networks",
+      "kind": "topic",
+      "labels": {
+        "en": "About neural networks",
+        "ru": "Про нейросети"
+      }
+    },
+    {
+      "id": "AXIOM::topic::occultism",
+      "kind": "topic",
+      "labels": {
+        "en": "Occultism",
+        "ru": "Оккультизм"
+      }
+    },
+    {
+      "id": "AXIOM::topic::pedagogy",
+      "kind": "topic",
+      "labels": {
+        "en": "Education",
+        "ru": "Педагогика"
+      }
+    },
+    {
+      "id": "AXIOM::topic::photo-analysis",
+      "kind": "topic",
+      "labels": {
+        "en": "Photo analyses",
+        "ru": "Фото/разборы"
+      }
+    },
+    {
+      "id": "AXIOM::topic::physics",
+      "kind": "topic",
+      "labels": {
+        "en": "Physics",
+        "ru": "Физика"
+      }
+    },
+    {
+      "id": "AXIOM::topic::pr",
+      "kind": "topic",
+      "labels": {
+        "en": "PR",
+        "ru": "PR"
+      }
+    },
+    {
+      "id": "AXIOM::topic::psychology",
+      "kind": "topic",
+      "labels": {
+        "en": "Psychology",
+        "ru": "Психология"
+      }
+    },
+    {
+      "id": "AXIOM::topic::reincarnation",
+      "kind": "topic",
+      "labels": {
+        "en": "Reincarnation",
+        "ru": "Реинкарнация"
+      }
+    },
+    {
+      "id": "AXIOM::topic::religion",
+      "kind": "topic",
+      "labels": {
+        "en": "Religion",
+        "ru": "Религия"
+      }
+    },
+    {
+      "id": "AXIOM::topic::shamanism",
+      "kind": "topic",
+      "labels": {
+        "en": "Shamanism",
+        "ru": "Шаманизм"
+      }
+    },
+    {
+      "id": "AXIOM::topic::soul",
+      "kind": "topic",
+      "labels": {
+        "en": "Soul",
+        "ru": "Душа"
+      }
+    },
+    {
+      "id": "AXIOM::topic::topology",
+      "kind": "topic",
+      "labels": {
+        "en": "Topology",
+        "ru": "Топология"
+      }
+    },
+    {
+      "id": "AXIOM::topic::visual-art",
+      "kind": "topic",
+      "labels": {
+        "en": "Artworks",
+        "ru": "Арт"
       }
     },
     {
@@ -2485,6 +2485,916 @@
       "basis": "Publication metadata",
       "category": "technical",
       "source": "USA::Article::pseudo-childhood",
+      "target": "AXIOM::language::ru",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-03414d10ba44",
+      "target": "AXIOM::section::disputed",
+      "type": "IN_SECTION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-03414d10ba44",
+      "target": "AXIOM::topic::soul",
+      "type": "HAS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-03414d10ba44",
+      "target": "AXIOM::topic::methodology",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-03414d10ba44",
+      "target": "AXIOM::topic::reincarnation",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-03414d10ba44",
+      "target": "AXIOM::format::article",
+      "type": "HAS_FORMAT"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-03414d10ba44",
+      "target": "AXIOM::language::en",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-03414d10ba44",
+      "target": "AXIOM::language::ru",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-0781763cd1fa",
+      "target": "AXIOM::section::science",
+      "type": "IN_SECTION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-0781763cd1fa",
+      "target": "AXIOM::topic::biology",
+      "type": "HAS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-0781763cd1fa",
+      "target": "AXIOM::topic::methodology",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-0781763cd1fa",
+      "target": "AXIOM::topic::physics",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-0781763cd1fa",
+      "target": "AXIOM::format::visual",
+      "type": "HAS_FORMAT"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-0781763cd1fa",
+      "target": "AXIOM::language::en",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-0781763cd1fa",
+      "target": "AXIOM::language::ru",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-14cb4274ac9d",
+      "target": "AXIOM::section::disputed",
+      "type": "IN_SECTION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-14cb4274ac9d",
+      "target": "AXIOM::topic::reincarnation",
+      "type": "HAS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-14cb4274ac9d",
+      "target": "AXIOM::topic::soul",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-14cb4274ac9d",
+      "target": "AXIOM::topic::psychology",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-14cb4274ac9d",
+      "target": "AXIOM::topic::art",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-14cb4274ac9d",
+      "target": "AXIOM::format::article",
+      "type": "HAS_FORMAT"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-14cb4274ac9d",
+      "target": "AXIOM::language::en",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-14cb4274ac9d",
+      "target": "AXIOM::language::ru",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-321720cbdf26",
+      "target": "AXIOM::section::creativity",
+      "type": "IN_SECTION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-321720cbdf26",
+      "target": "AXIOM::topic::art",
+      "type": "HAS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-321720cbdf26",
+      "target": "AXIOM::topic::design",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-321720cbdf26",
+      "target": "AXIOM::topic::love",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-321720cbdf26",
+      "target": "AXIOM::format::lecture",
+      "type": "HAS_FORMAT"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-321720cbdf26",
+      "target": "AXIOM::language::en",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-321720cbdf26",
+      "target": "AXIOM::language::ru",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-36b5238aa121",
+      "target": "AXIOM::section::disputed",
+      "type": "IN_SECTION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-36b5238aa121",
+      "target": "AXIOM::topic::neural-networks",
+      "type": "HAS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-36b5238aa121",
+      "target": "AXIOM::topic::soul",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-36b5238aa121",
+      "target": "AXIOM::topic::psychology",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-36b5238aa121",
+      "target": "AXIOM::format::analysis",
+      "type": "HAS_FORMAT"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-36b5238aa121",
+      "target": "AXIOM::language::en",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-36b5238aa121",
+      "target": "AXIOM::language::ru",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-3ca73ae8fbf4",
+      "target": "AXIOM::section::materials",
+      "type": "IN_SECTION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-3ca73ae8fbf4",
+      "target": "AXIOM::topic::soul",
+      "type": "HAS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-3ca73ae8fbf4",
+      "target": "AXIOM::topic::religion",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-3ca73ae8fbf4",
+      "target": "AXIOM::topic::buddhism",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-3ca73ae8fbf4",
+      "target": "AXIOM::topic::reincarnation",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-3ca73ae8fbf4",
+      "target": "AXIOM::topic::psychology",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-3ca73ae8fbf4",
+      "target": "AXIOM::format::lecture",
+      "type": "HAS_FORMAT"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-3ca73ae8fbf4",
+      "target": "AXIOM::language::en",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-3ca73ae8fbf4",
+      "target": "AXIOM::language::ru",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-57267e2df179",
+      "target": "AXIOM::section::creativity",
+      "type": "IN_SECTION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-57267e2df179",
+      "target": "AXIOM::topic::love",
+      "type": "HAS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-57267e2df179",
+      "target": "AXIOM::topic::psychology",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-57267e2df179",
+      "target": "AXIOM::topic::art",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-57267e2df179",
+      "target": "AXIOM::format::article",
+      "type": "HAS_FORMAT"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-57267e2df179",
+      "target": "AXIOM::language::en",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-57267e2df179",
+      "target": "AXIOM::language::ru",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-5b0b796a73dd",
+      "target": "AXIOM::section::disputed",
+      "type": "IN_SECTION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-5b0b796a73dd",
+      "target": "AXIOM::topic::karma",
+      "type": "HAS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-5b0b796a73dd",
+      "target": "AXIOM::topic::psychology",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-5b0b796a73dd",
+      "target": "AXIOM::topic::reincarnation",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-5b0b796a73dd",
+      "target": "AXIOM::format::analysis",
+      "type": "HAS_FORMAT"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-5b0b796a73dd",
+      "target": "AXIOM::language::en",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-5b0b796a73dd",
+      "target": "AXIOM::language::ru",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-6c7713a25404",
+      "target": "AXIOM::section::disputed",
+      "type": "IN_SECTION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-6c7713a25404",
+      "target": "AXIOM::topic::soul",
+      "type": "HAS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-6c7713a25404",
+      "target": "AXIOM::topic::reincarnation",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-6c7713a25404",
+      "target": "AXIOM::topic::methodology",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-6c7713a25404",
+      "target": "AXIOM::format::analysis",
+      "type": "HAS_FORMAT"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-6c7713a25404",
+      "target": "AXIOM::language::en",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-6c7713a25404",
+      "target": "AXIOM::language::ru",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-77b3809d4060",
+      "target": "AXIOM::section::creativity",
+      "type": "IN_SECTION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-77b3809d4060",
+      "target": "AXIOM::topic::art",
+      "type": "HAS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-77b3809d4060",
+      "target": "AXIOM::topic::love",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-77b3809d4060",
+      "target": "AXIOM::topic::psychology",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-77b3809d4060",
+      "target": "AXIOM::format::article",
+      "type": "HAS_FORMAT"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-77b3809d4060",
+      "target": "AXIOM::language::en",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-77b3809d4060",
+      "target": "AXIOM::language::ru",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-7bae7bf23c9b",
+      "target": "AXIOM::section::disputed",
+      "type": "IN_SECTION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-7bae7bf23c9b",
+      "target": "AXIOM::topic::religion",
+      "type": "HAS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-7bae7bf23c9b",
+      "target": "AXIOM::topic::soul",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-7bae7bf23c9b",
+      "target": "AXIOM::topic::topology",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-7bae7bf23c9b",
+      "target": "AXIOM::topic::buddhism",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-7bae7bf23c9b",
+      "target": "AXIOM::format::analysis",
+      "type": "HAS_FORMAT"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-7bae7bf23c9b",
+      "target": "AXIOM::language::en",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-7bae7bf23c9b",
+      "target": "AXIOM::language::ru",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-8f5c02e72e9f",
+      "target": "AXIOM::section::disputed",
+      "type": "IN_SECTION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-8f5c02e72e9f",
+      "target": "AXIOM::topic::psychology",
+      "type": "HAS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-8f5c02e72e9f",
+      "target": "AXIOM::topic::soul",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-8f5c02e72e9f",
+      "target": "AXIOM::topic::reincarnation",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-8f5c02e72e9f",
+      "target": "AXIOM::format::analysis",
+      "type": "HAS_FORMAT"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-8f5c02e72e9f",
+      "target": "AXIOM::language::en",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-8f5c02e72e9f",
+      "target": "AXIOM::language::ru",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-a3a6d7110f07",
+      "target": "AXIOM::section::disputed",
+      "type": "IN_SECTION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-a3a6d7110f07",
+      "target": "AXIOM::topic::reincarnation",
+      "type": "HAS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-a3a6d7110f07",
+      "target": "AXIOM::topic::soul",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-a3a6d7110f07",
+      "target": "AXIOM::topic::karma",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-a3a6d7110f07",
+      "target": "AXIOM::format::article",
+      "type": "HAS_FORMAT"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-a3a6d7110f07",
+      "target": "AXIOM::language::en",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-a3a6d7110f07",
+      "target": "AXIOM::language::ru",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-a9a6ec010eb5",
+      "target": "AXIOM::section::disputed",
+      "type": "IN_SECTION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-a9a6ec010eb5",
+      "target": "AXIOM::topic::soul",
+      "type": "HAS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-a9a6ec010eb5",
+      "target": "AXIOM::topic::biology",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-a9a6ec010eb5",
+      "target": "AXIOM::topic::reincarnation",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-a9a6ec010eb5",
+      "target": "AXIOM::format::analysis",
+      "type": "HAS_FORMAT"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-a9a6ec010eb5",
+      "target": "AXIOM::language::en",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-a9a6ec010eb5",
+      "target": "AXIOM::language::ru",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-b893ba515b36",
+      "target": "AXIOM::section::science",
+      "type": "IN_SECTION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-b893ba515b36",
+      "target": "AXIOM::topic::physics",
+      "type": "HAS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-b893ba515b36",
+      "target": "AXIOM::topic::methodology",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-b893ba515b36",
+      "target": "AXIOM::topic::mathematics",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-b893ba515b36",
+      "target": "AXIOM::format::visual",
+      "type": "HAS_FORMAT"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-b893ba515b36",
+      "target": "AXIOM::language::en",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-b893ba515b36",
+      "target": "AXIOM::language::ru",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-c873372d90b4",
+      "target": "AXIOM::section::creativity",
+      "type": "IN_SECTION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-c873372d90b4",
+      "target": "AXIOM::topic::calligraphy",
+      "type": "HAS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-c873372d90b4",
+      "target": "AXIOM::topic::pedagogy",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-c873372d90b4",
+      "target": "AXIOM::topic::psychology",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-c873372d90b4",
+      "target": "AXIOM::format::analysis",
+      "type": "HAS_FORMAT"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-c873372d90b4",
+      "target": "AXIOM::language::en",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-c873372d90b4",
+      "target": "AXIOM::language::ru",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-dcdf52a7f493",
+      "target": "AXIOM::section::creativity",
+      "type": "IN_SECTION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-dcdf52a7f493",
+      "target": "AXIOM::topic::calligraphy",
+      "type": "HAS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-dcdf52a7f493",
+      "target": "AXIOM::topic::art",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-dcdf52a7f493",
+      "target": "AXIOM::topic::pedagogy",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-dcdf52a7f493",
+      "target": "AXIOM::format::article",
+      "type": "HAS_FORMAT"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-dcdf52a7f493",
+      "target": "AXIOM::language::en",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-dcdf52a7f493",
+      "target": "AXIOM::language::ru",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-ff14b64feb4d",
+      "target": "AXIOM::section::disputed",
+      "type": "IN_SECTION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-ff14b64feb4d",
+      "target": "AXIOM::topic::psychology",
+      "type": "HAS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-ff14b64feb4d",
+      "target": "AXIOM::topic::soul",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-ff14b64feb4d",
+      "target": "AXIOM::topic::reincarnation",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-ff14b64feb4d",
+      "target": "AXIOM::format::analysis",
+      "type": "HAS_FORMAT"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-ff14b64feb4d",
+      "target": "AXIOM::language::en",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::pub-ff14b64feb4d",
       "target": "AXIOM::language::ru",
       "type": "LANGUAGE_VERSION"
     },
@@ -7378,7 +8288,14 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::001",
-      "target": "AXIOM::glossary::present",
+      "target": "AXIOM::glossary::cycle",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::001",
+      "target": "AXIOM::glossary::rubik",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -7392,28 +8309,21 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::001",
-      "target": "AXIOM::glossary::condition",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::001",
-      "target": "AXIOM::glossary::rubik",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::001",
-      "target": "AXIOM::glossary::agentnost",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::001",
       "target": "AXIOM::glossary::masshtab",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::001",
+      "target": "AXIOM::glossary::present",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::001",
+      "target": "AXIOM::glossary::condition",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -7427,21 +8337,21 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::001",
+      "target": "AXIOM::glossary::agentnost",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::002",
+      "target": "AXIOM::glossary::trace",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::002",
       "target": "AXIOM::glossary::cycle",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::002",
-      "target": "AXIOM::glossary::present",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::002",
-      "target": "AXIOM::glossary::rubik",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -7455,7 +8365,21 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::002",
-      "target": "AXIOM::glossary::field",
+      "target": "AXIOM::glossary::rubik",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::002",
+      "target": "AXIOM::glossary::present",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::002",
+      "target": "AXIOM::glossary::skill",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -7469,28 +8393,7 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::002",
-      "target": "AXIOM::glossary::cycle",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::002",
-      "target": "AXIOM::glossary::trace",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::002",
-      "target": "AXIOM::glossary::skill",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::003",
-      "target": "AXIOM::glossary::present",
+      "target": "AXIOM::glossary::field",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -7504,14 +8407,7 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::003",
-      "target": "AXIOM::glossary::condition",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::003",
-      "target": "AXIOM::glossary::three-laws",
+      "target": "AXIOM::glossary::cycle",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -7525,14 +8421,7 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::003",
-      "target": "AXIOM::glossary::form",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::003",
-      "target": "AXIOM::glossary::cycle",
+      "target": "AXIOM::glossary::present",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -7545,36 +8434,22 @@
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
-      "source": "USA::Lecture::004",
-      "target": "AXIOM::glossary::experience",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::004",
+      "source": "USA::Lecture::003",
       "target": "AXIOM::glossary::three-laws",
       "type": "MENTIONS_GLOSSARY"
     },
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
-      "source": "USA::Lecture::004",
-      "target": "AXIOM::glossary::cybernetics",
+      "source": "USA::Lecture::003",
+      "target": "AXIOM::glossary::condition",
       "type": "MENTIONS_GLOSSARY"
     },
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
-      "source": "USA::Lecture::004",
+      "source": "USA::Lecture::003",
       "target": "AXIOM::glossary::form",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::004",
-      "target": "AXIOM::glossary::game",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -7588,7 +8463,21 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::004",
+      "target": "AXIOM::glossary::experience",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::004",
       "target": "AXIOM::glossary::channel",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::004",
+      "target": "AXIOM::glossary::cybernetics",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -7601,22 +8490,29 @@
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
-      "source": "USA::Lecture::005",
-      "target": "AXIOM::glossary::present",
+      "source": "USA::Lecture::004",
+      "target": "AXIOM::glossary::game",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::004",
+      "target": "AXIOM::glossary::three-laws",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::004",
+      "target": "AXIOM::glossary::form",
       "type": "MENTIONS_GLOSSARY"
     },
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::005",
-      "target": "AXIOM::glossary::condition",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::005",
-      "target": "AXIOM::glossary::experience",
+      "target": "AXIOM::glossary::question-space",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -7630,7 +8526,7 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::005",
-      "target": "AXIOM::glossary::form",
+      "target": "AXIOM::glossary::experience",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -7644,14 +8540,42 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::005",
-      "target": "AXIOM::glossary::game",
+      "target": "AXIOM::glossary::present",
       "type": "MENTIONS_GLOSSARY"
     },
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::005",
-      "target": "AXIOM::glossary::question-space",
+      "target": "AXIOM::glossary::form",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::005",
+      "target": "AXIOM::glossary::condition",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::005",
+      "target": "AXIOM::glossary::game",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::006",
+      "target": "AXIOM::glossary::necessity",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::006",
+      "target": "AXIOM::glossary::new-condition",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -7672,14 +8596,7 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::006",
-      "target": "AXIOM::glossary::condition",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::006",
-      "target": "AXIOM::glossary::necessity",
+      "target": "AXIOM::glossary::channel",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -7693,49 +8610,14 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::006",
+      "target": "AXIOM::glossary::condition",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::006",
       "target": "AXIOM::glossary::form",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::006",
-      "target": "AXIOM::glossary::channel",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::006",
-      "target": "AXIOM::glossary::new-condition",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::007",
-      "target": "AXIOM::glossary::agent",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::007",
-      "target": "AXIOM::glossary::rubik",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::007",
-      "target": "AXIOM::glossary::agentnost",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::007",
-      "target": "AXIOM::glossary::three-laws",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -7749,7 +8631,28 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::007",
-      "target": "AXIOM::glossary::form",
+      "target": "AXIOM::glossary::rubik",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::007",
+      "target": "AXIOM::glossary::channel",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::007",
+      "target": "AXIOM::glossary::agent",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::007",
+      "target": "AXIOM::glossary::three-laws",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -7763,28 +8666,28 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::007",
-      "target": "AXIOM::glossary::channel",
+      "target": "AXIOM::glossary::form",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::007",
+      "target": "AXIOM::glossary::agentnost",
       "type": "MENTIONS_GLOSSARY"
     },
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::008",
-      "target": "AXIOM::glossary::agent",
+      "target": "AXIOM::glossary::trace",
       "type": "MENTIONS_GLOSSARY"
     },
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::008",
-      "target": "AXIOM::glossary::condition",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::008",
-      "target": "AXIOM::glossary::experience",
+      "target": "AXIOM::glossary::cycle",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -7798,27 +8701,62 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::008",
+      "target": "AXIOM::glossary::experience",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::008",
+      "target": "AXIOM::glossary::agent",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::008",
+      "target": "AXIOM::glossary::skill",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::008",
+      "target": "AXIOM::glossary::condition",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::008",
       "target": "AXIOM::glossary::form",
       "type": "MENTIONS_GLOSSARY"
     },
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
-      "source": "USA::Lecture::008",
-      "target": "AXIOM::glossary::cycle",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::008",
+      "source": "USA::Lecture::009",
       "target": "AXIOM::glossary::trace",
       "type": "MENTIONS_GLOSSARY"
     },
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
-      "source": "USA::Lecture::008",
+      "source": "USA::Lecture::009",
+      "target": "AXIOM::glossary::cycle",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::009",
+      "target": "AXIOM::glossary::experience",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::009",
       "target": "AXIOM::glossary::skill",
       "type": "MENTIONS_GLOSSARY"
     },
@@ -7834,27 +8772,6 @@
       "category": "editorial",
       "source": "USA::Lecture::009",
       "target": "AXIOM::glossary::condition",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::009",
-      "target": "AXIOM::glossary::experience",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::009",
-      "target": "AXIOM::glossary::form",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::009",
-      "target": "AXIOM::glossary::cycle",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -7868,49 +8785,7 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::009",
-      "target": "AXIOM::glossary::trace",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::009",
-      "target": "AXIOM::glossary::skill",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::010",
-      "target": "AXIOM::glossary::soul",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::010",
-      "target": "AXIOM::glossary::condition",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::010",
-      "target": "AXIOM::glossary::experience",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::010",
-      "target": "AXIOM::glossary::field",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::010",
-      "target": "AXIOM::glossary::masshtab",
+      "target": "AXIOM::glossary::form",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -7918,6 +8793,13 @@
       "category": "editorial",
       "source": "USA::Lecture::010",
       "target": "AXIOM::glossary::cycle",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::010",
+      "target": "AXIOM::glossary::experience",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -7931,21 +8813,35 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::010",
+      "target": "AXIOM::glossary::masshtab",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::010",
       "target": "AXIOM::glossary::skill",
       "type": "MENTIONS_GLOSSARY"
     },
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
-      "source": "USA::Lecture::011",
-      "target": "AXIOM::glossary::present",
+      "source": "USA::Lecture::010",
+      "target": "AXIOM::glossary::soul",
       "type": "MENTIONS_GLOSSARY"
     },
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
-      "source": "USA::Lecture::011",
-      "target": "AXIOM::glossary::experience",
+      "source": "USA::Lecture::010",
+      "target": "AXIOM::glossary::field",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::010",
+      "target": "AXIOM::glossary::condition",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -7959,7 +8855,14 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::011",
-      "target": "AXIOM::glossary::form",
+      "target": "AXIOM::glossary::experience",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::011",
+      "target": "AXIOM::glossary::present",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -7972,8 +8875,8 @@
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
-      "source": "USA::Lecture::012",
-      "target": "AXIOM::glossary::present",
+      "source": "USA::Lecture::011",
+      "target": "AXIOM::glossary::form",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -7987,7 +8890,14 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::012",
-      "target": "AXIOM::glossary::form",
+      "target": "AXIOM::glossary::present",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::012",
+      "target": "AXIOM::glossary::skill",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -8001,21 +8911,7 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::012",
-      "target": "AXIOM::glossary::skill",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::013",
-      "target": "AXIOM::glossary::agent",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::013",
-      "target": "AXIOM::glossary::condition",
+      "target": "AXIOM::glossary::form",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -8029,7 +8925,21 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::013",
-      "target": "AXIOM::glossary::form",
+      "target": "AXIOM::glossary::agent",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::013",
+      "target": "AXIOM::glossary::skill",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::013",
+      "target": "AXIOM::glossary::condition",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -8043,7 +8953,7 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::013",
-      "target": "AXIOM::glossary::skill",
+      "target": "AXIOM::glossary::form",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -8165,7 +9075,7 @@
         "en",
         "ru"
       ],
-      "photo": null,
+      "photo": "/articles/absolute-coherence/cover.png",
       "related": [],
       "section": "disputed",
       "titles": {
@@ -9207,6 +10117,550 @@
       "urls": {
         "en": "/en/articles/pseudo-childhood/",
         "ru": "/articles/pseudo-childhood/"
+      }
+    },
+    {
+      "cross_topics": [
+        "methodology",
+        "reincarnation"
+      ],
+      "descriptions": {
+        "en": "Imagine a scientific experiment: a person is seated in a chair, hooked up to sensors, and told: \"Work.\" The person begins composing music.",
+        "ru": "Представьте научный эксперимент: человека посадили в кресло, подключили датчики и сказали: «Работай»."
+      },
+      "format": "article",
+      "id": "AXIOM::Publication::pub-03414d10ba44",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "photo": "/publications/pub-03414d10ba44/cover.webp",
+      "related": [],
+      "section": "disputed",
+      "titles": {
+        "en": "The Soul Was Not Found. The Work, Come to Think of It, Wasn't Either",
+        "ru": "Душу не нашли. Работу, кстати, тоже"
+      },
+      "topics": [
+        "soul"
+      ],
+      "urls": {
+        "en": "/en/articles/pub-03414d10ba44/",
+        "ru": "/articles/pub-03414d10ba44/"
+      }
+    },
+    {
+      "cross_topics": [
+        "methodology",
+        "physics"
+      ],
+      "descriptions": {
+        "en": "How natural selection changed science: Darwin, Wallace, genetics, medicine, economics, and algorithms. A visual history with timelines and comparisons.",
+        "ru": "Как естественный отбор изменил науку: Дарвин, Уоллес, генетика, медицина, экономика и алгоритмы. Визуальная история с хронологией и сравнениями."
+      },
+      "format": "visual",
+      "id": "AXIOM::Publication::pub-0781763cd1fa",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "photo": "/publications/pub-0781763cd1fa/_axiom-cover-226ef97f6247.webp",
+      "related": [],
+      "section": "science",
+      "titles": {
+        "en": "How Evolution Gave Rise to the Sciences",
+        "ru": "Как эволюция породила науки"
+      },
+      "topics": [
+        "biology"
+      ],
+      "urls": {
+        "en": "/en/articles/pub-0781763cd1fa/",
+        "ru": "/articles/pub-0781763cd1fa/"
+      }
+    },
+    {
+      "cross_topics": [
+        "soul",
+        "psychology",
+        "art"
+      ],
+      "descriptions": {
+        "en": "For some people, their work comes as though they had always been doing it.",
+        "ru": "Некоторым людям дело даётся так, будто они всегда им занимались."
+      },
+      "format": "article",
+      "id": "AXIOM::Publication::pub-14cb4274ac9d",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "photo": "/publications/pub-14cb4274ac9d/cover.webp",
+      "related": [],
+      "section": "disputed",
+      "titles": {
+        "en": "Talent Is Not Yet Fate. Even If You Brought It with You from a Past Life",
+        "ru": "Талант — ещё не судьба. Даже если ты принёс его из прошлой жизни"
+      },
+      "topics": [
+        "reincarnation"
+      ],
+      "urls": {
+        "en": "/en/articles/pub-14cb4274ac9d/",
+        "ru": "/articles/pub-14cb4274ac9d/"
+      }
+    },
+    {
+      "cross_topics": [
+        "design",
+        "love"
+      ],
+      "descriptions": {
+        "en": "From Picasso and Malevich to Duchamp, Actionism, museums, and prices. Art history through questions and the author’s perspective on creativity.",
+        "ru": "От Пикассо и Малевича к Дюшану, акционизму, музеям и ценам. История искусства через вопросы и авторский взгляд на творчество."
+      },
+      "format": "lecture",
+      "id": "AXIOM::Publication::pub-321720cbdf26",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "photo": "/publications/pub-321720cbdf26/_axiom-cover-8d9ab8488321.webp",
+      "related": [],
+      "section": "creativity",
+      "titles": {
+        "en": "Who Decided This Is Art?",
+        "ru": "Кто решил, что это искусство?"
+      },
+      "topics": [
+        "art"
+      ],
+      "urls": {
+        "en": "/en/articles/pub-321720cbdf26/",
+        "ru": "/articles/pub-321720cbdf26/"
+      }
+    },
+    {
+      "cross_topics": [
+        "soul",
+        "psychology"
+      ],
+      "descriptions": {
+        "en": "What does a digital copy of the dead preserve: a person, their manner of speaking, or our wish not to part?",
+        "ru": "Что именно сохраняет цифровая копия умершего: человека, его манеру общения или наше желание не расставаться?"
+      },
+      "format": "analysis",
+      "id": "AXIOM::Publication::pub-36b5238aa121",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "photo": "/publications/pub-36b5238aa121/cover.webp",
+      "related": [],
+      "section": "disputed",
+      "titles": {
+        "en": "Digital Clones of the Dead: Why We Are Building a Digital Hell for Those We Loved",
+        "ru": "Цифровые клоны умерших: зачем мы строим цифровой ад для тех, кого любили"
+      },
+      "topics": [
+        "neural-networks"
+      ],
+      "urls": {
+        "en": "/en/articles/pub-36b5238aa121/",
+        "ru": "/articles/pub-36b5238aa121/"
+      }
+    },
+    {
+      "cross_topics": [
+        "religion",
+        "buddhism",
+        "reincarnation",
+        "psychology"
+      ],
+      "descriptions": {
+        "en": "A lecture in questions: what the soul was called, how people searched for it, what they sought to save it from, and what may continue beyond a single life.",
+        "ru": "Лекция в вопросах: как называли душу, как её искали, от чего спасали и что может продолжаться за пределами одной жизни."
+      },
+      "format": "lecture",
+      "id": "AXIOM::Publication::pub-3ca73ae8fbf4",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "photo": "/publications/pub-3ca73ae8fbf4/_axiom-cover-c6aeeceb3f64.webp",
+      "related": [],
+      "section": "materials",
+      "titles": {
+        "en": "In Search of the Soul…",
+        "ru": "В поисках души…"
+      },
+      "topics": [
+        "soul"
+      ],
+      "urls": {
+        "en": "/en/articles/pub-3ca73ae8fbf4/",
+        "ru": "/articles/pub-3ca73ae8fbf4/"
+      }
+    },
+    {
+      "cross_topics": [
+        "psychology",
+        "art"
+      ],
+      "descriptions": {
+        "en": "This word has more definitions than any other word in language.",
+        "ru": "У этого слова больше определений, чем у любого другого слова в языке."
+      },
+      "format": "article",
+      "id": "AXIOM::Publication::pub-57267e2df179",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "photo": "/publications/pub-57267e2df179/cover.webp",
+      "related": [],
+      "section": "creativity",
+      "titles": {
+        "en": "What Is Love",
+        "ru": "Что такое любовь"
+      },
+      "topics": [
+        "love"
+      ],
+      "urls": {
+        "en": "/en/articles/pub-57267e2df179/",
+        "ru": "/articles/pub-57267e2df179/"
+      }
+    },
+    {
+      "cross_topics": [
+        "psychology",
+        "reincarnation"
+      ],
+      "descriptions": {
+        "en": "Why do the same conflicts sometimes recur in different relationships?",
+        "ru": "Почему в разных отношениях иногда повторяются одни и те же конфликты?"
+      },
+      "format": "analysis",
+      "id": "AXIOM::Publication::pub-5b0b796a73dd",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "photo": "/publications/pub-5b0b796a73dd/cover.webp",
+      "related": [],
+      "section": "disputed",
+      "titles": {
+        "en": "Toxic Exes and “Karmic Partners”: Why You Keep Stepping on the Same Rake in Different Settings",
+        "ru": "Токсичные бывшие и «кармические партнёры»: почему ты наступаешь на одни и те же грабли в разных декорациях"
+      },
+      "topics": [
+        "karma"
+      ],
+      "urls": {
+        "en": "/en/articles/pub-5b0b796a73dd/",
+        "ru": "/articles/pub-5b0b796a73dd/"
+      }
+    },
+    {
+      "cross_topics": [
+        "reincarnation",
+        "methodology"
+      ],
+      "descriptions": {
+        "en": "We are used to looking for the soul as though it were an unknown substance: one must detect it inside a person, register it with an instrument, and finally announce — here it is.",
+        "ru": "Мы привыкли искать душу так, будто это неизвестное вещество: нужно обнаружить его внутри человека, зарегистрировать прибором и наконец объявить — вот она."
+      },
+      "format": "analysis",
+      "id": "AXIOM::Publication::pub-6c7713a25404",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "photo": "/publications/pub-6c7713a25404/cover.webp",
+      "related": [],
+      "section": "disputed",
+      "titles": {
+        "en": "What Is the Soul, and Is There Scientific Proof of Its Existence?",
+        "ru": "Что такое душа и есть ли научные доказательства её существования"
+      },
+      "topics": [
+        "soul"
+      ],
+      "urls": {
+        "en": "/en/articles/pub-6c7713a25404/",
+        "ru": "/articles/pub-6c7713a25404/"
+      }
+    },
+    {
+      "cross_topics": [
+        "love",
+        "psychology"
+      ],
+      "descriptions": {
+        "en": "These two words are usually used together, as synonyms.",
+        "ru": "Эти два слова обычно употребляют вместе, как синонимы."
+      },
+      "format": "article",
+      "id": "AXIOM::Publication::pub-77b3809d4060",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "photo": "/publications/pub-77b3809d4060/cover.webp",
+      "related": [],
+      "section": "creativity",
+      "titles": {
+        "en": "Creativity and Art: What Is the Difference, and What Do They Have in Common?",
+        "ru": "Творчество и искусство: в чём разница и чем похожи"
+      },
+      "topics": [
+        "art"
+      ],
+      "urls": {
+        "en": "/en/articles/pub-77b3809d4060/",
+        "ru": "/articles/pub-77b3809d4060/"
+      }
+    },
+    {
+      "cross_topics": [
+        "soul",
+        "topology",
+        "buddhism"
+      ],
+      "descriptions": {
+        "en": "Can heaven and hell be understood as states of consciousness rather than only as images of the afterlife?",
+        "ru": "Можно ли понимать рай и ад как состояния сознания, а не только как картины загробного мира?"
+      },
+      "format": "analysis",
+      "id": "AXIOM::Publication::pub-7bae7bf23c9b",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "photo": "/publications/pub-7bae7bf23c9b/cover.webp",
+      "related": [],
+      "section": "disputed",
+      "titles": {
+        "en": "Heaven and Hell Exist Right Now — and They Are Inside Your Head. The Topology of States of Consciousness",
+        "ru": "Рай и ад существуют прямо сейчас — и они находятся в твоей голове. Топология состояний сознания"
+      },
+      "topics": [
+        "religion"
+      ],
+      "urls": {
+        "en": "/en/articles/pub-7bae7bf23c9b/",
+        "ru": "/articles/pub-7bae7bf23c9b/"
+      }
+    },
+    {
+      "cross_topics": [
+        "soul",
+        "reincarnation"
+      ],
+      "descriptions": {
+        "en": "Why does understanding one’s traumas not always restore a sense of meaningful life?",
+        "ru": "Почему понимание собственных травм не всегда возвращает ощущение осмысленной жизни?"
+      },
+      "format": "analysis",
+      "id": "AXIOM::Publication::pub-8f5c02e72e9f",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "photo": "/publications/pub-8f5c02e72e9f/cover.webp",
+      "related": [],
+      "section": "disputed",
+      "titles": {
+        "en": "Why Psychologists Cannot Cure You: Where Therapy Ends and Work with the Soul Begins",
+        "ru": "Почему психологи не могут тебя вылечить: где заканчивается терапия и начинается работа с душой"
+      },
+      "topics": [
+        "psychology"
+      ],
+      "urls": {
+        "en": "/en/articles/pub-8f5c02e72e9f/",
+        "ru": "/articles/pub-8f5c02e72e9f/"
+      }
+    },
+    {
+      "cross_topics": [
+        "soul",
+        "karma"
+      ],
+      "descriptions": {
+        "en": "We want to learn about our past life much the way we recover a lost account: name, place of birth, photographs, familiar faces.",
+        "ru": "Мы хотим узнать прошлую жизнь примерно так же, как восстанавливаем потерянный аккаунт: имя, место рождения, фотографии, знакомые лица."
+      },
+      "format": "article",
+      "id": "AXIOM::Publication::pub-a3a6d7110f07",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "photo": "/publications/pub-a3a6d7110f07/cover.webp",
+      "related": [],
+      "section": "disputed",
+      "titles": {
+        "en": "Your Past Life Doesn't Owe You Your Name",
+        "ru": "Прошлая жизнь не обязана помнить твоё имя"
+      },
+      "topics": [
+        "reincarnation"
+      ],
+      "urls": {
+        "en": "/en/articles/pub-a3a6d7110f07/",
+        "ru": "/articles/pub-a3a6d7110f07/"
+      }
+    },
+    {
+      "cross_topics": [
+        "biology",
+        "reincarnation"
+      ],
+      "descriptions": {
+        "en": "Do animals have souls, and what then distinguishes a human being?",
+        "ru": "Есть ли у животных душа и что тогда отличает человека?"
+      },
+      "format": "analysis",
+      "id": "AXIOM::Publication::pub-a9a6ec010eb5",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "photo": "/publications/pub-a9a6ec010eb5/cover.webp",
+      "related": [],
+      "section": "disputed",
+      "titles": {
+        "en": "Dogs Have a Soul, While in Most People It Is Asleep. Where the Boundary of the Living Lies",
+        "ru": "У собак есть душа, а у большинства людей она спит. Где проходит граница живого"
+      },
+      "topics": [
+        "soul"
+      ],
+      "urls": {
+        "en": "/en/articles/pub-a9a6ec010eb5/",
+        "ru": "/articles/pub-a9a6ec010eb5/"
+      }
+    },
+    {
+      "cross_topics": [
+        "methodology",
+        "mathematics"
+      ],
+      "descriptions": {
+        "en": "From alchemy and Galileo’s experiments to Newton, quantum mechanics, and the Higgs boson: a visual history of physics and its impact on everyday life.",
+        "ru": "От алхимии и опытов Галилея до Ньютона, квантовой механики и бозона Хиггса: визуальная история физики, её открытий и влияния на повседневную жизнь."
+      },
+      "format": "visual",
+      "id": "AXIOM::Publication::pub-b893ba515b36",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "photo": "/publications/pub-b893ba515b36/_axiom-cover-be75bfde2e24.webp",
+      "related": [],
+      "section": "science",
+      "titles": {
+        "en": "How Physics Became the Queen of the Sciences",
+        "ru": "Как физика стала королевой наук"
+      },
+      "topics": [
+        "physics"
+      ],
+      "urls": {
+        "en": "/en/articles/pub-b893ba515b36/",
+        "ru": "/articles/pub-b893ba515b36/"
+      }
+    },
+    {
+      "cross_topics": [
+        "pedagogy",
+        "psychology"
+      ],
+      "descriptions": {
+        "en": "There are lessons that are forgotten by evening.",
+        "ru": "Есть уроки, которые забываются к вечеру."
+      },
+      "format": "analysis",
+      "id": "AXIOM::Publication::pub-c873372d90b4",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "photo": "/publications/pub-c873372d90b4/cover.webp",
+      "related": [],
+      "section": "creativity",
+      "titles": {
+        "en": "The Role of the Teacher in Calligraphy — and Beyond",
+        "ru": "Роль учителя в каллиграфии — и не только"
+      },
+      "topics": [
+        "calligraphy"
+      ],
+      "urls": {
+        "en": "/en/articles/pub-c873372d90b4/",
+        "ru": "/articles/pub-c873372d90b4/"
+      }
+    },
+    {
+      "cross_topics": [
+        "art",
+        "pedagogy"
+      ],
+      "descriptions": {
+        "en": "The answer lies within the question itself.",
+        "ru": "Ответ лежит в самом вопросе."
+      },
+      "format": "article",
+      "id": "AXIOM::Publication::pub-dcdf52a7f493",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "photo": "/publications/pub-dcdf52a7f493/cover.webp",
+      "related": [],
+      "section": "creativity",
+      "titles": {
+        "en": "Calligraphy: Beautiful Handwriting, a Profession, a Tool for an Artist's Self-Expression — Or Something More?",
+        "ru": "Каллиграфия: красивый почерк, профессия, инструмент творца для самовыражения — или что-то большее?"
+      },
+      "topics": [
+        "calligraphy"
+      ],
+      "urls": {
+        "en": "/en/articles/pub-dcdf52a7f493/",
+        "ru": "/articles/pub-dcdf52a7f493/"
+      }
+    },
+    {
+      "cross_topics": [
+        "soul",
+        "reincarnation"
+      ],
+      "descriptions": {
+        "en": "Why does rest sometimes fail to restore interest in life and work?",
+        "ru": "Почему отдых иногда не возвращает интереса к жизни и работе?"
+      },
+      "format": "analysis",
+      "id": "AXIOM::Publication::pub-ff14b64feb4d",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "photo": "/publications/pub-ff14b64feb4d/cover.webp",
+      "related": [],
+      "section": "disputed",
+      "titles": {
+        "en": "The Burnout Epidemic Is Not Fatigue. It Is the Soul’s Protest Against Life Within a Single Cycle",
+        "ru": "Эпидемия выгорания — это не усталость. Это протест души против жизни в рамках одного цикла"
+      },
+      "topics": [
+        "psychology"
+      ],
+      "urls": {
+        "en": "/en/articles/pub-ff14b64feb4d/",
+        "ru": "/articles/pub-ff14b64feb4d/"
       }
     },
     {
