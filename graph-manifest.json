@@ -43,7 +43,31 @@
         }
       ],
       "title": "USA-Meta: мета-язык, ядро, мост к физике",
-      "url": "/articles/meta/index.html"
+      "url": "/articles/meta/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::malevich-twentieth-century-statements",
+      "references": [],
+      "relations": [],
+      "title": "Великие заявления XX века: почему все они были лишь жалкими копиями одного жеста Малевича",
+      "url": "/articles/malevich-twentieth-century-statements/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::malevich-black-square",
+      "references": [],
+      "relations": [],
+      "title": "Что перевернул «Чёрный квадрат»: Малевич и переворот в отношениях автора и вещи",
+      "url": "/articles/malevich-black-square/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::cosmology-world-structure",
+      "references": [],
+      "relations": [],
+      "title": "Космология. Устройство мира",
+      "url": "/articles/cosmology-world-structure/"
     },
     {
       "demo": false,
@@ -51,7 +75,7 @@
       "references": [],
       "relations": [],
       "title": "В поисках души…",
-      "url": "/articles/pub-3ca73ae8fbf4/index.html"
+      "url": "/articles/pub-3ca73ae8fbf4/"
     },
     {
       "demo": false,
@@ -59,7 +83,7 @@
       "references": [],
       "relations": [],
       "title": "Душу не нашли. Работу, кстати, тоже",
-      "url": "/articles/pub-03414d10ba44/index.html"
+      "url": "/articles/pub-03414d10ba44/"
     },
     {
       "demo": false,
@@ -67,7 +91,7 @@
       "references": [],
       "relations": [],
       "title": "Как физика стала королевой наук",
-      "url": "/articles/pub-b893ba515b36/index.html"
+      "url": "/articles/pub-b893ba515b36/"
     },
     {
       "demo": false,
@@ -75,7 +99,7 @@
       "references": [],
       "relations": [],
       "title": "Как эволюция породила науки",
-      "url": "/articles/pub-0781763cd1fa/index.html"
+      "url": "/articles/pub-0781763cd1fa/"
     },
     {
       "demo": false,
@@ -83,7 +107,7 @@
       "references": [],
       "relations": [],
       "title": "Каллиграфия: красивый почерк, профессия, инструмент творца для самовыражения — или что-то большее?",
-      "url": "/articles/pub-dcdf52a7f493/index.html"
+      "url": "/articles/pub-dcdf52a7f493/"
     },
     {
       "demo": false,
@@ -91,7 +115,7 @@
       "references": [],
       "relations": [],
       "title": "Кто решил, что это искусство?",
-      "url": "/articles/pub-321720cbdf26/index.html"
+      "url": "/articles/pub-321720cbdf26/"
     },
     {
       "demo": false,
@@ -99,7 +123,7 @@
       "references": [],
       "relations": [],
       "title": "Почему психологи не могут тебя вылечить: где заканчивается терапия и начинается работа с душой",
-      "url": "/articles/pub-8f5c02e72e9f/index.html"
+      "url": "/articles/pub-8f5c02e72e9f/"
     },
     {
       "demo": false,
@@ -107,7 +131,7 @@
       "references": [],
       "relations": [],
       "title": "Прошлая жизнь не обязана помнить твоё имя",
-      "url": "/articles/pub-a3a6d7110f07/index.html"
+      "url": "/articles/pub-a3a6d7110f07/"
     },
     {
       "demo": false,
@@ -115,7 +139,7 @@
       "references": [],
       "relations": [],
       "title": "Рай и ад существуют прямо сейчас — и они находятся в твоей голове. Топология состояний сознания",
-      "url": "/articles/pub-7bae7bf23c9b/index.html"
+      "url": "/articles/pub-7bae7bf23c9b/"
     },
     {
       "demo": false,
@@ -123,7 +147,7 @@
       "references": [],
       "relations": [],
       "title": "Роль учителя в каллиграфии — и не только",
-      "url": "/articles/pub-c873372d90b4/index.html"
+      "url": "/articles/pub-c873372d90b4/"
     },
     {
       "demo": false,
@@ -131,7 +155,7 @@
       "references": [],
       "relations": [],
       "title": "Талант — ещё не судьба. Даже если ты принёс его из прошлой жизни",
-      "url": "/articles/pub-14cb4274ac9d/index.html"
+      "url": "/articles/pub-14cb4274ac9d/"
     },
     {
       "demo": false,
@@ -139,7 +163,7 @@
       "references": [],
       "relations": [],
       "title": "Творчество и искусство: в чём разница и чем похожи",
-      "url": "/articles/pub-77b3809d4060/index.html"
+      "url": "/articles/pub-77b3809d4060/"
     },
     {
       "demo": false,
@@ -147,7 +171,7 @@
       "references": [],
       "relations": [],
       "title": "Токсичные бывшие и «кармические партнёры»: почему ты наступаешь на одни и те же грабли в разных декорациях",
-      "url": "/articles/pub-5b0b796a73dd/index.html"
+      "url": "/articles/pub-5b0b796a73dd/"
     },
     {
       "demo": false,
@@ -155,7 +179,7 @@
       "references": [],
       "relations": [],
       "title": "У собак есть душа, а у большинства людей она спит. Где проходит граница живого",
-      "url": "/articles/pub-a9a6ec010eb5/index.html"
+      "url": "/articles/pub-a9a6ec010eb5/"
     },
     {
       "demo": false,
@@ -163,7 +187,7 @@
       "references": [],
       "relations": [],
       "title": "Цифровые клоны умерших: зачем мы строим цифровой ад для тех, кого любили",
-      "url": "/articles/pub-36b5238aa121/index.html"
+      "url": "/articles/pub-36b5238aa121/"
     },
     {
       "demo": false,
@@ -171,7 +195,7 @@
       "references": [],
       "relations": [],
       "title": "Что такое душа и есть ли научные доказательства её существования",
-      "url": "/articles/pub-6c7713a25404/index.html"
+      "url": "/articles/pub-6c7713a25404/"
     },
     {
       "demo": false,
@@ -179,7 +203,7 @@
       "references": [],
       "relations": [],
       "title": "Что такое любовь",
-      "url": "/articles/pub-57267e2df179/index.html"
+      "url": "/articles/pub-57267e2df179/"
     },
     {
       "demo": false,
@@ -187,7 +211,7 @@
       "references": [],
       "relations": [],
       "title": "Эпидемия выгорания — это не усталость. Это протест души против жизни в рамках одного цикла",
-      "url": "/articles/pub-ff14b64feb4d/index.html"
+      "url": "/articles/pub-ff14b64feb4d/"
     },
     {
       "demo": false,
@@ -195,7 +219,7 @@
       "references": [],
       "relations": [],
       "title": "USA:: Box — Level I–II. Математическое ядро и мост к физике. Core Freeze v1.1 — прилагается",
-      "url": "/documents/box-tasks-abc/index.html"
+      "url": "/documents/box-tasks-abc/"
     },
     {
       "demo": false,
@@ -203,7 +227,7 @@
       "references": [],
       "relations": [],
       "title": "USA::Aggregator",
-      "url": "/documents/aggregator/index.html"
+      "url": "/documents/aggregator/"
     },
     {
       "demo": false,
@@ -211,7 +235,7 @@
       "references": [],
       "relations": [],
       "title": "USA::Box",
-      "url": "/documents/box-level-1/index.html"
+      "url": "/documents/box-level-1/"
     },
     {
       "demo": false,
@@ -219,7 +243,7 @@
       "references": [],
       "relations": [],
       "title": "USA::Box",
-      "url": "/documents/box-level-2/index.html"
+      "url": "/documents/box-level-2/"
     },
     {
       "demo": false,
@@ -227,7 +251,7 @@
       "references": [],
       "relations": [],
       "title": "USA::Box",
-      "url": "/documents/box/index.html"
+      "url": "/documents/box/"
     },
     {
       "demo": false,
@@ -235,7 +259,7 @@
       "references": [],
       "relations": [],
       "title": "USA::Cascade",
-      "url": "/documents/cascade/index.html"
+      "url": "/documents/cascade/"
     },
     {
       "demo": false,
@@ -243,7 +267,7 @@
       "references": [],
       "relations": [],
       "title": "USA::Chaos",
-      "url": "/documents/chaos/index.html"
+      "url": "/documents/chaos/"
     },
     {
       "demo": false,
@@ -251,7 +275,7 @@
       "references": [],
       "relations": [],
       "title": "USA::Details+ Тонкости",
-      "url": "/documents/details-plus/index.html"
+      "url": "/documents/details-plus/"
     },
     {
       "demo": false,
@@ -259,7 +283,7 @@
       "references": [],
       "relations": [],
       "title": "USA::Galaxies",
-      "url": "/documents/galaxies/index.html"
+      "url": "/documents/galaxies/"
     },
     {
       "demo": false,
@@ -303,7 +327,7 @@
       ],
       "relations": [],
       "title": "Автопилот",
-      "url": "/ttx/models-3/index.html"
+      "url": "/ttx/models-3/"
     },
     {
       "demo": false,
@@ -311,7 +335,7 @@
       "references": [],
       "relations": [],
       "title": "Аксиоматика души. Допущение, меняющее всё. Что, если душа — не объект, который необходимо обнаружить, а процесс, который необходимо описать?",
-      "url": "/articles/axiomatics-soul/index.html"
+      "url": "/articles/axiomatics-soul/"
     },
     {
       "demo": false,
@@ -319,7 +343,7 @@
       "references": [],
       "relations": [],
       "title": "Аксиоматика и нейросети. От накопления знаний к обнаружению закономерностей",
-      "url": "/articles/axiomatics-ai/index.html"
+      "url": "/articles/axiomatics-ai/"
     },
     {
       "demo": false,
@@ -327,7 +351,7 @@
       "references": [],
       "relations": [],
       "title": "Архитектор",
-      "url": "/architect/index.html"
+      "url": "/architect/"
     },
     {
       "demo": false,
@@ -366,7 +390,7 @@
       ],
       "relations": [],
       "title": "Бергсон",
-      "url": "/ttx/phil-3/index.html"
+      "url": "/ttx/phil-3/"
     },
     {
       "demo": false,
@@ -415,7 +439,7 @@
       ],
       "relations": [],
       "title": "Бердяев",
-      "url": "/ttx/phil-5/index.html"
+      "url": "/ttx/phil-5/"
     },
     {
       "demo": false,
@@ -449,7 +473,7 @@
       ],
       "relations": [],
       "title": "Биология",
-      "url": "/ttx/science-4/index.html"
+      "url": "/ttx/science-4/"
     },
     {
       "demo": false,
@@ -457,7 +481,7 @@
       "references": [],
       "relations": [],
       "title": "Будда как системный архитектор: как буддизм учит управлять процессором сознания",
-      "url": "/articles/buddhism-cybernetic-driver/index.html"
+      "url": "/articles/buddhism-cybernetic-driver/"
     },
     {
       "demo": false,
@@ -465,7 +489,7 @@
       "references": [],
       "relations": [],
       "title": "Буквы как действия: как научить ребенка видеть структуру мира с детского сада",
-      "url": "/articles/letters-as-actions/index.html"
+      "url": "/articles/letters-as-actions/"
     },
     {
       "demo": false,
@@ -504,7 +528,7 @@
       ],
       "relations": [],
       "title": "Водитель и пассажир",
-      "url": "/ttx/models-1/index.html"
+      "url": "/ttx/models-1/"
     },
     {
       "demo": false,
@@ -538,7 +562,7 @@
       ],
       "relations": [],
       "title": "Гераклит",
-      "url": "/ttx/phil-1/index.html"
+      "url": "/ttx/phil-1/"
     },
     {
       "demo": false,
@@ -546,7 +570,7 @@
       "references": [],
       "relations": [],
       "title": "ГЛОССАРИЙ",
-      "url": "/glossary/index.html"
+      "url": "/glossary/"
     },
     {
       "demo": false,
@@ -585,7 +609,7 @@
       ],
       "relations": [],
       "title": "Двухколёсный и трёхколёсный велосипед",
-      "url": "/ttx/models-2/index.html"
+      "url": "/ttx/models-2/"
     },
     {
       "demo": false,
@@ -593,7 +617,7 @@
       "references": [],
       "relations": [],
       "title": "Дежавю и детские воспоминания о прошлых жизнях: сбой матрицы или реальная память структуры?",
-      "url": "/articles/deja-vu/index.html"
+      "url": "/articles/deja-vu/"
     },
     {
       "demo": false,
@@ -642,7 +666,7 @@
       ],
       "relations": [],
       "title": "Делай что хочешь. Неси ответственность",
-      "url": "/ttx/premise-8/index.html"
+      "url": "/ttx/premise-8/"
     },
     {
       "demo": false,
@@ -696,7 +720,7 @@
       ],
       "relations": [],
       "title": "Дзен-буддизм",
-      "url": "/ttx/phil-8/index.html"
+      "url": "/ttx/phil-8/"
     },
     {
       "demo": false,
@@ -704,7 +728,7 @@
       "references": [],
       "relations": [],
       "title": "Закон гравитационной ямы: почему комфорт убивает талант",
-      "url": "/articles/talent-and-comfort/index.html"
+      "url": "/articles/talent-and-comfort/"
     },
     {
       "demo": false,
@@ -743,7 +767,7 @@
       ],
       "relations": [],
       "title": "Импульс или душа",
-      "url": "/ttx/premise-2/index.html"
+      "url": "/ttx/premise-2/"
     },
     {
       "demo": false,
@@ -751,7 +775,7 @@
       "references": [],
       "relations": [],
       "title": "Как цикл записывает себя в условия следующего цикла: универсальный механизм, который работает везде",
-      "url": "/articles/cycle-into-conditions/index.html"
+      "url": "/articles/cycle-into-conditions/"
     },
     {
       "demo": false,
@@ -759,7 +783,7 @@
       "references": [],
       "relations": [],
       "title": "Квантовая физика уже доказала загробную жизнь, но учёные боятся произнести это вслух",
-      "url": "/articles/quantum-afterlife/index.html"
+      "url": "/articles/quantum-afterlife/"
     },
     {
       "demo": false,
@@ -798,7 +822,7 @@
       ],
       "relations": [],
       "title": "Космология",
-      "url": "/ttx/science-6/index.html"
+      "url": "/ttx/science-6/"
     },
     {
       "demo": false,
@@ -806,7 +830,7 @@
       "references": [],
       "relations": [],
       "title": "Кризис — это не падение цены: как топология видит обвал рынка за дни до его начала",
-      "url": "/articles/market-connections/index.html"
+      "url": "/articles/market-connections/"
     },
     {
       "demo": false,
@@ -814,7 +838,7 @@
       "references": [],
       "relations": [],
       "title": "Культура отмены и хейт в соцсетях: как древний грех осуждения стал главным топливом интернета",
-      "url": "/articles/cancel-culture/index.html"
+      "url": "/articles/cancel-culture/"
     },
     {
       "demo": false,
@@ -822,7 +846,7 @@
       "references": [],
       "relations": [],
       "title": "ЛЕКЦИЯ 001. КАК НАУЧИТЬСЯ ВИДЕТЬ ЦЕЛОЕ",
-      "url": "/lectures/001/index.html"
+      "url": "/lectures/001/"
     },
     {
       "demo": false,
@@ -830,7 +854,7 @@
       "references": [],
       "relations": [],
       "title": "ЛЕКЦИЯ 002. Действующее прошлое",
-      "url": "/lectures/002/index.html"
+      "url": "/lectures/002/"
     },
     {
       "demo": false,
@@ -838,7 +862,7 @@
       "references": [],
       "relations": [],
       "title": "ЛЕКЦИЯ 003. Незавершённое настоящее",
-      "url": "/lectures/003/index.html"
+      "url": "/lectures/003/"
     },
     {
       "demo": false,
@@ -846,7 +870,7 @@
       "references": [],
       "relations": [],
       "title": "ЛЕКЦИЯ 004. Исчезнувшая река",
-      "url": "/lectures/004/index.html"
+      "url": "/lectures/004/"
     },
     {
       "demo": false,
@@ -854,7 +878,7 @@
       "references": [],
       "relations": [],
       "title": "ЛЕКЦИЯ 005. До того, как возник вопрос",
-      "url": "/lectures/005/index.html"
+      "url": "/lectures/005/"
     },
     {
       "demo": false,
@@ -862,7 +886,7 @@
       "references": [],
       "relations": [],
       "title": "ЛЕКЦИЯ 006. Вечность без часов",
-      "url": "/lectures/006/index.html"
+      "url": "/lectures/006/"
     },
     {
       "demo": false,
@@ -870,7 +894,7 @@
       "references": [],
       "relations": [],
       "title": "ЛЕКЦИЯ 007. Словарь котый разворачивает вселенную",
-      "url": "/lectures/007/index.html"
+      "url": "/lectures/007/"
     },
     {
       "demo": false,
@@ -878,7 +902,7 @@
       "references": [],
       "relations": [],
       "title": "ЛЕКЦИЯ 008. Обращение к ученым",
-      "url": "/lectures/008/index.html"
+      "url": "/lectures/008/"
     },
     {
       "demo": false,
@@ -886,7 +910,7 @@
       "references": [],
       "relations": [],
       "title": "ЛЕКЦИЯ 009. ДУША, ИМПУЛЬС И СВОБОДА СОБСТВЕННОГО ПУТИ",
-      "url": "/lectures/009/index.html"
+      "url": "/lectures/009/"
     },
     {
       "demo": false,
@@ -894,7 +918,7 @@
       "references": [],
       "relations": [],
       "title": "ЛЕКЦИЯ 010.ДЕЛАЙ ЧТО ХОЧЕШЬ И НЕСИ ОТВЕТСТВЕННОСТЬ",
-      "url": "/lectures/010/index.html"
+      "url": "/lectures/010/"
     },
     {
       "demo": false,
@@ -902,7 +926,7 @@
       "references": [],
       "relations": [],
       "title": "ЛЕКЦИЯ 011.О ЛЮБВИ И КОГЕРЕНТНОСТИ",
-      "url": "/lectures/011/index.html"
+      "url": "/lectures/011/"
     },
     {
       "demo": false,
@@ -910,7 +934,7 @@
       "references": [],
       "relations": [],
       "title": "Ловушка «псевдодетскости»: почему чрезмерная защита детей разрушает фундамент их будущего",
-      "url": "/articles/pseudo-childhood/index.html"
+      "url": "/articles/pseudo-childhood/"
     },
     {
       "demo": false,
@@ -954,7 +978,7 @@
       ],
       "relations": [],
       "title": "Ложь и правда",
-      "url": "/ttx/premise-5/index.html"
+      "url": "/ttx/premise-5/"
     },
     {
       "demo": false,
@@ -993,7 +1017,7 @@
       ],
       "relations": [],
       "title": "Любовь",
-      "url": "/ttx/love/index.html"
+      "url": "/ttx/love/"
     },
     {
       "demo": false,
@@ -1001,7 +1025,7 @@
       "references": [],
       "relations": [],
       "title": "Манифест :: четырёхточия",
-      "url": "/articles/manifest-four-dots/index.html"
+      "url": "/articles/manifest-four-dots/"
     },
     {
       "demo": false,
@@ -1009,7 +1033,7 @@
       "references": [],
       "relations": [],
       "title": "Манифестация желаний и марафоны успеха: почему визуализация богатства ломает людям судьбу",
-      "url": "/articles/manifestation-marathons/index.html"
+      "url": "/articles/manifestation-marathons/"
     },
     {
       "demo": false,
@@ -1048,7 +1072,7 @@
       ],
       "relations": [],
       "title": "Математика хаоса",
-      "url": "/ttx/science-1/index.html"
+      "url": "/ttx/science-1/"
     },
     {
       "demo": false,
@@ -1082,7 +1106,7 @@
       ],
       "relations": [],
       "title": "Методологическая позиция",
-      "url": "/ttx/framework/index.html"
+      "url": "/ttx/framework/"
     },
     {
       "demo": false,
@@ -1090,7 +1114,7 @@
       "references": [],
       "relations": [],
       "title": "Миллиардеры покупают бессмертие, но боятся заглянуть за порог. Главная ошибка биохакинга",
-      "url": "/articles/billionaires-immortality/index.html"
+      "url": "/articles/billionaires-immortality/"
     },
     {
       "demo": false,
@@ -1124,7 +1148,7 @@
       ],
       "relations": [],
       "title": "Моцарт и предпосылки прошлых циклов",
-      "url": "/ttx/models-7/index.html"
+      "url": "/ttx/models-7/"
     },
     {
       "demo": false,
@@ -1132,7 +1156,7 @@
       "references": [],
       "relations": [],
       "title": "Нейросеть не украла твою работу — она забрала твою душу. Почему ИИ пугает нас сильнее смерти",
-      "url": "/articles/ai-took-your-soul/index.html"
+      "url": "/articles/ai-took-your-soul/"
     },
     {
       "demo": false,
@@ -1161,7 +1185,7 @@
       ],
       "relations": [],
       "title": "Ницше",
-      "url": "/ttx/phil-2/index.html"
+      "url": "/ttx/phil-2/"
     },
     {
       "demo": false,
@@ -1169,7 +1193,7 @@
       "references": [],
       "relations": [],
       "title": "Оператор абсолютной когерентности: как математика описывает просветление и почему Нирвана — это не мистика",
-      "url": "/articles/absolute-coherence/index.html"
+      "url": "/articles/absolute-coherence/"
     },
     {
       "demo": false,
@@ -1177,7 +1201,7 @@
       "references": [],
       "relations": [],
       "title": "Ошибка индуизма: почему вечная душа — это топологический тупик, а карма — не приговор",
-      "url": "/articles/hinduism-topological-limit/index.html"
+      "url": "/articles/hinduism-topological-limit/"
     },
     {
       "demo": false,
@@ -1185,7 +1209,7 @@
       "references": [],
       "relations": [],
       "title": "Почему «Репка» — это модель порогового перехода, и как сказка учит структуре",
-      "url": "/articles/turnip-threshold/index.html"
+      "url": "/articles/turnip-threshold/"
     },
     {
       "demo": false,
@@ -1193,7 +1217,7 @@
       "references": [],
       "relations": [],
       "title": "Почему ChatGPT умнее большинства людей, но никогда не станет гением",
-      "url": "/articles/chatgpt-genius/index.html"
+      "url": "/articles/chatgpt-genius/"
     },
     {
       "demo": false,
@@ -1201,7 +1225,7 @@
       "references": [],
       "relations": [],
       "title": "Почему время ускорилось после 2020 года: как информационный шум сжимает нашу реальность",
-      "url": "/articles/time-after-2020/index.html"
+      "url": "/articles/time-after-2020/"
     },
     {
       "demo": false,
@@ -1209,7 +1233,7 @@
       "references": [],
       "relations": [],
       "title": "Почему ИИ — это черный ящик и как топология вскрывает его изнутри",
-      "url": "/articles/ai-black-box/index.html"
+      "url": "/articles/ai-black-box/"
     },
     {
       "demo": false,
@@ -1217,7 +1241,7 @@
       "references": [],
       "relations": [],
       "title": "Почему сон сжимает прошлое и расширяет будущее: механика пустоты и полноты",
-      "url": "/articles/sleep-past-future/index.html"
+      "url": "/articles/sleep-past-future/"
     },
     {
       "demo": false,
@@ -1225,7 +1249,7 @@
       "references": [],
       "relations": [],
       "title": "Проблемы человечества в ИИ: почему мы уперлись в линейность, а решение лежит в топологии",
-      "url": "/articles/combinatorial-explosion/index.html"
+      "url": "/articles/combinatorial-explosion/"
     },
     {
       "demo": false,
@@ -1269,7 +1293,7 @@
       ],
       "relations": [],
       "title": "Путь как процесс",
-      "url": "/ttx/premise-7/index.html"
+      "url": "/ttx/premise-7/"
     },
     {
       "demo": false,
@@ -1277,7 +1301,7 @@
       "references": [],
       "relations": [],
       "title": "Риск предмета и язык способа: как не убить сказку, обучая структуре",
-      "url": "/articles/subject-risk-method-language/index.html"
+      "url": "/articles/subject-risk-method-language/"
     },
     {
       "demo": false,
@@ -1321,7 +1345,7 @@
       ],
       "relations": [],
       "title": "Сартр",
-      "url": "/ttx/phil-6/index.html"
+      "url": "/ttx/phil-6/"
     },
     {
       "demo": false,
@@ -1329,7 +1353,7 @@
       "references": [],
       "relations": [],
       "title": "Семь параметров, которые отличают Мастера от генератора картинок",
-      "url": "/articles/creator-audit/index.html"
+      "url": "/articles/creator-audit/"
     },
     {
       "demo": false,
@@ -1363,7 +1387,7 @@
       ],
       "relations": [],
       "title": "Синергетика. Хакен",
-      "url": "/ttx/science-2/index.html"
+      "url": "/ttx/science-2/"
     },
     {
       "demo": false,
@@ -1371,7 +1395,7 @@
       "references": [],
       "relations": [],
       "title": "Сначала математика, потом цифры: как «Репка» учит ребенка структурному мышлению раньше, чем он научится считать",
-      "url": "/articles/meaning-before-numbers/index.html"
+      "url": "/articles/meaning-before-numbers/"
     },
     {
       "demo": false,
@@ -1379,7 +1403,7 @@
       "references": [],
       "relations": [],
       "title": "Сон и галактики: общий оператор превращения истории в условия будущего",
-      "url": "/articles/sleep-and-galaxies/index.html"
+      "url": "/articles/sleep-and-galaxies/"
     },
     {
       "demo": false,
@@ -1387,7 +1411,7 @@
       "references": [],
       "relations": [],
       "title": "Сон как бухгалтерия души: почему утром ты уже не тот, кто заснул",
-      "url": "/articles/sleep-accounting/index.html"
+      "url": "/articles/sleep-accounting/"
     },
     {
       "demo": false,
@@ -1416,7 +1440,7 @@
       ],
       "relations": [],
       "title": "Структура как взаимодействие",
-      "url": "/ttx/premise-4/index.html"
+      "url": "/ttx/premise-4/"
     },
     {
       "demo": false,
@@ -1455,7 +1479,7 @@
       ],
       "relations": [],
       "title": "Творчество как вовлечённость",
-      "url": "/ttx/premise-6/index.html"
+      "url": "/ttx/premise-6/"
     },
     {
       "demo": false,
@@ -1494,7 +1518,7 @@
       ],
       "relations": [],
       "title": "Теория игр",
-      "url": "/ttx/science-3/index.html"
+      "url": "/ttx/science-3/"
     },
     {
       "demo": false,
@@ -1548,7 +1572,7 @@
       ],
       "relations": [],
       "title": "Термины и определения",
-      "url": "/ttx/glossary/index.html"
+      "url": "/ttx/glossary/"
     },
     {
       "demo": false,
@@ -1556,7 +1580,7 @@
       "references": [],
       "relations": [],
       "title": "Топология вместо статистики: почему точные цифры оказались бесполезны там, где решается судьба",
-      "url": "/articles/topology-instead-of-statistics/index.html"
+      "url": "/articles/topology-instead-of-statistics/"
     },
     {
       "demo": false,
@@ -1564,7 +1588,7 @@
       "references": [],
       "relations": [],
       "title": "Топология души: как работает перерождение, почему Шанти Дэви помнила прошлую жизнь и что такое Нирвана",
-      "url": "/articles/soul-topology/index.html"
+      "url": "/articles/soul-topology/"
     },
     {
       "demo": false,
@@ -1572,7 +1596,7 @@
       "references": [],
       "relations": [],
       "title": "Три уровня действия: сделал, вернулся с обратной связью, выстроил отношения",
-      "url": "/articles/three-levels-of-action/index.html"
+      "url": "/articles/three-levels-of-action/"
     },
     {
       "demo": false,
@@ -1611,7 +1635,7 @@
       ],
       "relations": [],
       "title": "Уайтхед",
-      "url": "/ttx/phil-4/index.html"
+      "url": "/ttx/phil-4/"
     },
     {
       "demo": false,
@@ -1645,7 +1669,7 @@
       ],
       "relations": [],
       "title": "Физиология",
-      "url": "/ttx/science-5/index.html"
+      "url": "/ttx/science-5/"
     },
     {
       "demo": false,
@@ -1653,7 +1677,7 @@
       "references": [],
       "relations": [],
       "title": "Формула нивелирования талантов: почему комфорт убивает гениальность и как стресс создает титанов",
-      "url": "/articles/talent-leveling/index.html"
+      "url": "/articles/talent-leveling/"
     },
     {
       "demo": false,
@@ -1692,7 +1716,7 @@
       ],
       "relations": [],
       "title": "Фотон и флуктуации солнца",
-      "url": "/ttx/models-4/index.html"
+      "url": "/ttx/models-4/"
     },
     {
       "demo": false,
@@ -1746,7 +1770,7 @@
       ],
       "relations": [],
       "title": "Франкл",
-      "url": "/ttx/phil-7/index.html"
+      "url": "/ttx/phil-7/"
     },
     {
       "demo": false,
@@ -1785,7 +1809,7 @@
       ],
       "relations": [],
       "title": "Хаос как фундамент",
-      "url": "/ttx/premise-3/index.html"
+      "url": "/ttx/premise-3/"
     },
     {
       "demo": false,
@@ -1834,7 +1858,7 @@
       ],
       "relations": [],
       "title": "Циклическая вселенная",
-      "url": "/ttx/premise-1/index.html"
+      "url": "/ttx/premise-1/"
     },
     {
       "demo": false,
@@ -1842,7 +1866,7 @@
       "references": [],
       "relations": [],
       "title": "Цифровое бессмертие или кристалл памяти: к чему приведет накопление мертвых траекторий",
-      "url": "/articles/digital-memory-crystal/index.html"
+      "url": "/articles/digital-memory-crystal/"
     },
     {
       "demo": false,
@@ -1850,7 +1874,7 @@
       "references": [],
       "relations": [],
       "title": "Что не укладывается в аксиоматику: смысл, ценность и другой человек",
-      "url": "/articles/limits-of-axiomatics/index.html"
+      "url": "/articles/limits-of-axiomatics/"
     },
     {
       "demo": false,
@@ -1858,7 +1882,7 @@
       "references": [],
       "relations": [],
       "title": "Аксиоматика. Истоки, применение и будущее",
-      "url": "/articles/axiomatics-method/index.html"
+      "url": "/articles/axiomatics-method/"
     },
     {
       "demo": false,
@@ -1866,15 +1890,7 @@
       "references": [],
       "relations": [],
       "title": "8 ступеней творчества: где заканчиваются зрители и начинаются авторы",
-      "url": "/articles/eight-stages-of-creativity/index.html"
-    },
-    {
-      "demo": false,
-      "id": "AXIOM::STARS::MichaelJackson",
-      "references": [],
-      "relations": [],
-      "title": "Michael Jackson",
-      "url": "/stars/michael-jackson/index.html"
+      "url": "/articles/eight-stages-of-creativity/"
     },
     {
       "demo": false,
@@ -1882,7 +1898,7 @@
       "references": [],
       "relations": [],
       "title": "Александр Пушкин",
-      "url": "/stars/alexander-pushkin/index.html"
+      "url": "/stars/alexander-pushkin/"
     },
     {
       "demo": false,
@@ -1890,7 +1906,7 @@
       "references": [],
       "relations": [],
       "title": "Альберт Эйнштейн",
-      "url": "/stars/albert-einstein/index.html"
+      "url": "/stars/albert-einstein/"
     },
     {
       "demo": false,
@@ -1898,7 +1914,7 @@
       "references": [],
       "relations": [],
       "title": "Безопасность без цены: как мы вырастили поколение, которое не едет",
-      "url": "/articles/safety-without-cost/index.html"
+      "url": "/articles/safety-without-cost/"
     },
     {
       "demo": false,
@@ -1906,7 +1922,7 @@
       "references": [],
       "relations": [],
       "title": "Восемь миллиардов водителей, которые не умеют водить",
-      "url": "/articles/eight-billion-drivers/index.html"
+      "url": "/articles/eight-billion-drivers/"
     },
     {
       "demo": false,
@@ -1914,7 +1930,7 @@
       "references": [],
       "relations": [],
       "title": "Гаутама Будда",
-      "url": "/stars/gautama-buddha/index.html"
+      "url": "/stars/gautama-buddha/"
     },
     {
       "demo": false,
@@ -1922,7 +1938,7 @@
       "references": [],
       "relations": [],
       "title": "Душа — это не архив воспоминаний. Это сжатый навык всех прожитых циклов",
-      "url": "/articles/soul-as-compressed-skill/index.html"
+      "url": "/articles/soul-as-compressed-skill/"
     },
     {
       "demo": false,
@@ -1930,7 +1946,7 @@
       "references": [],
       "relations": [],
       "title": "Завидовать Моцарту бессмысленно. Он просто начал платить цену раньше тебя",
-      "url": "/articles/mozart-paid-earlier/index.html"
+      "url": "/articles/mozart-paid-earlier/"
     },
     {
       "demo": false,
@@ -1938,7 +1954,7 @@
       "references": [],
       "relations": [],
       "title": "Илон Маск",
-      "url": "/stars/elon-musk/index.html"
+      "url": "/stars/elon-musk/"
     },
     {
       "demo": false,
@@ -1946,7 +1962,7 @@
       "references": [],
       "relations": [],
       "title": "Как медийность заменила понимание",
-      "url": "/articles/publicity-and-understanding/index.html"
+      "url": "/articles/publicity-and-understanding/"
     },
     {
       "demo": false,
@@ -1954,7 +1970,15 @@
       "references": [],
       "relations": [],
       "title": "Магия на уровне глаз: как на самом деле продаёт упаковка и почему вы думаете, что выбираете сами",
-      "url": "/articles/magic-at-eye-level/index.html"
+      "url": "/articles/magic-at-eye-level/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::STARS::MichaelJackson",
+      "references": [],
+      "relations": [],
+      "title": "Майкл Джексон",
+      "url": "/stars/michael-jackson/"
     },
     {
       "demo": false,
@@ -1962,7 +1986,7 @@
       "references": [],
       "relations": [],
       "title": "Мы изучаем один мир, но говорим о нём на разных языках",
-      "url": "/articles/locked-away/index.html"
+      "url": "/articles/locked-away/"
     },
     {
       "demo": false,
@@ -1970,7 +1994,7 @@
       "references": [],
       "relations": [],
       "title": "О творчестве, ошибках и наследовании опыта",
-      "url": "/lectures/012/index.html"
+      "url": "/lectures/012/"
     },
     {
       "demo": false,
@@ -1978,7 +2002,7 @@
       "references": [],
       "relations": [],
       "title": "Они заплатили цену, которую не может потянуть почти никто: как Майкл Джексон и Курт Кобейн стали теми, кем стали",
-      "url": "/articles/michael-and-nirvana/index.html"
+      "url": "/articles/michael-and-nirvana/"
     },
     {
       "demo": false,
@@ -1986,7 +2010,7 @@
       "references": [],
       "relations": [],
       "title": "Почему мир понял Майкла только когда его не стало",
-      "url": "/articles/understanding-michael/index.html"
+      "url": "/articles/understanding-michael/"
     },
     {
       "demo": false,
@@ -1994,7 +2018,7 @@
       "references": [],
       "relations": [],
       "title": "Почему рынок не понимает искусство: анатомия внешней оценки творчества",
-      "url": "/articles/market-and-art/index.html"
+      "url": "/articles/market-and-art/"
     },
     {
       "demo": false,
@@ -2002,7 +2026,7 @@
       "references": [],
       "relations": [],
       "title": "Принс",
-      "url": "/stars/prince/index.html"
+      "url": "/stars/prince/"
     },
     {
       "demo": false,
@@ -2010,7 +2034,7 @@
       "references": [],
       "relations": [],
       "title": "Пульсация",
-      "url": "/lectures/013/index.html"
+      "url": "/lectures/013/"
     },
     {
       "demo": false,
@@ -2018,7 +2042,7 @@
       "references": [],
       "relations": [],
       "title": "Случайности не случайны. И случайны тоже",
-      "url": "/articles/chance-and-causality/index.html"
+      "url": "/articles/chance-and-causality/"
     },
     {
       "demo": false,
@@ -2026,7 +2050,7 @@
       "references": [],
       "relations": [],
       "title": "Стив Джобс",
-      "url": "/stars/steve-jobs/index.html"
+      "url": "/stars/steve-jobs/"
     },
     {
       "demo": false,
@@ -2034,7 +2058,7 @@
       "references": [],
       "relations": [],
       "title": "Уверенность — симптом некомпетентности. Сомнение — симптом роста. Проверьте, на каком вы этапе",
-      "url": "/articles/confidence/index.html"
+      "url": "/articles/confidence/"
     },
     {
       "demo": false,
@@ -2042,7 +2066,7 @@
       "references": [],
       "relations": [],
       "title": "Учёные не понимают друг друга. Но язык, который их помирит, уже изобретён. Просто его надо принять как данность.",
-      "url": "/articles/one-world-many-languages/index.html"
+      "url": "/articles/one-world-many-languages/"
     },
     {
       "demo": false,
@@ -2050,7 +2074,7 @@
       "references": [],
       "relations": [],
       "title": "Формальная модель творчества: как его перевести на язык математики",
-      "url": "/articles/formal-model-of-creativity/index.html"
+      "url": "/articles/formal-model-of-creativity/"
     },
     {
       "demo": false,
@@ -2058,7 +2082,7 @@
       "references": [],
       "relations": [],
       "title": "Формула творчества: когда цена становится смыслом",
-      "url": "/articles/formula-of-creativity/index.html"
+      "url": "/articles/formula-of-creativity/"
     },
     {
       "demo": false,
@@ -2066,15 +2090,7 @@
       "references": [],
       "relations": [],
       "title": "Экономика Души: Почему Вселенная не хранит мусор, а ошибки — это единственная валюта вечности",
-      "url": "/articles/economy-of-the-soul/index.html"
-    },
-    {
-      "demo": false,
-      "id": "USA::Article::import-780c7544bc755f58",
-      "references": [],
-      "relations": [],
-      "title": "Физика вращения галактик — контроль импорта",
-      "url": "/articles/import-780c7544bc755f58/index.html"
+      "url": "/articles/economy-of-the-soul/"
     },
     {
       "demo": false,
@@ -2082,7 +2098,7 @@
       "references": [],
       "relations": [],
       "title": "Топологическое измерение глубоких нейронных сетей с помощью персистентных гомологий",
-      "url": "/articles/topological-dnns/index.html"
+      "url": "/articles/topological-dnns/"
     },
     {
       "demo": false,
@@ -2090,7 +2106,7 @@
       "references": [],
       "relations": [],
       "title": "Дизайн/Код",
-      "url": "/design-code/index.html"
+      "url": "/design-code/"
     },
     {
       "demo": false,
@@ -2098,7 +2114,7 @@
       "references": [],
       "relations": [],
       "title": "О редакции",
-      "url": "/editorial/index.html"
+      "url": "/editorial/"
     },
     {
       "demo": false,
@@ -2137,7 +2153,7 @@
       ],
       "relations": [],
       "title": "Теория творческого хаоса",
-      "url": "/ttx/index.html"
+      "url": "/ttx/"
     }
   ],
   "prototype": "USA-003",

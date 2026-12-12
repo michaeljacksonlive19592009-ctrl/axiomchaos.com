@@ -1,0 +1,14 @@
+/* Shared native-page navigation offset; author typography remains intact. */
+html{scroll-padding-top:calc(var(--axiom-header-height,165px) + 20px)!important}
+body{margin:0}
+body>[data-axiom-chrome]{max-width:100%!important}
+body>#progress{top:var(--axiom-header-height,165px)!important;z-index:2147482990!important}
+body[data-native-publication="cosmology"] article img{display:block;width:100%!important;height:auto!important;max-width:100%!important}
+body[data-native-publication="cosmology"] article{min-width:0}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
+
+.native-contents{max-width:1120px;margin:24px auto;padding:18px 24px;border:1px solid currentColor;color:var(--muted,#888)}
+.native-contents summary{cursor:pointer}
+.native-contents nav{display:flex;flex-wrap:wrap;gap:12px 24px;padding-top:18px}
+.native-contents a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:720px){.native-contents{margin:18px 20px;padding:14px}.native-contents nav{display:grid;grid-template-columns:minmax(0,1fr)}}

@@ -31,3 +31,22 @@
 @media(max-width:1300px){.axiom-footer .footer-brand-links>a:not(.axiom-brand){font-size:11.5px}}
 @media(max-width:720px){.usa-entry .xp-intro-top .xp-control{margin-top:0}.usa-entry .xp-intro-top{grid-template-columns:1fr auto}.usa-entry .xp-intro-top .xp-marker{top:0;height:auto;display:block}.editorial-tabs [role=tablist]{align-items:center;justify-content:flex-start}.editorial-tabs [role=tab]{text-align:left;white-space:normal}.editor-bio{display:grid;grid-template-columns:1fr}.editor-bio .editor-bio-title{grid-column:1;grid-row:1}.editor-bio .editor-portrait{grid-column:1;grid-row:2}.editor-bio .editor-bio-copy{grid-column:1;grid-row:3}.axiom-footer .footer-brand-links>a:not(.axiom-brand){font-size:12px}.design-secondary>p{padding-top:0}.visual-design-code .eyes-line{font-size:10px;letter-spacing:.6em;gap:15px}}
 .native-math{overflow-x:auto;max-width:100%;padding:16px 0;text-align:center}.native-math math{font-family:'STIX Two Math',math;font-size:1.15em}
+
+/* Catalogue cards: retain the existing column tracks and gaps, remove the shell. */
+.collection-cards .publication-card{background:transparent;box-shadow:none;border-radius:0;padding:0;--card-inset:0px;transition:background-color .18s ease}
+.collection-cards .publication-card>.image-link{margin:0}
+.collection-cards .publication-card>:is(.publication-meta,.card-excerpt,.card-graph,.demo-label){margin-left:0;margin-right:0}
+.collection-cards .publication-card h3,.collection-cards .publication-card>p{margin-left:0;margin-right:0}
+/* The halo extends evenly without changing content width or grid spacing. */
+.collection-cards .publication-card{--collection-hover-inset:10px;position:relative;isolation:isolate;overflow:visible}
+.collection-cards .publication-card::before{content:"";position:absolute;inset:calc(-1 * var(--collection-hover-inset));z-index:-1;pointer-events:none;background:transparent;transition:background-color .18s ease}
+.collection-cards .publication-card:is(:hover,:focus-within){box-shadow:none;background:transparent}
+.collection-cards .publication-card:is(:hover,:focus-within)::before{background:#e4edff;background:color-mix(in srgb,var(--collection-accent,var(--page-accent,#6699ff)) 18%,white)}
+/* Keep the image link above the stretched title link so image hover reaches its frame. */
+.collection-cards .publication-card>.image-link{position:relative;z-index:2}
+.collection-cards .publication-card .publication-image{overflow:hidden}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ .collection-cards .publication-card>.image-link .publication-image>img{transition:transform 280ms ease;transform-origin:center}
+ .collection-cards .publication-card>.image-link:hover .publication-image>img{transform:scale(1.045)}
+}
+.prose :is(h2,h3,h4,h5,h6)[id]{scroll-margin-top:calc(var(--site-header-height,160px) + 20px)}

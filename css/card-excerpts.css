@@ -13,3 +13,5 @@
 :is(.lecture-card,.game-card,.document-card)>.card-excerpt{margin:0;min-height:3.4em}
 .card-excerpt:has(>.card-excerpt-reserve:empty){min-height:0}
 @media(max-width:720px){.publication-card>.card-excerpt{margin-inline:18px;font-size:calc(12px + 2pt)}}
+
+.collection-cards .publication-card>.card-excerpt{margin-inline:0}

@@ -3,7 +3,7 @@ const button=document.querySelector('[data-feed-more]'),feed=document.querySelec
 if(!button||!feed)return;
 const cards=[...feed.children];let visible=0;
 function reveal(){
- const minimum=Math.min(cards.length,visible+12);let columns=0,end=cards.length;
+ const minimum=Math.min(cards.length,visible+36);let columns=0,end=cards.length;
  for(let i=0;i<cards.length;i++){
   const span=Math.max(1,Math.min(4,Number(cards[i].dataset?.span)||1));
   if(columns+span>4)columns=0;

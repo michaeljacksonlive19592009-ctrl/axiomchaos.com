@@ -25,6 +25,7 @@
   }
   function pinHeader(frame) {
     const height = headerHeights.get(frame) || 150;
+    document.documentElement.style.setProperty('--axiom-header-height',height+'px');
     const total = height + (passports.get(frame)?.height || 0);
     styles(spacerFor(frame), { height: total + 'px', 'block-size': total + 'px', 'padding-top': height + 'px', 'box-sizing': 'border-box' });
     styles(frame, {
