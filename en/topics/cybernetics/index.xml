@@ -10,9 +10,30 @@
 		
 		
 		
-			<lastBuildDate>Sat, 05 Dec 2026 00:49:36 +0000</lastBuildDate>
+			<lastBuildDate>Mon, 14 Dec 2026 13:06:27 +0000</lastBuildDate>
 		
 			<atom:link href="https://axiomchaos.com/en/topics/cybernetics/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>&#34;Non-firm interconnection&#34; sounds like a technical perk. In reality, it is the power system being handed the right to switch off your data center</title>
+				<link>https://axiomchaos.com/en/articles/non-firm-interconnection-sounds-like-a-technical-perk-in-reality-it-is-the-power/</link>
+				<pubDate>Mon, 14 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/articles/non-firm-interconnection-sounds-like-a-technical-perk-in-reality-it-is-the-power/</guid>
+				<description>&lt;p&gt;Data centers in the US and Europe wait years in interconnection queues. In the UK, the connection queue grew from 41 GW to 125 GW in under a year — from November 2024 to June 2025 — and about 73 GW of that queue consists of roughly 315 data center projects: the regulator Ofgem publishes these figures itself in its analysis of March 2026. In Texas and Northern Virginia, the declared capacity of future data centers already exceeds the peak load of the local grids. Developers cannot wait five to seven years for a new line or substation to be built. A data center goes up in two to three years; a high-voltage line takes twice as long.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Behind &#34;Ryaba the Hen&#34; and &#34;The Enormous Turnip&#34; stands a system that the words hide — read through mathematics, the two tales turn out to be precise models of how the world works</title>
+				<link>https://axiomchaos.com/en/articles/behind-ryaba-the-hen-and-the-enormous-turnip-stands-a-system-that-the-words-hide/</link>
+				<pubDate>Mon, 14 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/articles/behind-ryaba-the-hen-and-the-enormous-turnip-stands-a-system-that-the-words-hide/</guid>
+				<description>&lt;p&gt;There are two fairy tales every Russian child hears before learning to read. A speckled hen lays an egg, the egg breaks, the old man and the old woman weep. An old man pulls a turnip, it won&#39;t come out, he calls the old woman, the granddaughter, the dog, the cat, the mouse — and together they pull it out. On the surface there is nothing here but a bedtime story.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>The Agent Is Not a Tool but a Replacement of the Organizational Layer. The Market Counts ROI, While Something Else Changes — Who in the Company Is Needed at All</title>
+				<link>https://axiomchaos.com/en/articles/the-agent-is-not-a-tool-but-a-replacement-of-the-organizational-layer-the-market/</link>
+				<pubDate>Mon, 14 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/articles/the-agent-is-not-a-tool-but-a-replacement-of-the-organizational-layer-the-market/</guid>
+				<description>&lt;p&gt;According to a fresh McKinsey survey, 40% of respondents from large organizations — those with over a billion dollars in revenue — report scaling agents, up from 27% a year earlier. Earnings before interest and taxes have not grown. In the Snowflake report &#34;The ROI of Gen AI and Agents,&#34; 92% of early adopters say generative AI has delivered a return, while 32% have put agents into production; leaders expect up to 47% returns on agent investments over the next twelve months. The two figures side by side look like gradual adoption. But if you take them apart, there is a crack between them: agents were deployed, yet value did not grow in proportion to the deployment.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Why Time Has Sped Up Since 2020: How Information Noise Compresses Our Reality</title>
 				<link>https://axiomchaos.com/en/articles/time-after-2020/</link>

@@ -47,6 +47,94 @@
     },
     {
       "demo": false,
+      "id": "AXIOM::Publication::cinderella-survival-code",
+      "references": [],
+      "relations": [],
+      "title": "«Золушка» есть почти у всех народов мира, хотя никто её ни у кого не копировал — и это говорит о том, что через сказки передаётся код, который помогает выживать",
+      "url": "/articles/cinderella-exists-among-almost-every-people-on-earth-yet-no-one-ever-copied-it/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::ai-non-firm-interconnection",
+      "references": [],
+      "relations": [],
+      "title": "«Негарантированное подключение» звучит как техническая льгота. На деле это передача энергосистеме права выключать ваш дата-центр",
+      "url": "/articles/non-firm-interconnection-sounds-like-a-technical-perk-in-reality-it-is-the-power/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::ai-agents-organizational-layer",
+      "references": [],
+      "relations": [],
+      "title": "Агент — не инструмент, а замена организационного слоя. Рынок считает ROI, а меняется другое — кто в компании вообще нужен",
+      "url": "/articles/the-agent-is-not-a-tool-but-a-replacement-of-the-organizational-layer-the-market/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::ai-digital-shadow",
+      "references": [],
+      "relations": [],
+      "title": "Гиперскейлеры и брокеры данных собирают вашу цифровую тень, чтобы создать копию вашей души",
+      "url": "/articles/hyperscalers-and-data-brokers-are-collecting-your-digital-shadow-to-create-a/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::fairy-tales-mathematical-models",
+      "references": [],
+      "relations": [],
+      "title": "За «Курочкой Рябой» и «Репкой» стоит система, которую не видно за словами — если разложить сказки через математику, они оказываются точными моделями того, как работает мир",
+      "url": "/articles/behind-ryaba-the-hen-and-the-enormous-turnip-stands-a-system-that-the-words-hide/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::proverbs-survival-models",
+      "references": [],
+      "relations": [],
+      "title": "Одна пословица звучит на сорока языках одинаково, хотя никто никому её не переводил — и это самое твёрдое доказательство того, что культуры передают друг другу не сюжеты, а работающие модели выживания",
+      "url": "/articles/one-proverb-sounds-the-same-in-forty-languages-yet-no-one-ever-translated-it-for/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::michael-jackson-legacy",
+      "references": [],
+      "relations": [],
+      "title": "Почему после смерти Майкла Джексона о нём перестали говорить как о скандале и начали говорить как о гении",
+      "url": "/articles/why-after-michael-jackson-s-death-the-world-stopped-talking-about-him-as-a/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::ai-regulation-market",
+      "references": [],
+      "relations": [],
+      "title": "Регулирование ИИ выглядит как защита людей, но на деле оно тихо убирает с рынка маленьких и оставляет больших",
+      "url": "/articles/ai-regulation-looks-like-protecting-people-but-in-reality-it-quietly-clears/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::ai-post-transformer-capital",
+      "references": [],
+      "relations": [],
+      "title": "Спор о пост-трансформерах выдают за технический выбор. На деле решается, у кого есть капитал, чтобы вообще остаться в игре",
+      "url": "/articles/the-post-transformer-debate-is-framed-as-a-technical-choice-in-reality-it/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::ai-chip-lifespan-debt",
+      "references": [],
+      "relations": [],
+      "title": "Срок жизни чипа становится самым тихим запалом в цепочке AI-долгов",
+      "url": "/articles/the-lifespan-of-the-chip-is-becoming-the-quietest-fuse-in-the-chain-of-ai-debt/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::universe-soul-cycles",
+      "references": [],
+      "relations": [],
+      "title": "Циклы Вселенной и циклы души. Как одно помогает структурно понять другое и почему?",
+      "url": "/articles/cycles-of-the-universe-and-cycles-of-the-soul-how-does-each-help-us-understand/"
+    },
+    {
+      "demo": false,
       "id": "AXIOM::Publication::malevich-twentieth-century-statements",
       "references": [],
       "relations": [],
