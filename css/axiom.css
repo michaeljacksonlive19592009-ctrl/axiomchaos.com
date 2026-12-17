@@ -95,7 +95,7 @@ a:hover{color:inherit}button,input,select{font-family:var(--axiom-interface)}
 .metadata-topics{margin-left:5px}.metadata-value{font-size:inherit}
 .material-layout{grid-template-columns:minmax(0,704px) minmax(0,280px);gap:108px}
 .material-intro{padding:0;border:0}.material-intro h1{font:700 var(--axiom-article-title)/1.17 var(--ui-sans);letter-spacing:-.02em;margin:0 0 34px;color:#000}
-.material-main>.prose{margin:0;font:var(--axiom-article-body)/1.65 var(--serif);color:#000}.material-main>.prose :is(p,li){line-height:1.65}
+.material-main>.prose{margin:0;font:var(--axiom-article-body)/1.65 var(--material-font-experiment,var(--serif));color:#000}.material-main>.prose :is(p,li){line-height:1.65}
 .material-main>.prose p{font-size:inherit}.material-main>.prose h2{font:700 var(--axiom-article-heading)/1.3 var(--ui-sans);margin:30px 0 14px;padding:0;border:0;color:#000;letter-spacing:0}
 .material-main>.prose h3{font:700 20px/1.3 var(--ui-sans);margin:27px 0 13px;color:#000}
 .material-main>.prose h4{font:700 17px/1.4 var(--ui-sans);color:#000}

@@ -14,3 +14,19 @@
 .prose [data-toc-landmark],.prose :is(h5,h6){scroll-margin-top:calc(var(--site-header-height,80px) + 35px)}
 
 .publisher-passport{display:flex;align-items:center;gap:36px;flex-wrap:wrap}.publisher-date{white-space:nowrap;font:inherit}
+
+/* Long English footer labels must wrap within narrow viewports. */
+@media(max-width:720px){.axiom-footer .footer-brand-links{max-width:100%;min-width:0;flex-wrap:wrap;justify-content:center}}
+
+/* STARS alone: six photographic cards, then the existing full-width photo card. */
+.stars-continuation .xp-card-compact{display:flex;flex-direction:column;min-width:0}
+.stars-continuation .xp-card-compact .xp-media{width:100%;height:auto;aspect-ratio:16/9;flex:none}
+.stars-continuation .xp-card-compact .xp-media img{width:100%;height:100%;object-fit:cover}
+.stars-continuation .xp-card-compact .xp-copy{width:100%;padding:20px 0 0;min-width:0}
+.stars-continuation .xp-card-compact .xp-card-title{overflow-wrap:anywhere}
+.stars-continuation .xp-card-compact .card-excerpt{flex:none;min-height:5.1em;max-height:5.1em;margin-block:12px}
+
+/* Explicit profile catalogue labels; preserve the existing individual typography. */
+.star-taxonomy{max-width:1200px;margin:16px auto;padding:0 28px}
+.star-taxonomy .membership-line{flex-wrap:wrap}
+.stars-profile-topics{display:block;margin-top:8px;font:12px/1.35 var(--ui-sans);letter-spacing:0}

@@ -47,6 +47,110 @@
     },
     {
       "demo": false,
+      "id": "AXIOM::STARS::the-beatles",
+      "references": [],
+      "relations": [],
+      "title": "The Beatles",
+      "url": "/articles/the-beatles/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::a-universe-within-a-universe",
+      "references": [],
+      "relations": [],
+      "title": "Вселенная внутри Вселенной: как вложенные миры влияют друг на друга и создают общую историю",
+      "url": "/articles/a-universe-within-a-universe/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::the-internet-is-drowning-in-ai-slop",
+      "references": [],
+      "relations": [],
+      "title": "Интернет тонет в собственном мусоре: почему нейрослоп победил не потому, что он хорош, а потому, что мы разучились платить за смысл",
+      "url": "/articles/the-internet-is-drowning-in-ai-slop/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::STARS::leonardo-da-vinci",
+      "references": [],
+      "relations": [],
+      "title": "Леонардо да Винчи",
+      "url": "/articles/leonardo-da-vinci/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::STARS::marie-curie",
+      "references": [],
+      "relations": [],
+      "title": "Мария Кюри",
+      "url": "/articles/marie-curie/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::can-ai-think-on-its-own",
+      "references": [],
+      "relations": [],
+      "title": "Может ли ИИ мыслить самостоятельно? Пока нет: у нейросети нет цены ошибки, собственной оси и следа в момент ответа",
+      "url": "/articles/can-ai-think-on-its-own/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::why-we-do-not-remember-past-lives",
+      "references": [],
+      "relations": [],
+      "title": "Почему мы не помним прошлых жизней — и что тогда может переходить от одной личности к другой",
+      "url": "/articles/why-we-do-not-remember-past-lives/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::why-does-time-exist",
+      "references": [],
+      "relations": [],
+      "title": "Почему существует время — и что мы на самом деле измеряем, когда смотрим на часы",
+      "url": "/articles/why-does-time-exist/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::STARS::fyodor-dostoevsky",
+      "references": [],
+      "relations": [],
+      "title": "Фёдор Достоевский",
+      "url": "/articles/fyodor-dostoevsky/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::STARS::charlie-chaplin",
+      "references": [],
+      "relations": [],
+      "title": "Чарли Чаплин",
+      "url": "/articles/charlie-chaplin/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::black-hole-and-galactic-memory",
+      "references": [],
+      "relations": [],
+      "title": "Чёрная дыра поглощает свет, но её влияние выходит далеко за горизонт — как центр галактики связывает её прошлое с будущим",
+      "url": "/articles/black-hole-and-galactic-memory/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::what-connects-the-universe",
+      "references": [],
+      "relations": [],
+      "title": "Что связывает Вселенную: как теория струн, квантовая запутанность и тёмная энергия могут складываться в общую картину?",
+      "url": "/articles/what-connects-the-universe/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::cyclicity-and-coupling",
+      "references": [],
+      "relations": [],
+      "title": "Что, если время и гравитация — наблюдаемые следствия?",
+      "url": "/articles/cyclicity-and-coupling/"
+    },
+    {
+      "demo": false,
       "id": "AXIOM::Publication::cinderella-survival-code",
       "references": [],
       "relations": [],

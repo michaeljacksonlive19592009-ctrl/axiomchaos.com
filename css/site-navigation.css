@@ -153,3 +153,21 @@
 @media(max-width:680px){.usa-footer-tools{margin-top:18px;gap:20px}.usa-footer-bottom{margin-top:25px;padding-top:20px}}
 
 .usa-header .usa-section-navigation:has(.usa-section:hover) .usa-section[data-active=true]:not(:hover):before{opacity:0}
+
+/* Top-level labels: +0.5 pt from the original size; submenus unchanged. */
+:is(.owner-header,.owner-footer) .axiom-navigation > .usa-section > .usa-section-label{font-size:calc(1em + .5pt)}
+:is(.owner-header,.owner-footer) .axiom-navigation .usa-disclosure > summary{box-sizing:border-box;min-width:28px;min-height:44px;padding:0 1px 0 4px;justify-content:flex-start}
+:is(.owner-header,.owner-footer) .axiom-navigation .usa-disclosure > summary .menu-chevron{display:block;box-sizing:border-box;width:7px;height:7px;flex:none;border:0;border-right:1px solid currentColor;border-bottom:1px solid currentColor;transform:rotate(45deg) translateY(-2px);pointer-events:none}
+:is(.owner-header,.owner-footer) .axiom-navigation .usa-disclosure > summary:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:2px}
+
+/* Live Gotham wordmark. Geometry follows the original 347 x 33 mark. */
+.axiom-logo-text{container-type:inline-size;user-select:none;caret-color:transparent}
+.axiom-logo-text .axiom-logo-word{position:absolute;top:50%;transform:translateY(-50%);font:700 10.2923cqw/1 var(--axiom-display);letter-spacing:.09em;color:#000;white-space:nowrap}
+.axiom-logo-text .axiom-logo-first{left:0}
+.axiom-logo-text .axiom-logo-last{left:56.77%}
+.axiom-logo-text .axiom-logo-sign{clip-path:polygon(0 100%,30.769% 100%,100% 0,64.103% 0);background:currentColor!important;mask:none}
+:is(.owner-header,.owner-footer) .axiom-navigation{caret-color:transparent}
+:is(.owner-header,.owner-footer) .axiom-navigation .usa-disclosure>summary .menu-chevron{animation:none;transition:none}
+
+/* STARS has no disclosure: balance the missing trailing arrow area. */
+:is(.owner-header,.owner-footer) .axiom-navigation > .usa-section[data-section="stars"]{padding-right:18px}

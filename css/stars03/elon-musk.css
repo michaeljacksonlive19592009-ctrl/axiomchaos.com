@@ -557,3 +557,8 @@
 @media(prefers-reduced-motion:reduce){.star-document.star-elon-musk .hero .kicker,.star-document.star-elon-musk .hero h1,.star-document.star-elon-musk .hero .years,.star-document.star-elon-musk .stars-row,.star-document.star-elon-musk .tl-item,.star-document.star-elon-musk .reveal{opacity:1!important;visibility:visible!important;transform:none!important}}
 
 @media(prefers-reduced-motion:reduce){.star-document.star-elon-musk *{animation:none!important;transition:none!important}.star-document.star-elon-musk .company{transform:none!important}}
+
+/* Editorial hero: image, horizontal name, original typefaces. */
+.star-document.star-elon-musk > .stars-lead-photo{display:block;width:100%;max-width:none;height:auto;margin:0}
+.star-document.star-elon-musk .hero{min-height:0;padding:38px 0 45px}
+.star-document.star-elon-musk .hero h1{font-size:clamp(32px,7.5vw,110px);white-space:nowrap;opacity:1;transform:none}

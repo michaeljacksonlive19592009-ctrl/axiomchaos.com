@@ -10,6 +10,29 @@
 		
 		
 		
+			<lastBuildDate>Thu, 17 Dec 2026 19:19:28 +0000</lastBuildDate>
+		
 			<atom:link href="https://axiomchaos.com/en/topics/astronomy/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>A black hole swallows light, but its influence reaches far beyond the horizon — how a galaxy&#39;s center connects its past with its future</title>
+				<link>https://axiomchaos.com/en/articles/black-hole-and-galactic-memory/</link>
+				<pubDate>Fri, 18 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/articles/black-hole-and-galactic-memory/</guid>
+				<description>&lt;p&gt;Black holes have a strange reputation. We picture them as a cosmic maw: a star wanders too close and gets torn apart, light falls in and never comes out. Around them, darkness; inside them, the end of everything.&lt;/p&gt;&#xD;&#xA;&lt;p&gt;But look at the galaxy as a whole. A black hole may sit at its center while, for billions of years around it, stars are born, flows of gas move, and the shapes of star clusters change. The central object takes part in this life: what happens in its vicinity can affect vast regions far beyond the core itself.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Sleep and Galaxies: A Common Operator for Turning History into the Conditions of the Future</title>
+				<link>https://axiomchaos.com/en/articles/sleep-and-galaxies/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/articles/sleep-and-galaxies/</guid>
+				<description>&lt;p&gt;We have already discussed sleep as an operator that compresses the past and expands the future. But this operator has a more general meaning. It works beyond humans. Viewed through the USA system, sleep and galaxies turn out to be connected by structure rather than metaphor. Past interactions turn into physical reprocessing and the preservation of a trace, then into a changed current state and changed future transitions.&lt;/p&gt;&#xA;&lt;p&gt;In humans, we know one set of physical mechanisms for this transformation. In a galaxy, it must be entirely different. But the question is the same. Through what physical process does history become the conditions of the future? In this article, we will examine this parallel and see why sleep is not merely rest, but one of the clearest observable cases of a universal operator.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>USA::Galaxies</title>
+				<link>https://axiomchaos.com/en/documents/galaxies/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/documents/galaxies/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;A topological theory of structural actualization:&lt;br&gt;&#xA;from the mathematical core to empirical testing&lt;br&gt;&#xA;on SPARC data&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Version: 2.0 | Date: 02.10.2026 | Classification: internal document&lt;/p&gt;&#xA;&lt;p&gt;Structure: Section I—Empirics | Section II—TDA | Section III—Theory&lt;/p&gt;&#xA;&lt;h2 id=&#34;аннотация&#34;&gt;Abstract&lt;/h2&gt;&#xA;&lt;p&gt;This is an internal record document. It describes the path from the abstract mathematical structure of USA to real astrophysical data and back—to theory. The document consists of three sections. Section I (Empirics) records confirmed results: the derived g_† = 8π²Gk², USA outperforming MOND (ΔAIC = −533), the separateness function s(M_b) as a sigmoid, the phase transition S → S&#39; with separation d = 5.4, two independent channels (mass and history), and a series of negative results. Section II (TDA) records results of topological data analysis on the rotation curves of 175 SPARC galaxies (task series 12W-1 → 12Y-9): b1 as a topological discriminator of states, the transition boundary s_opt ≈ 0.30, classification accuracy of 94%, phase diagrams for all types, optimization for dwarfs, and analysis of borderline cases. Section III (Theory) records open theoretical tasks 13–17 (bridge to general relativity, variational principle, metacascade, ξ(q), uncomputability) in a balanced form—with enough context to continue, without dilution. The document is not intended for publication. It is a working tool for a cold start in a new session.&lt;/p&gt;</description>
+			</item>
 	</channel>
 </rss>

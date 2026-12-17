@@ -100,3 +100,14 @@
 /* Keep profile navigation inside its page, above neither the AXIOM header nor footer. */
 @media(min-width:651px){.star-document.star-albert-einstein{display:grid;grid-template-columns:205px minmax(0,1fr);align-items:start}.star-document.star-albert-einstein .rail{position:sticky;inset:auto;top:var(--site-header-height,80px);grid-column:1;grid-row:1;width:auto;overflow-y:auto;overscroll-behavior:contain}.star-document.star-albert-einstein .main{grid-column:2;grid-row:1;margin-left:0;min-width:0}}
 @media(min-width:651px) and (max-width:950px){.star-document.star-albert-einstein{grid-template-columns:160px minmax(0,1fr)}}
+
+/* Isolate dark-profile tables from the site's light table defaults. */
+.star-document.star-albert-einstein table,
+.star-document.star-albert-einstein tbody,
+.star-document.star-albert-einstein tr,
+.star-document.star-albert-einstein td{background:#171513;color:#e9dfd0}
+.star-document.star-albert-einstein thead,
+.star-document.star-albert-einstein th{background:#26211a;color:#e7c596}
+.star-document.star-albert-einstein th,
+.star-document.star-albert-einstein td{border-color:#66513a}
+.star-document.star-albert-einstein tbody tr:hover td{background:#211c16;color:#e9dfd0}

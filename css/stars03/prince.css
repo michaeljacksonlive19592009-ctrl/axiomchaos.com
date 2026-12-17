@@ -409,3 +409,8 @@
 @media(prefers-reduced-motion:reduce){.star-document.star-prince .reveal{opacity:1!important;visibility:visible!important;transform:none!important}}
 
 @media(prefers-reduced-motion:reduce){.star-document.star-prince *{animation:none!important;transition:none!important}.star-document.star-prince .company{transform:none!important}}
+
+/* Editorial hero: image, horizontal name, original typefaces. */
+.star-document.star-prince > .stars-lead-photo{display:block;width:100%;max-width:none;height:auto;margin:0}
+.star-document.star-prince .hero{min-height:0;padding:38px 0 45px}
+.star-document.star-prince .hero h1{font-size:clamp(32px,7.5vw,110px);white-space:nowrap;opacity:1;transform:none}
