@@ -5,12 +5,28 @@ const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelecto
 const menus=$$('details[data-menu]');menus.forEach(m=>{const s=$('summary',m);s.setAttribute('aria-expanded',String(m.open));m.addEventListener('toggle',()=>s.setAttribute('aria-expanded',String(m.open)))});
 document.addEventListener('keydown',e=>core.menuKey(e,menus));document.addEventListener('click',e=>{if(e.target.closest('details[data-menu] a[href]'))core.closeMenus(menus);else core.outsideMenus(e.target,menus)});
 // Corpus search: no AI query is implied and no external requests are sent.
-const dialog=$('.search-dialog'),input=$('#search-input'),results=$('.search-results'),count=$('.search-count');let opener=null,docs=[];
-try{docs=JSON.parse($('#search-data').textContent)}catch(e){console.error('Local search data unavailable',e)}
+const dialog=$('.search-dialog'),input=$('#search-input'),results=$('.search-results'),count=$('.search-count');let opener=null,docs=[],searchLoaded=false,searchLoading=null;
+function loadSearch(){
+ if(searchLoaded)return Promise.resolve();
+ if(searchLoading)return searchLoading;
+ const data=$('#search-data');
+ searchLoading=new Promise((resolve,reject)=>{
+  const read=()=>{try{docs=JSON.parse(data.textContent);searchLoaded=true;resolve();}catch(error){reject(error);}};
+  if(!data?.dataset.src){read();return;}
+  const script=document.createElement('script');script.src=new URL(data.dataset.src.replace(/^\/+/,''),new URL('.',document.querySelector('#site-root').href)).href;script.async=true;
+  script.onload=()=>{script.remove();read();};
+  script.onerror=()=>{script.remove();reject(new Error('Search index unavailable'));};document.head.append(script);
+ }).catch(error=>{searchLoading=null;throw error;});
+ return searchLoading;
+}
 const normalize=s=>s.toLocaleLowerCase(en?'en':'ru').normalize('NFKC').replaceAll('ё','е');
-function renderSearch(){const terms=normalize(input.value.trim()).split(/\s+/).filter(Boolean);const found=docs.filter(d=>terms.every(t=>normalize([d.title,d.description,d.topics.join(' '),d.text].join(' ')).includes(t)));results.replaceChildren();count.textContent=terms.length?(en?'Found: ':'Найдено: ')+found.length:(en?'Documents in the local corpus: ':'Документов в локальном корпусе: ')+found.length;
+function renderSearch(){if(!searchLoaded)return;const terms=normalize(input.value.trim()).split(/\s+/).filter(Boolean);const found=docs.filter(d=>terms.every(t=>normalize([d.title,d.description,d.topics.join(' '),d.text].join(' ')).includes(t)));results.replaceChildren();count.textContent=terms.length?(en?'Found: ':'Найдено: ')+found.length:(en?'Documents in the local corpus: ':'Документов в локальном корпусе: ')+found.length;
 for(const d of found){const a=document.createElement('a');a.className='search-result';a.href=new URL(d.url.replace(/^\/+/,''),new URL('.',document.querySelector('#site-root').href)).href;const visual=document.createElement('div');visual.className='publication-image';visual.setAttribute('aria-hidden','true');if(d.image){const img=document.createElement('img');img.src=new URL(d.image.replace(/^\/+/,''),new URL('.',document.querySelector('#site-root').href)).href;img.alt=d.image_alt||d.title;visual.append(img)}else{visual.classList.add('image-placeholder')}const content=document.createElement('div');if(d.demo){const tag=document.createElement('small');tag.textContent=en?'TEST DOCUMENT':'ТЕСТОВЫЙ ДОКУМЕНТ';content.append(tag)}const h=document.createElement('h3');h.textContent=d.title+' ↗';const p=document.createElement('p');p.textContent=d.description||d.topics.join(' · ');content.append(h,p);a.append(visual,content);results.append(a)}if(!found.length){const p=document.createElement('p');p.textContent=en?'No results. Try “physics” or “rotation”.':'Ничего не найдено. Попробуйте «SPARC», «физика» или «Архитектор».';results.append(p)}}
-function openSearch(q='',origin=null){opener=origin;input.value=q;core.closeMenus(menus);dialog.showModal();renderSearch();input.focus()}
+function openSearch(q='',origin=null){opener=origin;input.value=q;core.closeMenus(menus);if(!dialog.open)dialog.showModal();input.focus();
+ if(searchLoaded){renderSearch();return;}
+ results.replaceChildren();count.textContent=en?'Loading search…':'Загружается поиск…';
+ loadSearch().then(()=>{if(dialog.open)renderSearch();}).catch(()=>{if(dialog.open)count.textContent=en?'Could not load search. Close and reopen to retry.':'Не удалось загрузить поиск. Закройте и откройте его повторно.';});
+}
 $$('[data-inline-search]').forEach(form=>form.addEventListener('submit',e=>{e.preventDefault();openSearch($('input',form).value,$('input',form))}));
 $('[data-search-close]')?.addEventListener('click',()=>dialog.close());input?.addEventListener('input',renderSearch);dialog?.addEventListener('close',()=>{const shell=opener?.closest?.('[data-search-shell]');if(shell&&!shell.hasAttribute('data-search-open'))shell.querySelector('.search-expand')?.focus();else opener?.focus();});
 $$('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()}}));

@@ -1,7 +1,7 @@
 /* AXIOM experimental design. All dimensions are CSS pixels, calibrated at 1440. */
-@font-face{font-family:'AXIOM Gotham';src:url('../fonts/axiom/GothamPro-Bold.ttf') format('truetype');font-style:normal;font-weight:700;font-display:swap}
-@font-face{font-family:'AXIOM Inter';src:url('../fonts/axiom/Inter.ttf') format('truetype');font-style:normal;font-weight:100 900;font-display:swap}
-@font-face{font-family:'AXIOM Corbel';src:url('../fonts/axiom/Corbel.ttf') format('truetype');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:'AXIOM Gotham';src:url('../fonts/axiom/GothamPro-Bold.web.woff2') format('woff2');font-style:normal;font-weight:700;font-display:swap}
+@font-face{font-family:'AXIOM Inter';src:url('../fonts/axiom/Inter.web.woff2') format('woff2');font-style:normal;font-weight:100 900;font-display:swap}
+@font-face{font-family:'AXIOM Corbel';src:url('../fonts/axiom/Corbel.web.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap}
 :root{
  --axiom-green:#4EAA56;--axiom-blue:#6699FF;--axiom-peach:#E2B089;--axiom-cyan:#48C1F1;
  --axiom-lime:#B3CA39;--axiom-purple:#CD7DD5;--axiom-orange:#FF6600;--axiom-pink:#FF99CC;
