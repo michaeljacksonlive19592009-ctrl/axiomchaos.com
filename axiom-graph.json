@@ -1762,6 +1762,62 @@
     {
       "basis": "Publication metadata",
       "category": "technical",
+      "source": "AXIOM::Publication::can-ai-create-real-art",
+      "target": "AXIOM::section::creativity",
+      "type": "IN_SECTION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::can-ai-create-real-art",
+      "target": "AXIOM::topic::art",
+      "type": "HAS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::can-ai-create-real-art",
+      "target": "AXIOM::topic::calligraphy",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::can-ai-create-real-art",
+      "target": "AXIOM::topic::design",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::can-ai-create-real-art",
+      "target": "AXIOM::topic::neural-networks",
+      "type": "CROSS_TOPIC"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::can-ai-create-real-art",
+      "target": "AXIOM::format::article",
+      "type": "HAS_FORMAT"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::can-ai-create-real-art",
+      "target": "AXIOM::language::en",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
+      "source": "AXIOM::Publication::can-ai-create-real-art",
+      "target": "AXIOM::language::ru",
+      "type": "LANGUAGE_VERSION"
+    },
+    {
+      "basis": "Publication metadata",
+      "category": "technical",
       "source": "AXIOM::Publication::can-ai-think-on-its-own",
       "target": "AXIOM::section::science",
       "type": "IN_SECTION"
@@ -10197,8 +10253,15 @@
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
-      "source": "USA::Lecture::001",
-      "target": "AXIOM::glossary::rubik",
+      "source": "AXIOM::Publication::can-ai-create-real-art",
+      "target": "AXIOM::glossary::skill",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "AXIOM::Publication::can-ai-create-real-art",
+      "target": "AXIOM::glossary::condition",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10213,13 +10276,6 @@
       "category": "editorial",
       "source": "USA::Lecture::001",
       "target": "AXIOM::glossary::cycle",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::001",
-      "target": "AXIOM::glossary::masshtab",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10233,7 +10289,7 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::001",
-      "target": "AXIOM::glossary::condition",
+      "target": "AXIOM::glossary::rubik",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10247,7 +10303,42 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::001",
+      "target": "AXIOM::glossary::condition",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::001",
       "target": "AXIOM::glossary::agentnost",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::001",
+      "target": "AXIOM::glossary::masshtab",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::002",
+      "target": "AXIOM::glossary::present",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::002",
+      "target": "AXIOM::glossary::cycle",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::002",
+      "target": "AXIOM::glossary::fractal",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10268,21 +10359,7 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::002",
-      "target": "AXIOM::glossary::field",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::002",
-      "target": "AXIOM::glossary::present",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::002",
-      "target": "AXIOM::glossary::fractal",
+      "target": "AXIOM::glossary::experience",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10296,14 +10373,21 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::002",
-      "target": "AXIOM::glossary::cycle",
+      "target": "AXIOM::glossary::field",
       "type": "MENTIONS_GLOSSARY"
     },
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
-      "source": "USA::Lecture::002",
-      "target": "AXIOM::glossary::experience",
+      "source": "USA::Lecture::003",
+      "target": "AXIOM::glossary::present",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::003",
+      "target": "AXIOM::glossary::cycle",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10317,28 +10401,7 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::003",
-      "target": "AXIOM::glossary::present",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::003",
-      "target": "AXIOM::glossary::skill",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::003",
-      "target": "AXIOM::glossary::cycle",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::003",
-      "target": "AXIOM::glossary::condition",
+      "target": "AXIOM::glossary::three-laws",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10352,7 +10415,7 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::003",
-      "target": "AXIOM::glossary::three-laws",
+      "target": "AXIOM::glossary::condition",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10360,6 +10423,41 @@
       "category": "editorial",
       "source": "USA::Lecture::003",
       "target": "AXIOM::glossary::unfolding",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::003",
+      "target": "AXIOM::glossary::skill",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::004",
+      "target": "AXIOM::glossary::channel",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::004",
+      "target": "AXIOM::glossary::three-laws",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::004",
+      "target": "AXIOM::glossary::form",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::004",
+      "target": "AXIOM::glossary::game",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10373,7 +10471,7 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::004",
-      "target": "AXIOM::glossary::channel",
+      "target": "AXIOM::glossary::experience",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10387,34 +10485,6 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::004",
-      "target": "AXIOM::glossary::game",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::004",
-      "target": "AXIOM::glossary::form",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::004",
-      "target": "AXIOM::glossary::three-laws",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::004",
-      "target": "AXIOM::glossary::experience",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::004",
       "target": "AXIOM::glossary::cybernetics",
       "type": "MENTIONS_GLOSSARY"
     },
@@ -10422,14 +10492,14 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::005",
-      "target": "AXIOM::glossary::question-space",
+      "target": "AXIOM::glossary::present",
       "type": "MENTIONS_GLOSSARY"
     },
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::005",
-      "target": "AXIOM::glossary::present",
+      "target": "AXIOM::glossary::form",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10450,14 +10520,14 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::005",
-      "target": "AXIOM::glossary::form",
+      "target": "AXIOM::glossary::unfolding",
       "type": "MENTIONS_GLOSSARY"
     },
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::005",
-      "target": "AXIOM::glossary::dark-matter",
+      "target": "AXIOM::glossary::question-space",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10471,14 +10541,7 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::005",
-      "target": "AXIOM::glossary::unfolding",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::006",
-      "target": "AXIOM::glossary::channel",
+      "target": "AXIOM::glossary::dark-matter",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10492,7 +10555,21 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::006",
+      "target": "AXIOM::glossary::eternity",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::006",
       "target": "AXIOM::glossary::necessity",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::006",
+      "target": "AXIOM::glossary::channel",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10513,13 +10590,6 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::006",
-      "target": "AXIOM::glossary::new-condition",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::006",
       "target": "AXIOM::glossary::form",
       "type": "MENTIONS_GLOSSARY"
     },
@@ -10527,7 +10597,21 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::006",
-      "target": "AXIOM::glossary::eternity",
+      "target": "AXIOM::glossary::new-condition",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::007",
+      "target": "AXIOM::glossary::acquaintance",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::007",
+      "target": "AXIOM::glossary::agent",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10548,7 +10632,7 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::007",
-      "target": "AXIOM::glossary::agent",
+      "target": "AXIOM::glossary::three-laws",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10556,13 +10640,6 @@
       "category": "editorial",
       "source": "USA::Lecture::007",
       "target": "AXIOM::glossary::form",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::007",
-      "target": "AXIOM::glossary::three-laws",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10582,34 +10659,6 @@
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
-      "source": "USA::Lecture::007",
-      "target": "AXIOM::glossary::acquaintance",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::008",
-      "target": "AXIOM::glossary::trace",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::008",
-      "target": "AXIOM::glossary::bigbang",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::008",
-      "target": "AXIOM::glossary::skill",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
       "source": "USA::Lecture::008",
       "target": "AXIOM::glossary::cycle",
       "type": "MENTIONS_GLOSSARY"
@@ -10625,7 +10674,7 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::008",
-      "target": "AXIOM::glossary::condition",
+      "target": "AXIOM::glossary::bigbang",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10639,14 +10688,35 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::008",
+      "target": "AXIOM::glossary::condition",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::008",
+      "target": "AXIOM::glossary::trace",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::008",
       "target": "AXIOM::glossary::experience",
       "type": "MENTIONS_GLOSSARY"
     },
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
+      "source": "USA::Lecture::008",
+      "target": "AXIOM::glossary::skill",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
       "source": "USA::Lecture::009",
-      "target": "AXIOM::glossary::trace",
+      "target": "AXIOM::glossary::cycle",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10660,21 +10730,7 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::009",
-      "target": "AXIOM::glossary::soul",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::009",
-      "target": "AXIOM::glossary::skill",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::009",
-      "target": "AXIOM::glossary::cycle",
+      "target": "AXIOM::glossary::form",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10688,7 +10744,7 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::009",
-      "target": "AXIOM::glossary::form",
+      "target": "AXIOM::glossary::trace",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10701,28 +10757,14 @@
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
-      "source": "USA::Lecture::010",
-      "target": "AXIOM::glossary::field",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::010",
-      "target": "AXIOM::glossary::channel",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::010",
+      "source": "USA::Lecture::009",
       "target": "AXIOM::glossary::soul",
       "type": "MENTIONS_GLOSSARY"
     },
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
-      "source": "USA::Lecture::010",
+      "source": "USA::Lecture::009",
       "target": "AXIOM::glossary::skill",
       "type": "MENTIONS_GLOSSARY"
     },
@@ -10731,6 +10773,13 @@
       "category": "editorial",
       "source": "USA::Lecture::010",
       "target": "AXIOM::glossary::cycle",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::010",
+      "target": "AXIOM::glossary::channel",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10757,6 +10806,55 @@
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
+      "source": "USA::Lecture::010",
+      "target": "AXIOM::glossary::soul",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::010",
+      "target": "AXIOM::glossary::skill",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::010",
+      "target": "AXIOM::glossary::field",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::011",
+      "target": "AXIOM::glossary::present",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::011",
+      "target": "AXIOM::glossary::form",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::011",
+      "target": "AXIOM::glossary::experience",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::011",
+      "target": "AXIOM::glossary::skill",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
       "source": "USA::Lecture::011",
       "target": "AXIOM::glossary::observer",
       "type": "MENTIONS_GLOSSARY"
@@ -10764,29 +10862,8 @@
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
-      "source": "USA::Lecture::011",
+      "source": "USA::Lecture::012",
       "target": "AXIOM::glossary::present",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::011",
-      "target": "AXIOM::glossary::skill",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::011",
-      "target": "AXIOM::glossary::form",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::011",
-      "target": "AXIOM::glossary::experience",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10794,20 +10871,6 @@
       "category": "editorial",
       "source": "USA::Lecture::012",
       "target": "AXIOM::glossary::price",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::012",
-      "target": "AXIOM::glossary::present",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::012",
-      "target": "AXIOM::glossary::skill",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10827,8 +10890,8 @@
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
-      "source": "USA::Lecture::013",
-      "target": "AXIOM::glossary::price",
+      "source": "USA::Lecture::012",
+      "target": "AXIOM::glossary::skill",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10842,7 +10905,21 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::013",
-      "target": "AXIOM::glossary::skill",
+      "target": "AXIOM::glossary::agent",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::013",
+      "target": "AXIOM::glossary::price",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::013",
+      "target": "AXIOM::glossary::form",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10856,14 +10933,7 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::013",
-      "target": "AXIOM::glossary::agent",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::013",
-      "target": "AXIOM::glossary::form",
+      "target": "AXIOM::glossary::skill",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10955,7 +11025,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.298333,
+      "score": 6.29715,
       "shared_topics": [
         "axiomatics",
         "cosmology",
@@ -10975,7 +11045,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.417537,
+      "score": 4.416625,
       "shared_topics": [
         "cosmology",
         "topology"
@@ -10994,7 +11064,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 12.188265,
+      "score": 12.188371,
       "shared_topics": [
         "buddhism",
         "meta",
@@ -11017,7 +11087,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 10.369448,
+      "score": 10.369651,
       "shared_topics": [
         "buddhism",
         "meta",
@@ -11039,7 +11109,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 8.104869,
+      "score": 8.105134,
       "shared_topics": [
         "neural-networks",
         "topology",
@@ -11060,7 +11130,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.192786,
+      "score": 6.192303,
       "shared_topics": [
         "neural-networks",
         "topology",
@@ -11080,7 +11150,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.130512,
+      "score": 4.129765,
       "shared_topics": [
         "methodology",
         "neural-networks"
@@ -11099,7 +11169,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.125993,
+      "score": 4.12537,
       "shared_topics": [
         "methodology",
         "neural-networks"
@@ -11117,7 +11187,7 @@
         "ru"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.11646,
+      "score": 6.116245,
       "shared_topics": [
         "neural-networks",
         "psychology",
@@ -11137,7 +11207,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.086627,
+      "score": 6.086124,
       "shared_topics": [
         "axiomatics",
         "methodology",
@@ -11157,7 +11227,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.25188,
+      "score": 4.251041,
       "shared_topics": [
         "axiomatics",
         "methodology"
@@ -11176,7 +11246,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.131146,
+      "score": 6.130646,
       "shared_topics": [
         "axiomatics",
         "reincarnation",
@@ -11196,7 +11266,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.223188,
+      "score": 4.222892,
       "shared_topics": [
         "reincarnation",
         "soul"
@@ -11215,7 +11285,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.073237,
+      "score": 6.072954,
       "shared_topics": [
         "axiomatics",
         "cybernetics",
@@ -11235,7 +11305,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.294052,
+      "score": 4.293875,
       "shared_topics": [
         "fairy-tales",
         "mathematics"
@@ -11254,7 +11324,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.112966,
+      "score": 6.112526,
       "shared_topics": [
         "biology",
         "reincarnation",
@@ -11274,7 +11344,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.289173,
+      "score": 4.288328,
       "shared_topics": [
         "axiomatics",
         "cosmology"
@@ -11292,7 +11362,7 @@
         "ru"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.188856,
+      "score": 4.18792,
       "shared_topics": [
         "axiomatics",
         "cosmology"
@@ -11333,7 +11403,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 10.369448,
+      "score": 10.369651,
       "shared_topics": [
         "buddhism",
         "meta",
@@ -11347,6 +11417,44 @@
       "type": "AUTO_RELATED"
     },
     {
+      "basis": "Автоматический подбор: общая тематика — Искусство, Дизайн.",
+      "basis_en": "Automatic selection: shared topics — Art, Design.",
+      "category": "recommendation",
+      "languages": [
+        "ru",
+        "en"
+      ],
+      "method": "topics-tfidf-v1",
+      "score": 4.273373,
+      "shared_topics": [
+        "art",
+        "design"
+      ],
+      "source": "AXIOM::Publication::can-ai-create-real-art",
+      "status": "AUTOMATIC",
+      "target": "AXIOM::Publication::pub-321720cbdf26",
+      "type": "AUTO_RELATED"
+    },
+    {
+      "basis": "Автоматический подбор: общая тематика — Искусство, Каллиграфия.",
+      "basis_en": "Automatic selection: shared topics — Art, Calligraphy.",
+      "category": "recommendation",
+      "languages": [
+        "ru",
+        "en"
+      ],
+      "method": "topics-tfidf-v1",
+      "score": 4.177801,
+      "shared_topics": [
+        "art",
+        "calligraphy"
+      ],
+      "source": "AXIOM::Publication::can-ai-create-real-art",
+      "status": "AUTOMATIC",
+      "target": "AXIOM::Publication::pub-dcdf52a7f493",
+      "type": "AUTO_RELATED"
+    },
+    {
       "basis": "Автоматический подбор: общая тематика — Аксиоматика, Про нейросети.",
       "basis_en": "Automatic selection: shared topics — Axiomatics, About neural networks.",
       "category": "recommendation",
@@ -11355,7 +11463,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.143598,
+      "score": 4.143774,
       "shared_topics": [
         "axiomatics",
         "neural-networks"
@@ -11374,7 +11482,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.125348,
+      "score": 4.125302,
       "shared_topics": [
         "neural-networks",
         "psychology"
@@ -11392,7 +11500,7 @@
         "ru"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.121518,
+      "score": 4.121039,
       "shared_topics": [
         "karma",
         "psychology"
@@ -11411,7 +11519,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.288976,
+      "score": 2.28742,
       "shared_topics": [
         "methodology"
       ],
@@ -11425,16 +11533,17 @@
       "basis_en": "Automatic selection: shared topics — Methodology.",
       "category": "recommendation",
       "languages": [
-        "ru"
+        "ru",
+        "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.230741,
+      "score": 2.229978,
       "shared_topics": [
         "methodology"
       ],
       "source": "AXIOM::Article::chance-and-causality",
       "status": "AUTOMATIC",
-      "target": "USA::Lecture::006",
+      "target": "AXIOM::Publication::pub-6c7713a25404",
       "type": "AUTO_RELATED"
     },
     {
@@ -11446,7 +11555,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.219179,
+      "score": 2.217258,
       "shared_topics": [
         "art"
       ],
@@ -11464,13 +11573,13 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.174551,
+      "score": 2.18888,
       "shared_topics": [
         "art"
       ],
       "source": "AXIOM::STARS::charlie-chaplin",
       "status": "AUTOMATIC",
-      "target": "AXIOM::Publication::pub-321720cbdf26",
+      "target": "AXIOM::Publication::can-ai-create-real-art",
       "type": "AUTO_RELATED"
     },
     {
@@ -11482,7 +11591,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.176926,
+      "score": 4.176701,
       "shared_topics": [
         "neural-networks",
         "psychology"
@@ -11501,7 +11610,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.214399,
+      "score": 6.21422,
       "shared_topics": [
         "art",
         "methodology",
@@ -11520,7 +11629,7 @@
         "ru"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.08798,
+      "score": 4.087513,
       "shared_topics": [
         "art",
         "psychology"
@@ -11539,7 +11648,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.192786,
+      "score": 6.192303,
       "shared_topics": [
         "neural-networks",
         "topology",
@@ -11559,7 +11668,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.112536,
+      "score": 6.112174,
       "shared_topics": [
         "neural-networks",
         "topology",
@@ -11579,7 +11688,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.314844,
+      "score": 6.313234,
       "shared_topics": [
         "analysis",
         "pedagogy",
@@ -11599,7 +11708,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.293056,
+      "score": 6.292102,
       "shared_topics": [
         "analysis",
         "pedagogy",
@@ -11619,7 +11728,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.228716,
+      "score": 4.228422,
       "shared_topics": [
         "cosmology",
         "soul"
@@ -11638,7 +11747,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.20157,
+      "score": 4.200696,
       "shared_topics": [
         "buddhism",
         "soul"
@@ -11657,7 +11766,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.112536,
+      "score": 6.112174,
       "shared_topics": [
         "neural-networks",
         "topology",
@@ -11677,7 +11786,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.088289,
+      "score": 6.088234,
       "shared_topics": [
         "neural-networks",
         "topology",
@@ -11697,7 +11806,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 12.536446,
+      "score": 12.537892,
       "shared_topics": [
         "cosmology",
         "methodology",
@@ -11720,7 +11829,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.165965,
+      "score": 6.165734,
       "shared_topics": [
         "cosmology",
         "methodology",
@@ -11740,7 +11849,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.131146,
+      "score": 6.130646,
       "shared_topics": [
         "axiomatics",
         "reincarnation",
@@ -11760,7 +11869,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.113518,
+      "score": 6.112997,
       "shared_topics": [
         "axiomatics",
         "cosmology",
@@ -11780,7 +11889,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.478951,
+      "score": 6.478231,
       "shared_topics": [
         "cosmology",
         "physics",
@@ -11800,7 +11909,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.383781,
+      "score": 6.383085,
       "shared_topics": [
         "cosmology",
         "methodology",
@@ -11820,7 +11929,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.126362,
+      "score": 6.126039,
       "shared_topics": [
         "psychology",
         "reincarnation",
@@ -11840,7 +11949,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 8.091988,
+      "score": 8.091838,
       "shared_topics": [
         "meta",
         "soul",
@@ -11861,7 +11970,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 8.08822,
+      "score": 8.087858,
       "shared_topics": [
         "meta",
         "soul",
@@ -11882,7 +11991,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.213126,
+      "score": 2.21281,
       "shared_topics": [
         "soul"
       ],
@@ -11900,7 +12009,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.163842,
+      "score": 2.163576,
       "shared_topics": [
         "soul"
       ],
@@ -11918,7 +12027,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.317853,
+      "score": 6.316795,
       "shared_topics": [
         "analysis",
         "pedagogy",
@@ -11938,7 +12047,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.314844,
+      "score": 6.313234,
       "shared_topics": [
         "analysis",
         "pedagogy",
@@ -11958,7 +12067,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.270346,
+      "score": 6.270094,
       "shared_topics": [
         "analysis",
         "art",
@@ -11974,10 +12083,11 @@
       "basis_en": "Automatic selection: shared topics — Analyses, Art.",
       "category": "recommendation",
       "languages": [
-        "ru"
+        "ru",
+        "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.127243,
+      "score": 4.126692,
       "shared_topics": [
         "analysis",
         "art"
@@ -11996,7 +12106,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.155014,
+      "score": 4.154642,
       "shared_topics": [
         "analysis",
         "art"
@@ -12011,10 +12121,11 @@
       "basis_en": "Automatic selection: shared topics — Axiomatics, Mathematics.",
       "category": "recommendation",
       "languages": [
-        "ru"
+        "ru",
+        "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.137081,
+      "score": 4.136611,
       "shared_topics": [
         "axiomatics",
         "mathematics"
@@ -12033,7 +12144,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.270346,
+      "score": 6.270094,
       "shared_topics": [
         "analysis",
         "art",
@@ -12052,7 +12163,7 @@
         "ru"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.163664,
+      "score": 4.162812,
       "shared_topics": [
         "art",
         "psychology"
@@ -12071,7 +12182,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.128342,
+      "score": 4.127667,
       "shared_topics": [
         "art",
         "psychology"
@@ -12090,7 +12201,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.079473,
+      "score": 4.078949,
       "shared_topics": [
         "art",
         "psychology"
@@ -12109,7 +12220,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 10.215034,
+      "score": 10.215027,
       "shared_topics": [
         "meta",
         "reincarnation",
@@ -12131,7 +12242,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 10.126853,
+      "score": 10.126732,
       "shared_topics": [
         "meta",
         "religion",
@@ -12153,7 +12264,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.196306,
+      "score": 6.196214,
       "shared_topics": [
         "neural-networks",
         "psychology",
@@ -12173,7 +12284,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.11646,
+      "score": 6.116245,
       "shared_topics": [
         "neural-networks",
         "psychology",
@@ -12193,7 +12304,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.08931,
+      "score": 4.088898,
       "shared_topics": [
         "biology",
         "physics"
@@ -12212,7 +12323,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.019134,
+      "score": 4.019193,
       "shared_topics": [
         "art",
         "physics"
@@ -12231,7 +12342,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 12.506947,
+      "score": 12.507235,
       "shared_topics": [
         "core",
         "fairy-tales",
@@ -12254,7 +12365,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 12.442955,
+      "score": 12.443412,
       "shared_topics": [
         "core",
         "fairy-tales",
@@ -12277,7 +12388,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.21281,
+      "score": 6.212922,
       "shared_topics": [
         "axiomatics",
         "образование",
@@ -12297,7 +12408,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.129905,
+      "score": 6.129671,
       "shared_topics": [
         "axiomatics",
         "meta",
@@ -12317,7 +12428,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.288976,
+      "score": 2.28742,
       "shared_topics": [
         "methodology"
       ],
@@ -12335,7 +12446,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.249315,
+      "score": 2.248596,
       "shared_topics": [
         "methodology"
       ],
@@ -12353,7 +12464,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.117054,
+      "score": 2.117552,
       "shared_topics": [
         "design"
       ],
@@ -12371,13 +12482,13 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2,
+      "score": 2.106768,
       "shared_topics": [
         "design"
       ],
       "source": "AXIOM::Article::magic-at-eye-level",
       "status": "AUTOMATIC",
-      "target": "AXIOM::STARS::steve-jobs",
+      "target": "AXIOM::Publication::can-ai-create-real-art",
       "type": "AUTO_RELATED"
     },
     {
@@ -12389,7 +12500,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.365059,
+      "score": 2.360276,
       "shared_topics": [
         "art"
       ],
@@ -12407,7 +12518,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.2524,
+      "score": 2.248759,
       "shared_topics": [
         "art"
       ],
@@ -12425,7 +12536,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.365059,
+      "score": 2.360276,
       "shared_topics": [
         "art"
       ],
@@ -12443,7 +12554,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.197107,
+      "score": 2.192985,
       "shared_topics": [
         "art"
       ],
@@ -12461,7 +12572,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 8.132684,
+      "score": 8.132569,
       "shared_topics": [
         "Meta",
         "axiomatics",
@@ -12481,7 +12592,7 @@
         "ru"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.157455,
+      "score": 6.15685,
       "shared_topics": [
         "axiomatics",
         "meta",
@@ -12501,7 +12612,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.132541,
+      "score": 4.131835,
       "shared_topics": [
         "karma",
         "psychology"
@@ -12520,7 +12631,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.144364,
+      "score": 2.143839,
       "shared_topics": [
         "physics"
       ],
@@ -12538,7 +12649,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.12194,
+      "score": 2.121375,
       "shared_topics": [
         "physics"
       ],
@@ -12556,13 +12667,13 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.245267,
+      "score": 2.287121,
       "shared_topics": [
         "art"
       ],
       "source": "AXIOM::Article::market-and-art",
       "status": "AUTOMATIC",
-      "target": "AXIOM::Article::formal-model-of-creativity",
+      "target": "AXIOM::Publication::can-ai-create-real-art",
       "type": "AUTO_RELATED"
     },
     {
@@ -12570,16 +12681,17 @@
       "basis_en": "Automatic selection: shared topics — Art.",
       "category": "recommendation",
       "languages": [
-        "ru"
+        "ru",
+        "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.237371,
+      "score": 2.244891,
       "shared_topics": [
         "art"
       ],
       "source": "AXIOM::Article::market-and-art",
       "status": "AUTOMATIC",
-      "target": "AXIOM::Article::mozart-paid-earlier",
+      "target": "AXIOM::Article::formal-model-of-creativity",
       "type": "AUTO_RELATED"
     },
     {
@@ -12591,7 +12703,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.169657,
+      "score": 6.169444,
       "shared_topics": [
         "methodology",
         "topology",
@@ -12611,7 +12723,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.115132,
+      "score": 4.11496,
       "shared_topics": [
         "topology",
         "модели"
@@ -12630,7 +12742,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 14.335502,
+      "score": 14.33598,
       "shared_topics": [
         "core",
         "fairy-tales",
@@ -12654,7 +12766,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 12.506947,
+      "score": 12.507235,
       "shared_topics": [
         "core",
         "fairy-tales",
@@ -12677,7 +12789,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 14.655713,
+      "score": 14.656181,
       "shared_topics": [
         "axiomatics",
         "box",
@@ -12701,7 +12813,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 12.514476,
+      "score": 12.515001,
       "shared_topics": [
         "axiomatics",
         "box",
@@ -12720,11 +12832,28 @@
       "basis_en": "Automatic selection: shared topics — Art.",
       "category": "recommendation",
       "languages": [
+        "ru"
+      ],
+      "method": "topics-tfidf-v1",
+      "score": 2.248623,
+      "shared_topics": [
+        "art"
+      ],
+      "source": "AXIOM::Article::michael-and-nirvana",
+      "status": "AUTOMATIC",
+      "target": "AXIOM::Publication::can-ai-create-real-art",
+      "type": "AUTO_RELATED"
+    },
+    {
+      "basis": "Автоматический подбор: общая тематика — Искусство.",
+      "basis_en": "Automatic selection: shared topics — Art.",
+      "category": "recommendation",
+      "languages": [
         "ru",
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.241691,
+      "score": 2.240175,
       "shared_topics": [
         "art"
       ],
@@ -12742,13 +12871,13 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.219895,
+      "score": 2.322257,
       "shared_topics": [
         "art"
       ],
-      "source": "AXIOM::Article::michael-and-nirvana",
+      "source": "AXIOM::Article::mozart-paid-earlier",
       "status": "AUTOMATIC",
-      "target": "AXIOM::Article::formal-model-of-creativity",
+      "target": "AXIOM::Publication::can-ai-create-real-art",
       "type": "AUTO_RELATED"
     },
     {
@@ -12760,31 +12889,13 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.280707,
+      "score": 2.279555,
       "shared_topics": [
         "art"
       ],
       "source": "AXIOM::Article::mozart-paid-earlier",
       "status": "AUTOMATIC",
       "target": "AXIOM::Article::formal-model-of-creativity",
-      "type": "AUTO_RELATED"
-    },
-    {
-      "basis": "Автоматический подбор: общая тематика — Искусство.",
-      "basis_en": "Automatic selection: shared topics — Art.",
-      "category": "recommendation",
-      "languages": [
-        "ru",
-        "en"
-      ],
-      "method": "topics-tfidf-v1",
-      "score": 2.260938,
-      "shared_topics": [
-        "art"
-      ],
-      "source": "AXIOM::Article::mozart-paid-earlier",
-      "status": "AUTOMATIC",
-      "target": "USA::Lecture::012",
       "type": "AUTO_RELATED"
     },
     {
@@ -12796,7 +12907,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.196401,
+      "score": 4.195844,
       "shared_topics": [
         "neural-networks",
         "physics"
@@ -12815,7 +12926,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.112698,
+      "score": 4.112095,
       "shared_topics": [
         "cybernetics",
         "neural-networks"
@@ -12834,7 +12945,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.214399,
+      "score": 6.21422,
       "shared_topics": [
         "art",
         "methodology",
@@ -12854,7 +12965,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.095631,
+      "score": 4.095174,
       "shared_topics": [
         "art",
         "psychology"
@@ -12873,7 +12984,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.24538,
+      "score": 2.245276,
       "shared_topics": [
         "methodology"
       ],
@@ -12891,7 +13002,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.164101,
+      "score": 2.16349,
       "shared_topics": [
         "methodology"
       ],
@@ -12909,7 +13020,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 10.1075,
+      "score": 10.107495,
       "shared_topics": [
         "core",
         "pedagogy",
@@ -12931,7 +13042,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 10.106379,
+      "score": 10.106051,
       "shared_topics": [
         "core",
         "pedagogy",
@@ -12953,7 +13064,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.380371,
+      "score": 6.380664,
       "shared_topics": [
         "methodology",
         "reincarnation",
@@ -12973,7 +13084,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.185392,
+      "score": 4.184734,
       "shared_topics": [
         "reincarnation",
         "soul"
@@ -12992,7 +13103,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.13897,
+      "score": 4.138505,
       "shared_topics": [
         "methodology",
         "physics"
@@ -13011,7 +13122,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.103647,
+      "score": 4.103108,
       "shared_topics": [
         "methodology",
         "physics"
@@ -13030,7 +13141,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.134745,
+      "score": 6.134431,
       "shared_topics": [
         "psychology",
         "reincarnation",
@@ -13049,7 +13160,7 @@
         "ru"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.072316,
+      "score": 6.072266,
       "shared_topics": [
         "psychology",
         "reincarnation",
@@ -13061,22 +13172,22 @@
       "type": "AUTO_RELATED"
     },
     {
-      "basis": "Автоматический подбор: общая тематика — Искусство, Любовь.",
-      "basis_en": "Automatic selection: shared topics — Art, Love.",
+      "basis": "Автоматический подбор: общая тематика — Искусство, Дизайн.",
+      "basis_en": "Automatic selection: shared topics — Art, Design.",
       "category": "recommendation",
       "languages": [
         "ru",
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.21814,
+      "score": 4.273373,
       "shared_topics": [
         "art",
-        "love"
+        "design"
       ],
       "source": "AXIOM::Publication::pub-321720cbdf26",
       "status": "AUTOMATIC",
-      "target": "AXIOM::Publication::pub-77b3809d4060",
+      "target": "AXIOM::Publication::can-ai-create-real-art",
       "type": "AUTO_RELATED"
     },
     {
@@ -13088,14 +13199,14 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.120693,
+      "score": 4.21704,
       "shared_topics": [
         "art",
         "love"
       ],
       "source": "AXIOM::Publication::pub-321720cbdf26",
       "status": "AUTOMATIC",
-      "target": "AXIOM::Publication::pub-57267e2df179",
+      "target": "AXIOM::Publication::pub-77b3809d4060",
       "type": "AUTO_RELATED"
     },
     {
@@ -13107,7 +13218,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.196306,
+      "score": 6.196214,
       "shared_topics": [
         "neural-networks",
         "psychology",
@@ -13127,7 +13238,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.109099,
+      "score": 6.108609,
       "shared_topics": [
         "neural-networks",
         "psychology",
@@ -13147,7 +13258,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.248406,
+      "score": 6.247708,
       "shared_topics": [
         "buddhism",
         "reincarnation",
@@ -13166,7 +13277,7 @@
         "ru"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.134745,
+      "score": 6.134431,
       "shared_topics": [
         "psychology",
         "reincarnation",
@@ -13186,7 +13297,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.186481,
+      "score": 6.186594,
       "shared_topics": [
         "art",
         "love",
@@ -13206,7 +13317,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.092682,
+      "score": 6.092643,
       "shared_topics": [
         "art",
         "love",
@@ -13226,7 +13337,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.152379,
+      "score": 4.152102,
       "shared_topics": [
         "psychology",
         "reincarnation"
@@ -13245,7 +13356,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.147149,
+      "score": 4.146798,
       "shared_topics": [
         "karma",
         "psychology"
@@ -13264,7 +13375,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.380371,
+      "score": 6.380664,
       "shared_topics": [
         "methodology",
         "reincarnation",
@@ -13284,7 +13395,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.344575,
+      "score": 4.344104,
       "shared_topics": [
         "reincarnation",
         "soul"
@@ -13303,7 +13414,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.186481,
+      "score": 6.186594,
       "shared_topics": [
         "art",
         "love",
@@ -13323,7 +13434,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.067684,
+      "score": 6.067366,
       "shared_topics": [
         "art",
         "love",
@@ -13343,7 +13454,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 8.105581,
+      "score": 8.105291,
       "shared_topics": [
         "buddhism",
         "religion",
@@ -13364,7 +13475,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.125083,
+      "score": 6.12448,
       "shared_topics": [
         "buddhism",
         "religion",
@@ -13384,7 +13495,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.153815,
+      "score": 6.153255,
       "shared_topics": [
         "psychology",
         "reincarnation",
@@ -13404,7 +13515,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.12271,
+      "score": 6.12212,
       "shared_topics": [
         "psychology",
         "reincarnation",
@@ -13424,7 +13535,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.198531,
+      "score": 6.197815,
       "shared_topics": [
         "karma",
         "reincarnation",
@@ -13444,7 +13555,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.043858,
+      "score": 6.043898,
       "shared_topics": [
         "karma",
         "reincarnation",
@@ -13464,7 +13575,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.112966,
+      "score": 6.112526,
       "shared_topics": [
         "biology",
         "reincarnation",
@@ -13484,7 +13595,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.143771,
+      "score": 4.143415,
       "shared_topics": [
         "reincarnation",
         "soul"
@@ -13503,7 +13614,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.13897,
+      "score": 4.138505,
       "shared_topics": [
         "methodology",
         "physics"
@@ -13522,7 +13633,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.120224,
+      "score": 4.119846,
       "shared_topics": [
         "methodology",
         "physics"
@@ -13541,7 +13652,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.163419,
+      "score": 4.16093,
       "shared_topics": [
         "calligraphy",
         "pedagogy"
@@ -13560,7 +13671,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.142442,
+      "score": 4.141847,
       "shared_topics": [
         "pedagogy",
         "psychology"
@@ -13568,6 +13679,25 @@
       "source": "AXIOM::Publication::pub-c873372d90b4",
       "status": "AUTOMATIC",
       "target": "USA::Lecture::012",
+      "type": "AUTO_RELATED"
+    },
+    {
+      "basis": "Автоматический подбор: общая тематика — Искусство, Каллиграфия.",
+      "basis_en": "Automatic selection: shared topics — Art, Calligraphy.",
+      "category": "recommendation",
+      "languages": [
+        "ru",
+        "en"
+      ],
+      "method": "topics-tfidf-v1",
+      "score": 4.177801,
+      "shared_topics": [
+        "art",
+        "calligraphy"
+      ],
+      "source": "AXIOM::Publication::pub-dcdf52a7f493",
+      "status": "AUTOMATIC",
+      "target": "AXIOM::Publication::can-ai-create-real-art",
       "type": "AUTO_RELATED"
     },
     {
@@ -13579,7 +13709,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.163419,
+      "score": 4.16093,
       "shared_topics": [
         "calligraphy",
         "pedagogy"
@@ -13587,25 +13717,6 @@
       "source": "AXIOM::Publication::pub-dcdf52a7f493",
       "status": "AUTOMATIC",
       "target": "AXIOM::Publication::pub-c873372d90b4",
-      "type": "AUTO_RELATED"
-    },
-    {
-      "basis": "Автоматический подбор: общая тематика — Искусство, Педагогика.",
-      "basis_en": "Automatic selection: shared topics — Art, Education.",
-      "category": "recommendation",
-      "languages": [
-        "ru",
-        "en"
-      ],
-      "method": "topics-tfidf-v1",
-      "score": 4.13193,
-      "shared_topics": [
-        "art",
-        "pedagogy"
-      ],
-      "source": "AXIOM::Publication::pub-dcdf52a7f493",
-      "status": "AUTOMATIC",
-      "target": "USA::Lecture::012",
       "type": "AUTO_RELATED"
     },
     {
@@ -13617,7 +13728,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.153815,
+      "score": 6.153255,
       "shared_topics": [
         "psychology",
         "reincarnation",
@@ -13637,7 +13748,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.103492,
+      "score": 6.102896,
       "shared_topics": [
         "psychology",
         "reincarnation",
@@ -13653,14 +13764,15 @@
       "basis_en": "Automatic selection by text similarity.",
       "category": "recommendation",
       "languages": [
-        "ru"
+        "ru",
+        "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 0.239743,
+      "score": 0.310501,
       "shared_topics": [],
       "source": "AXIOM::Article::publicity-and-understanding",
       "status": "AUTOMATIC",
-      "target": "AXIOM::Article::mozart-paid-earlier",
+      "target": "AXIOM::Publication::can-ai-create-real-art",
       "type": "AUTO_RELATED"
     },
     {
@@ -13672,7 +13784,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 0.2393,
+      "score": 0.237807,
       "shared_topics": [],
       "source": "AXIOM::Article::publicity-and-understanding",
       "status": "AUTOMATIC",
@@ -13688,7 +13800,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.126912,
+      "score": 4.126366,
       "shared_topics": [
         "soul",
         "topology"
@@ -13707,7 +13819,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.317853,
+      "score": 6.316795,
       "shared_topics": [
         "analysis",
         "pedagogy",
@@ -13727,7 +13839,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.293056,
+      "score": 6.292102,
       "shared_topics": [
         "analysis",
         "pedagogy",
@@ -13747,7 +13859,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 12.794426,
+      "score": 12.79438,
       "shared_topics": [
         "meta",
         "psychology",
@@ -13770,7 +13882,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 8.091988,
+      "score": 8.091838,
       "shared_topics": [
         "meta",
         "soul",
@@ -13791,7 +13903,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 12.536446,
+      "score": 12.537892,
       "shared_topics": [
         "cosmology",
         "methodology",
@@ -13814,7 +13926,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.505401,
+      "score": 6.504394,
       "shared_topics": [
         "meta",
         "память",
@@ -13834,7 +13946,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 12.794426,
+      "score": 12.79438,
       "shared_topics": [
         "meta",
         "psychology",
@@ -13857,7 +13969,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 8.08822,
+      "score": 8.087858,
       "shared_topics": [
         "meta",
         "soul",
@@ -13878,7 +13990,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.316897,
+      "score": 2.317049,
       "shared_topics": [
         "soul"
       ],
@@ -13896,7 +14008,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.262127,
+      "score": 2.261904,
       "shared_topics": [
         "soul"
       ],
@@ -13914,7 +14026,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 12.188265,
+      "score": 12.188371,
       "shared_topics": [
         "buddhism",
         "meta",
@@ -13959,7 +14071,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 12.442955,
+      "score": 12.443412,
       "shared_topics": [
         "core",
         "fairy-tales",
@@ -13982,7 +14094,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 12.398049,
+      "score": 12.398653,
       "shared_topics": [
         "core",
         "fairy-tales",
@@ -14005,7 +14117,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 14.523086,
+      "score": 14.523538,
       "shared_topics": [
         "art",
         "core",
@@ -14029,7 +14141,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 10.1075,
+      "score": 10.107495,
       "shared_topics": [
         "core",
         "pedagogy",
@@ -14051,7 +14163,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 14.523086,
+      "score": 14.523538,
       "shared_topics": [
         "art",
         "core",
@@ -14075,7 +14187,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 10.106379,
+      "score": 10.106051,
       "shared_topics": [
         "core",
         "pedagogy",
@@ -14097,7 +14209,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.130512,
+      "score": 4.129765,
       "shared_topics": [
         "methodology",
         "neural-networks"
@@ -14116,7 +14228,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.112698,
+      "score": 4.112095,
       "shared_topics": [
         "cybernetics",
         "neural-networks"
@@ -14135,7 +14247,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.219179,
+      "score": 2.217258,
       "shared_topics": [
         "art"
       ],
@@ -14149,17 +14261,16 @@
       "basis_en": "Automatic selection: shared topics — Art.",
       "category": "recommendation",
       "languages": [
-        "ru",
-        "en"
+        "ru"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.186494,
+      "score": 2.192909,
       "shared_topics": [
         "art"
       ],
       "source": "AXIOM::STARS::the-beatles",
       "status": "AUTOMATIC",
-      "target": "AXIOM::STARS::MichaelJackson",
+      "target": "AXIOM::Publication::can-ai-create-real-art",
       "type": "AUTO_RELATED"
     },
     {
@@ -14171,7 +14282,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.173262,
+      "score": 2.173099,
       "shared_topics": [
         "neural-networks"
       ],
@@ -14188,7 +14299,7 @@
         "ru"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.112668,
+      "score": 2.112259,
       "shared_topics": [
         "neural-networks"
       ],
@@ -14206,7 +14317,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.196401,
+      "score": 4.195844,
       "shared_topics": [
         "neural-networks",
         "physics"
@@ -14225,7 +14336,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.131217,
+      "score": 4.130956,
       "shared_topics": [
         "methodology",
         "neural-networks"
@@ -14244,7 +14355,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.086627,
+      "score": 6.086124,
       "shared_topics": [
         "axiomatics",
         "methodology",
@@ -14264,7 +14375,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.131217,
+      "score": 4.130956,
       "shared_topics": [
         "methodology",
         "neural-networks"
@@ -14283,7 +14394,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.26326,
+      "score": 6.263005,
       "shared_topics": [
         "core",
         "pedagogy",
@@ -14303,7 +14414,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.220653,
+      "score": 6.220631,
       "shared_topics": [
         "core",
         "pedagogy",
@@ -14323,7 +14434,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.104787,
+      "score": 4.104539,
       "shared_topics": [
         "cybernetics",
         "psychology"
@@ -14342,7 +14453,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 8.104869,
+      "score": 8.105134,
       "shared_topics": [
         "neural-networks",
         "topology",
@@ -14363,7 +14474,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.092974,
+      "score": 6.092738,
       "shared_topics": [
         "neural-networks",
         "topology",
@@ -14383,7 +14494,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.169657,
+      "score": 6.169444,
       "shared_topics": [
         "methodology",
         "topology",
@@ -14403,7 +14514,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.16404,
+      "score": 4.16392,
       "shared_topics": [
         "topology",
         "творчество"
@@ -14422,7 +14533,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 14.335502,
+      "score": 14.33598,
       "shared_topics": [
         "core",
         "fairy-tales",
@@ -14445,7 +14556,7 @@
         "ru"
       ],
       "method": "topics-tfidf-v1",
-      "score": 12.408004,
+      "score": 12.408509,
       "shared_topics": [
         "core",
         "fairy-tales",
@@ -14468,7 +14579,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.180498,
+      "score": 2.180236,
       "shared_topics": [
         "art"
       ],
@@ -14486,7 +14597,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.154341,
+      "score": 2.154045,
       "shared_topics": [
         "art"
       ],
@@ -14504,7 +14615,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.478951,
+      "score": 6.478231,
       "shared_topics": [
         "cosmology",
         "physics",
@@ -14524,7 +14635,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.298333,
+      "score": 6.29715,
       "shared_topics": [
         "axiomatics",
         "cosmology",
@@ -14544,7 +14655,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.092682,
+      "score": 6.092643,
       "shared_topics": [
         "art",
         "love",
@@ -14564,7 +14675,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.067684,
+      "score": 6.067366,
       "shared_topics": [
         "art",
         "love",
@@ -14584,7 +14695,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.383781,
+      "score": 6.383085,
       "shared_topics": [
         "cosmology",
         "methodology",
@@ -14604,7 +14715,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.155096,
+      "score": 6.154591,
       "shared_topics": [
         "cosmology",
         "methodology",
@@ -14624,7 +14735,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.248406,
+      "score": 6.247708,
       "shared_topics": [
         "buddhism",
         "reincarnation",
@@ -14644,7 +14755,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.198531,
+      "score": 6.197815,
       "shared_topics": [
         "karma",
         "reincarnation",
@@ -14664,7 +14775,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 10.227547,
+      "score": 10.227486,
       "shared_topics": [
         "axiomatics",
         "box",
@@ -14686,7 +14797,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 8.301673,
+      "score": 8.301541,
       "shared_topics": [
         "axiomatics",
         "box",
@@ -14707,7 +14818,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 12.358475,
+      "score": 12.358529,
       "shared_topics": [
         "axiomatics",
         "box",
@@ -14730,7 +14841,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 12.353803,
+      "score": 12.35374,
       "shared_topics": [
         "axiomatics",
         "box",
@@ -14753,7 +14864,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 12.591854,
+      "score": 12.591929,
       "shared_topics": [
         "axiomatics",
         "box",
@@ -14776,7 +14887,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 12.475491,
+      "score": 12.475839,
       "shared_topics": [
         "axiomatics",
         "box",
@@ -14799,7 +14910,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 12.678666,
+      "score": 12.678774,
       "shared_topics": [
         "axiomatics",
         "box",
@@ -14822,7 +14933,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 12.514476,
+      "score": 12.515001,
       "shared_topics": [
         "axiomatics",
         "box",
@@ -14845,7 +14956,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 14.655713,
+      "score": 14.656181,
       "shared_topics": [
         "axiomatics",
         "box",
@@ -14869,7 +14980,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 12.678666,
+      "score": 12.678774,
       "shared_topics": [
         "axiomatics",
         "box",
@@ -14892,7 +15003,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 12.29026,
+      "score": 12.290381,
       "shared_topics": [
         "axiomatics",
         "box",
@@ -14915,7 +15026,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 12.283175,
+      "score": 12.28319,
       "shared_topics": [
         "axiomatics",
         "box",
@@ -14938,7 +15049,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 10.581295,
+      "score": 10.581455,
       "shared_topics": [
         "axiomatics",
         "box",
@@ -14960,7 +15071,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 10.571353,
+      "score": 10.571585,
       "shared_topics": [
         "axiomatics",
         "box",
@@ -14982,7 +15093,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 8.204639,
+      "score": 8.204493,
       "shared_topics": [
         "axiomatics",
         "box",
@@ -15003,7 +15114,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 8.143858,
+      "score": 8.143849,
       "shared_topics": [
         "axiomatics",
         "box",
@@ -15024,7 +15135,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 10.332096,
+      "score": 10.332391,
       "shared_topics": [
         "mathematics",
         "meta",
@@ -15046,7 +15157,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 10.331565,
+      "score": 10.331847,
       "shared_topics": [
         "mathematics",
         "meta",
@@ -15068,7 +15179,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.338692,
+      "score": 4.338058,
       "shared_topics": [
         "axiomatics",
         "methodology"
@@ -15086,7 +15197,7 @@
         "ru"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.25188,
+      "score": 4.251041,
       "shared_topics": [
         "axiomatics",
         "methodology"
@@ -15105,7 +15216,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.379035,
+      "score": 4.378369,
       "shared_topics": [
         "cosmology",
         "physics"
@@ -15124,7 +15235,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.355668,
+      "score": 4.355138,
       "shared_topics": [
         "cosmology",
         "physics"
@@ -15143,7 +15254,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.414292,
+      "score": 4.413483,
       "shared_topics": [
         "cosmology",
         "methodology"
@@ -15162,7 +15273,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.307394,
+      "score": 4.306841,
       "shared_topics": [
         "cosmology",
         "methodology"
@@ -15181,7 +15292,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.157455,
+      "score": 6.15685,
       "shared_topics": [
         "axiomatics",
         "meta",
@@ -15201,7 +15312,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.129905,
+      "score": 6.129671,
       "shared_topics": [
         "axiomatics",
         "meta",
@@ -15221,7 +15332,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.379035,
+      "score": 4.378369,
       "shared_topics": [
         "cosmology",
         "physics"
@@ -15240,7 +15351,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.310624,
+      "score": 4.310048,
       "shared_topics": [
         "cosmology",
         "physics"
@@ -15259,7 +15370,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.414292,
+      "score": 4.413483,
       "shared_topics": [
         "cosmology",
         "methodology"
@@ -15278,7 +15389,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.349426,
+      "score": 4.349076,
       "shared_topics": [
         "cosmology",
         "methodology"
@@ -15297,7 +15408,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.23041,
+      "score": 6.229862,
       "shared_topics": [
         "axiomatics",
         "cosmology",
@@ -15317,7 +15428,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.306927,
+      "score": 4.30635,
       "shared_topics": [
         "axiomatics",
         "meta"
@@ -15336,7 +15447,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.227259,
+      "score": 4.226958,
       "shared_topics": [
         "axiomatics",
         "methodology"
@@ -15355,7 +15466,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.222198,
+      "score": 4.221708,
       "shared_topics": [
         "axiomatics",
         "methodology"
@@ -15374,7 +15485,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.254144,
+      "score": 4.253834,
       "shared_topics": [
         "reincarnation",
         "soul"
@@ -15392,7 +15503,7 @@
         "ru"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.225671,
+      "score": 4.225729,
       "shared_topics": [
         "reincarnation",
         "soul"
@@ -15411,7 +15522,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.147149,
+      "score": 4.146798,
       "shared_topics": [
         "karma",
         "psychology"
@@ -15430,7 +15541,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.132541,
+      "score": 4.131835,
       "shared_topics": [
         "karma",
         "psychology"
@@ -15449,7 +15560,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.21838,
+      "score": 4.217731,
       "shared_topics": [
         "love",
         "psychology"
@@ -15468,7 +15579,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.208636,
+      "score": 4.208406,
       "shared_topics": [
         "love",
         "psychology"
@@ -15487,7 +15598,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.084049,
+      "score": 6.083818,
       "shared_topics": [
         "art",
         "pedagogy",
@@ -15507,7 +15618,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.075932,
+      "score": 6.075762,
       "shared_topics": [
         "art",
         "pedagogy",
@@ -15527,7 +15638,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.23041,
+      "score": 6.229862,
       "shared_topics": [
         "axiomatics",
         "cosmology",
@@ -15547,7 +15658,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.129508,
+      "score": 6.129303,
       "shared_topics": [
         "axiomatics",
         "cybernetics",
@@ -15567,7 +15678,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.019134,
+      "score": 4.019193,
       "shared_topics": [
         "art",
         "physics"
@@ -15585,7 +15696,7 @@
         "ru"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.165376,
+      "score": 2.165491,
       "shared_topics": [
         "art"
       ],
@@ -15602,7 +15713,7 @@
         "ru"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.134314,
+      "score": 2.134451,
       "shared_topics": [
         "art"
       ],
@@ -15620,7 +15731,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.133104,
+      "score": 2.133186,
       "shared_topics": [
         "art"
       ],
@@ -15645,7 +15756,7 @@
       ],
       "source": "AXIOM::STARS::elon-musk",
       "status": "AUTOMATIC",
-      "target": "AXIOM::Publication::chatgpt-genius",
+      "target": "AXIOM::Publication::can-ai-create-real-art",
       "type": "AUTO_RELATED"
     },
     {
@@ -15653,8 +15764,7 @@
       "basis_en": "Automatic selection: shared topics — Art, About neural networks.",
       "category": "recommendation",
       "languages": [
-        "ru",
-        "en"
+        "ru"
       ],
       "method": "topics-tfidf-v1",
       "score": 4,
@@ -15664,7 +15774,7 @@
       ],
       "source": "AXIOM::STARS::elon-musk",
       "status": "AUTOMATIC",
-      "target": "USA::Article::creator-audit",
+      "target": "AXIOM::Publication::chatgpt-genius",
       "type": "AUTO_RELATED"
     },
     {
@@ -15676,7 +15786,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.141067,
+      "score": 2.141205,
       "shared_topics": [
         "art"
       ],
@@ -15693,7 +15803,7 @@
         "ru"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.139796,
+      "score": 2.139876,
       "shared_topics": [
         "art"
       ],
@@ -15711,25 +15821,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.186494,
-      "shared_topics": [
-        "art"
-      ],
-      "source": "AXIOM::STARS::MichaelJackson",
-      "status": "AUTOMATIC",
-      "target": "AXIOM::STARS::the-beatles",
-      "type": "AUTO_RELATED"
-    },
-    {
-      "basis": "Автоматический подбор: общая тематика — Искусство.",
-      "basis_en": "Automatic selection: shared topics — Art.",
-      "category": "recommendation",
-      "languages": [
-        "ru",
-        "en"
-      ],
-      "method": "topics-tfidf-v1",
-      "score": 2.186459,
+      "score": 2.185981,
       "shared_topics": [
         "art"
       ],
@@ -15747,7 +15839,25 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.165376,
+      "score": 2.185735,
+      "shared_topics": [
+        "art"
+      ],
+      "source": "AXIOM::STARS::MichaelJackson",
+      "status": "AUTOMATIC",
+      "target": "AXIOM::STARS::the-beatles",
+      "type": "AUTO_RELATED"
+    },
+    {
+      "basis": "Автоматический подбор: общая тематика — Искусство.",
+      "basis_en": "Automatic selection: shared topics — Art.",
+      "category": "recommendation",
+      "languages": [
+        "ru",
+        "en"
+      ],
+      "method": "topics-tfidf-v1",
+      "score": 2.165491,
       "shared_topics": [
         "art"
       ],
@@ -15764,7 +15874,7 @@
         "ru"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.141067,
+      "score": 2.141205,
       "shared_topics": [
         "art"
       ],
@@ -15789,24 +15899,26 @@
       ],
       "source": "AXIOM::STARS::steve-jobs",
       "status": "AUTOMATIC",
-      "target": "AXIOM::Publication::pub-321720cbdf26",
+      "target": "AXIOM::Publication::can-ai-create-real-art",
       "type": "AUTO_RELATED"
     },
     {
-      "basis": "Автоматический подбор: общая тематика — Искусство.",
-      "basis_en": "Automatic selection: shared topics — Art.",
+      "basis": "Автоматический подбор: общая тематика — Искусство, Дизайн.",
+      "basis_en": "Automatic selection: shared topics — Art, Design.",
       "category": "recommendation",
       "languages": [
-        "ru"
+        "ru",
+        "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.123256,
+      "score": 4,
       "shared_topics": [
-        "art"
+        "art",
+        "design"
       ],
       "source": "AXIOM::STARS::steve-jobs",
       "status": "AUTOMATIC",
-      "target": "AXIOM::STARS::prince",
+      "target": "AXIOM::Publication::pub-321720cbdf26",
       "type": "AUTO_RELATED"
     },
     {
@@ -15817,7 +15929,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.150158,
+      "score": 6.149797,
       "shared_topics": [
         "neural-networks",
         "psychology",
@@ -15836,7 +15948,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.238192,
+      "score": 4.237856,
       "shared_topics": [
         "axiomatics",
         "cosmology"
@@ -15854,7 +15966,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.160026,
+      "score": 4.159886,
       "shared_topics": [
         "karma",
         "psychology"
@@ -15865,23 +15977,6 @@
       "type": "AUTO_RELATED"
     },
     {
-      "basis": "Автоматический подбор: общая тематика — Методология.",
-      "basis_en": "Automatic selection: shared topics — Methodology.",
-      "category": "recommendation",
-      "languages": [
-        "en"
-      ],
-      "method": "topics-tfidf-v1",
-      "score": 2.264684,
-      "shared_topics": [
-        "methodology"
-      ],
-      "source": "AXIOM::Article::chance-and-causality",
-      "status": "AUTOMATIC",
-      "target": "AXIOM::Publication::pub-6c7713a25404",
-      "type": "AUTO_RELATED"
-    },
-    {
       "basis": "Автоматический подбор: общая тематика — Искусство, Психология.",
       "basis_en": "Automatic selection: shared topics — Art, Psychology.",
       "category": "recommendation",
@@ -15889,7 +15984,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.110763,
+      "score": 4.110639,
       "shared_topics": [
         "art",
         "psychology"
@@ -15907,43 +16002,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.171606,
-      "shared_topics": [
-        "analysis",
-        "psychology"
-      ],
-      "source": "AXIOM::Article::eight-stages-of-creativity",
-      "status": "AUTOMATIC",
-      "target": "AXIOM::Article::confidence",
-      "type": "AUTO_RELATED"
-    },
-    {
-      "basis": "Автоматический подбор: общая тематика — Разборы, Искусство.",
-      "basis_en": "Automatic selection: shared topics — Analyses, Art.",
-      "category": "recommendation",
-      "languages": [
-        "en"
-      ],
-      "method": "topics-tfidf-v1",
-      "score": 4.171409,
-      "shared_topics": [
-        "analysis",
-        "art"
-      ],
-      "source": "AXIOM::Article::formal-model-of-creativity",
-      "status": "AUTOMATIC",
-      "target": "AXIOM::Article::eight-stages-of-creativity",
-      "type": "AUTO_RELATED"
-    },
-    {
-      "basis": "Автоматический подбор: общая тематика — Разборы, Психология.",
-      "basis_en": "Automatic selection: shared topics — Analyses, Psychology.",
-      "category": "recommendation",
-      "languages": [
-        "en"
-      ],
-      "method": "topics-tfidf-v1",
-      "score": 4.204119,
+      "score": 4.203754,
       "shared_topics": [
         "analysis",
         "psychology"
@@ -15961,7 +16020,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.193451,
+      "score": 6.193132,
       "shared_topics": [
         "axiomatics",
         "meta",
@@ -15980,13 +16039,13 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.298511,
+      "score": 2.283241,
       "shared_topics": [
         "art"
       ],
-      "source": "AXIOM::Article::market-and-art",
+      "source": "AXIOM::Article::michael-and-nirvana",
       "status": "AUTOMATIC",
-      "target": "USA::Lecture::012",
+      "target": "AXIOM::Article::formal-model-of-creativity",
       "type": "AUTO_RELATED"
     },
     {
@@ -15997,7 +16056,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.104054,
+      "score": 6.103723,
       "shared_topics": [
         "psychology",
         "reincarnation",
@@ -16016,7 +16075,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 6.191866,
+      "score": 6.191926,
       "shared_topics": [
         "psychology",
         "reincarnation",
@@ -16028,18 +16087,20 @@
       "type": "AUTO_RELATED"
     },
     {
-      "basis": "Автоматический подбор по близости текста.",
-      "basis_en": "Automatic selection by text similarity.",
+      "basis": "Автоматический подбор: общая тематика — Искусство.",
+      "basis_en": "Automatic selection: shared topics — Art.",
       "category": "recommendation",
       "languages": [
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 0.266634,
-      "shared_topics": [],
-      "source": "AXIOM::Article::publicity-and-understanding",
+      "score": 2.266253,
+      "shared_topics": [
+        "art"
+      ],
+      "source": "AXIOM::STARS::the-beatles",
       "status": "AUTOMATIC",
-      "target": "AXIOM::Publication::pub-321720cbdf26",
+      "target": "AXIOM::STARS::MichaelJackson",
       "type": "AUTO_RELATED"
     },
     {
@@ -16050,7 +16111,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.126808,
+      "score": 2.126531,
       "shared_topics": [
         "neural-networks"
       ],
@@ -16067,7 +16128,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 12.462276,
+      "score": 12.462486,
       "shared_topics": [
         "core",
         "fairy-tales",
@@ -16089,7 +16150,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.308727,
+      "score": 4.308512,
       "shared_topics": [
         "axiomatics",
         "methodology"
@@ -16107,7 +16168,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 4.279436,
+      "score": 4.279298,
       "shared_topics": [
         "reincarnation",
         "soul"
@@ -16125,7 +16186,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.115325,
+      "score": 2.112074,
       "shared_topics": [
         "art"
       ],
@@ -16142,13 +16203,31 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.094543,
+      "score": 2.094099,
       "shared_topics": [
         "art"
       ],
       "source": "AXIOM::STARS::alexander-pushkin",
       "status": "AUTOMATIC",
       "target": "AXIOM::STARS::fyodor-dostoevsky",
+      "type": "AUTO_RELATED"
+    },
+    {
+      "basis": "Автоматический подбор: общая тематика — Искусство, Про нейросети.",
+      "basis_en": "Automatic selection: shared topics — Art, About neural networks.",
+      "category": "recommendation",
+      "languages": [
+        "en"
+      ],
+      "method": "topics-tfidf-v1",
+      "score": 4.002966,
+      "shared_topics": [
+        "art",
+        "neural-networks"
+      ],
+      "source": "AXIOM::STARS::elon-musk",
+      "status": "AUTOMATIC",
+      "target": "USA::Article::creator-audit",
       "type": "AUTO_RELATED"
     },
     {
@@ -16159,7 +16238,7 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.080197,
+      "score": 2.080778,
       "shared_topics": [
         "buddhism"
       ],
@@ -16176,30 +16255,13 @@
         "en"
       ],
       "method": "topics-tfidf-v1",
-      "score": 2.202973,
+      "score": 2.203196,
       "shared_topics": [
         "art"
       ],
       "source": "AXIOM::STARS::prince",
       "status": "AUTOMATIC",
       "target": "AXIOM::Article::michael-and-nirvana",
-      "type": "AUTO_RELATED"
-    },
-    {
-      "basis": "Автоматический подбор: общая тематика — Искусство.",
-      "basis_en": "Automatic selection: shared topics — Art.",
-      "category": "recommendation",
-      "languages": [
-        "en"
-      ],
-      "method": "topics-tfidf-v1",
-      "score": 2.115325,
-      "shared_topics": [
-        "art"
-      ],
-      "source": "AXIOM::STARS::steve-jobs",
-      "status": "AUTOMATIC",
-      "target": "AXIOM::STARS::albert-einstein",
       "type": "AUTO_RELATED"
     }
   ],
@@ -16665,6 +16727,40 @@
       "urls": {
         "en": "/en/articles/buddhism-cybernetic-driver/",
         "ru": "/articles/buddhism-cybernetic-driver/"
+      }
+    },
+    {
+      "catalog_topics": [],
+      "catalogue": true,
+      "cross_topics": [
+        "calligraphy",
+        "design",
+        "neural-networks"
+      ],
+      "descriptions": {
+        "en": "An artist’s perspective on AI art: craft, mastery, creativity, human authorship and the emergence of new artistic forms.",
+        "ru": "Авторский взгляд на искусство ИИ: ремесло, мастерство, творчество, роль человека и рождение новых художественных форм."
+      },
+      "format": "article",
+      "id": "AXIOM::Publication::can-ai-create-real-art",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "photo": "/publications/can-ai-create-real-art/cover.webp",
+      "recommendation_topics": [],
+      "related": [],
+      "section": "creativity",
+      "titles": {
+        "en": "Can Artificial Intelligence Create Real Art?",
+        "ru": "Может ли искусственный интеллект создавать настоящее искусство?"
+      },
+      "topics": [
+        "art"
+      ],
+      "urls": {
+        "en": "/en/articles/can-ai-create-real-art/",
+        "ru": "/articles/can-ai-create-real-art/"
       }
     },
     {

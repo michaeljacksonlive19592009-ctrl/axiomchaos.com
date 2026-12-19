@@ -10,9 +10,37 @@
 		
 		
 		
-			<lastBuildDate>Fri, 18 Dec 2026 09:52:51 +0000</lastBuildDate>
+			<lastBuildDate>Sat, 19 Dec 2026 07:34:37 +0000</lastBuildDate>
 		
 			<atom:link href="https://axiomchaos.com/topics/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Дизайн</title>
+				<link>https://axiomchaos.com/topics/design/</link>
+				<pubDate>Sat, 19 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/topics/design/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Искусство</title>
+				<link>https://axiomchaos.com/topics/art/</link>
+				<pubDate>Sat, 19 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/topics/art/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Каллиграфия</title>
+				<link>https://axiomchaos.com/topics/calligraphy/</link>
+				<pubDate>Sat, 19 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/topics/calligraphy/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Про нейросети</title>
+				<link>https://axiomchaos.com/topics/neural-networks/</link>
+				<pubDate>Sat, 19 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/topics/neural-networks/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Аксиоматика</title>
 				<link>https://axiomchaos.com/topics/axiomatics/</link>
@@ -49,13 +77,6 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Искусство</title>
-				<link>https://axiomchaos.com/topics/art/</link>
-				<pubDate>Fri, 18 Dec 2026 00:00:00 +0700</pubDate>
-				<guid>https://axiomchaos.com/topics/art/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Карма</title>
 				<link>https://axiomchaos.com/topics/karma/</link>
 				<pubDate>Fri, 18 Dec 2026 00:00:00 +0700</pubDate>
@@ -74,13 +95,6 @@
 				<link>https://axiomchaos.com/topics/methodology/</link>
 				<pubDate>Fri, 18 Dec 2026 00:00:00 +0700</pubDate>
 				<guid>https://axiomchaos.com/topics/methodology/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Про нейросети</title>
-				<link>https://axiomchaos.com/topics/neural-networks/</link>
-				<pubDate>Fri, 18 Dec 2026 00:00:00 +0700</pubDate>
-				<guid>https://axiomchaos.com/topics/neural-networks/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -137,20 +151,6 @@
 				<link>https://axiomchaos.com/topics/fairy-tales/</link>
 				<pubDate>Mon, 14 Dec 2026 00:00:00 +0700</pubDate>
 				<guid>https://axiomchaos.com/topics/fairy-tales/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Дизайн</title>
-				<link>https://axiomchaos.com/topics/design/</link>
-				<pubDate>Mon, 07 Dec 2026 00:00:00 +0700</pubDate>
-				<guid>https://axiomchaos.com/topics/design/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Каллиграфия</title>
-				<link>https://axiomchaos.com/topics/calligraphy/</link>
-				<pubDate>Mon, 07 Dec 2026 00:00:00 +0700</pubDate>
-				<guid>https://axiomchaos.com/topics/calligraphy/</guid>
 				<description></description>
 			</item>
 			<item>

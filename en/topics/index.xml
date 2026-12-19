@@ -10,21 +10,35 @@
 		
 		
 		
-			<lastBuildDate>Fri, 18 Dec 2026 09:52:51 +0000</lastBuildDate>
+			<lastBuildDate>Sat, 19 Dec 2026 07:34:37 +0000</lastBuildDate>
 		
 			<atom:link href="https://axiomchaos.com/en/topics/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>About neural networks</title>
 				<link>https://axiomchaos.com/en/topics/neural-networks/</link>
-				<pubDate>Fri, 18 Dec 2026 00:00:00 +0700</pubDate>
+				<pubDate>Sat, 19 Dec 2026 00:00:00 +0700</pubDate>
 				<guid>https://axiomchaos.com/en/topics/neural-networks/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Art</title>
 				<link>https://axiomchaos.com/en/topics/art/</link>
-				<pubDate>Fri, 18 Dec 2026 00:00:00 +0700</pubDate>
+				<pubDate>Sat, 19 Dec 2026 00:00:00 +0700</pubDate>
 				<guid>https://axiomchaos.com/en/topics/art/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Calligraphy</title>
+				<link>https://axiomchaos.com/en/topics/calligraphy/</link>
+				<pubDate>Sat, 19 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/topics/calligraphy/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Design</title>
+				<link>https://axiomchaos.com/en/topics/design/</link>
+				<pubDate>Sat, 19 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/topics/design/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -137,20 +151,6 @@
 				<link>https://axiomchaos.com/en/topics/mathematics/</link>
 				<pubDate>Mon, 14 Dec 2026 00:00:00 +0700</pubDate>
 				<guid>https://axiomchaos.com/en/topics/mathematics/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Calligraphy</title>
-				<link>https://axiomchaos.com/en/topics/calligraphy/</link>
-				<pubDate>Mon, 07 Dec 2026 00:00:00 +0700</pubDate>
-				<guid>https://axiomchaos.com/en/topics/calligraphy/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Design</title>
-				<link>https://axiomchaos.com/en/topics/design/</link>
-				<pubDate>Mon, 07 Dec 2026 00:00:00 +0700</pubDate>
-				<guid>https://axiomchaos.com/en/topics/design/</guid>
 				<description></description>
 			</item>
 			<item>

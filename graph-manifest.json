@@ -47,6 +47,14 @@
     },
     {
       "demo": false,
+      "id": "AXIOM::Publication::can-ai-create-real-art",
+      "references": [],
+      "relations": [],
+      "title": "Может ли искусственный интеллект создавать настоящее искусство?",
+      "url": "/articles/can-ai-create-real-art/"
+    },
+    {
+      "demo": false,
       "id": "AXIOM::STARS::the-beatles",
       "references": [],
       "relations": [],
