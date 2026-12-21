@@ -10254,21 +10254,21 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "AXIOM::Publication::can-ai-create-real-art",
-      "target": "AXIOM::glossary::skill",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "AXIOM::Publication::can-ai-create-real-art",
       "target": "AXIOM::glossary::condition",
       "type": "MENTIONS_GLOSSARY"
     },
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
+      "source": "AXIOM::Publication::can-ai-create-real-art",
+      "target": "AXIOM::glossary::skill",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
       "source": "USA::Lecture::001",
-      "target": "AXIOM::glossary::present",
+      "target": "AXIOM::glossary::masshtab",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10282,14 +10282,7 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::001",
-      "target": "AXIOM::glossary::agent",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::001",
-      "target": "AXIOM::glossary::rubik",
+      "target": "AXIOM::glossary::condition",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10297,13 +10290,6 @@
       "category": "editorial",
       "source": "USA::Lecture::001",
       "target": "AXIOM::glossary::form",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::001",
-      "target": "AXIOM::glossary::condition",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10317,21 +10303,21 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::001",
-      "target": "AXIOM::glossary::masshtab",
+      "target": "AXIOM::glossary::rubik",
       "type": "MENTIONS_GLOSSARY"
     },
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
-      "source": "USA::Lecture::002",
+      "source": "USA::Lecture::001",
+      "target": "AXIOM::glossary::agent",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::001",
       "target": "AXIOM::glossary::present",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::002",
-      "target": "AXIOM::glossary::cycle",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10345,14 +10331,7 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::002",
-      "target": "AXIOM::glossary::rubik",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::002",
-      "target": "AXIOM::glossary::trace",
+      "target": "AXIOM::glossary::cycle",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10366,7 +10345,7 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::002",
-      "target": "AXIOM::glossary::skill",
+      "target": "AXIOM::glossary::trace",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10379,15 +10358,22 @@
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
-      "source": "USA::Lecture::003",
-      "target": "AXIOM::glossary::present",
+      "source": "USA::Lecture::002",
+      "target": "AXIOM::glossary::skill",
       "type": "MENTIONS_GLOSSARY"
     },
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
-      "source": "USA::Lecture::003",
-      "target": "AXIOM::glossary::cycle",
+      "source": "USA::Lecture::002",
+      "target": "AXIOM::glossary::rubik",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::002",
+      "target": "AXIOM::glossary::present",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10401,6 +10387,20 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::003",
+      "target": "AXIOM::glossary::cycle",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::003",
+      "target": "AXIOM::glossary::condition",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::003",
       "target": "AXIOM::glossary::three-laws",
       "type": "MENTIONS_GLOSSARY"
     },
@@ -10415,7 +10415,7 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::003",
-      "target": "AXIOM::glossary::condition",
+      "target": "AXIOM::glossary::skill",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10429,7 +10429,28 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::003",
-      "target": "AXIOM::glossary::skill",
+      "target": "AXIOM::glossary::present",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::004",
+      "target": "AXIOM::glossary::experience",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::004",
+      "target": "AXIOM::glossary::cybernetics",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::004",
+      "target": "AXIOM::glossary::game",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10443,6 +10464,13 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::004",
+      "target": "AXIOM::glossary::trace",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::004",
       "target": "AXIOM::glossary::three-laws",
       "type": "MENTIONS_GLOSSARY"
     },
@@ -10457,49 +10485,21 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::004",
-      "target": "AXIOM::glossary::game",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::004",
-      "target": "AXIOM::glossary::trace",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::004",
-      "target": "AXIOM::glossary::experience",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::004",
       "target": "AXIOM::glossary::skill",
       "type": "MENTIONS_GLOSSARY"
     },
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
-      "source": "USA::Lecture::004",
-      "target": "AXIOM::glossary::cybernetics",
+      "source": "USA::Lecture::005",
+      "target": "AXIOM::glossary::dark-matter",
       "type": "MENTIONS_GLOSSARY"
     },
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::005",
-      "target": "AXIOM::glossary::present",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::005",
-      "target": "AXIOM::glossary::form",
+      "target": "AXIOM::glossary::experience",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10520,13 +10520,6 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::005",
-      "target": "AXIOM::glossary::unfolding",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::005",
       "target": "AXIOM::glossary::question-space",
       "type": "MENTIONS_GLOSSARY"
     },
@@ -10534,21 +10527,28 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::005",
-      "target": "AXIOM::glossary::experience",
+      "target": "AXIOM::glossary::form",
       "type": "MENTIONS_GLOSSARY"
     },
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::005",
-      "target": "AXIOM::glossary::dark-matter",
+      "target": "AXIOM::glossary::unfolding",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::005",
+      "target": "AXIOM::glossary::present",
       "type": "MENTIONS_GLOSSARY"
     },
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::006",
-      "target": "AXIOM::glossary::right-question",
+      "target": "AXIOM::glossary::new-condition",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10562,7 +10562,14 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::006",
-      "target": "AXIOM::glossary::necessity",
+      "target": "AXIOM::glossary::condition",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::006",
+      "target": "AXIOM::glossary::right-question",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10583,13 +10590,6 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::006",
-      "target": "AXIOM::glossary::condition",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::006",
       "target": "AXIOM::glossary::form",
       "type": "MENTIONS_GLOSSARY"
     },
@@ -10597,7 +10597,7 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::006",
-      "target": "AXIOM::glossary::new-condition",
+      "target": "AXIOM::glossary::necessity",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10611,14 +10611,7 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::007",
-      "target": "AXIOM::glossary::agent",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::007",
-      "target": "AXIOM::glossary::rubik",
+      "target": "AXIOM::glossary::metalanguage",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10653,7 +10646,14 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::007",
-      "target": "AXIOM::glossary::metalanguage",
+      "target": "AXIOM::glossary::rubik",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::007",
+      "target": "AXIOM::glossary::agent",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10667,7 +10667,21 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::008",
-      "target": "AXIOM::glossary::agent",
+      "target": "AXIOM::glossary::experience",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::008",
+      "target": "AXIOM::glossary::condition",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::008",
+      "target": "AXIOM::glossary::trace",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10688,28 +10702,14 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::008",
-      "target": "AXIOM::glossary::condition",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::008",
-      "target": "AXIOM::glossary::trace",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::008",
-      "target": "AXIOM::glossary::experience",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::008",
       "target": "AXIOM::glossary::skill",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::008",
+      "target": "AXIOM::glossary::agent",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10723,7 +10723,21 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::009",
-      "target": "AXIOM::glossary::price",
+      "target": "AXIOM::glossary::experience",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::009",
+      "target": "AXIOM::glossary::condition",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::009",
+      "target": "AXIOM::glossary::trace",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10737,21 +10751,14 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::009",
-      "target": "AXIOM::glossary::condition",
+      "target": "AXIOM::glossary::skill",
       "type": "MENTIONS_GLOSSARY"
     },
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::009",
-      "target": "AXIOM::glossary::trace",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::009",
-      "target": "AXIOM::glossary::experience",
+      "target": "AXIOM::glossary::price",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10759,27 +10766,6 @@
       "category": "editorial",
       "source": "USA::Lecture::009",
       "target": "AXIOM::glossary::soul",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::009",
-      "target": "AXIOM::glossary::skill",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::010",
-      "target": "AXIOM::glossary::cycle",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::010",
-      "target": "AXIOM::glossary::channel",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10793,7 +10779,7 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::010",
-      "target": "AXIOM::glossary::condition",
+      "target": "AXIOM::glossary::cycle",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10807,7 +10793,21 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::010",
-      "target": "AXIOM::glossary::soul",
+      "target": "AXIOM::glossary::condition",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::010",
+      "target": "AXIOM::glossary::channel",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::010",
+      "target": "AXIOM::glossary::field",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10821,14 +10821,14 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::010",
-      "target": "AXIOM::glossary::field",
+      "target": "AXIOM::glossary::soul",
       "type": "MENTIONS_GLOSSARY"
     },
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::011",
-      "target": "AXIOM::glossary::present",
+      "target": "AXIOM::glossary::experience",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10842,7 +10842,7 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::011",
-      "target": "AXIOM::glossary::experience",
+      "target": "AXIOM::glossary::observer",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10856,14 +10856,28 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::011",
-      "target": "AXIOM::glossary::observer",
+      "target": "AXIOM::glossary::present",
       "type": "MENTIONS_GLOSSARY"
     },
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::012",
-      "target": "AXIOM::glossary::present",
+      "target": "AXIOM::glossary::experience",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::012",
+      "target": "AXIOM::glossary::form",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::012",
+      "target": "AXIOM::glossary::skill",
       "type": "MENTIONS_GLOSSARY"
     },
     {
@@ -10877,20 +10891,27 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::012",
+      "target": "AXIOM::glossary::present",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::013",
+      "target": "AXIOM::glossary::condition",
+      "type": "MENTIONS_GLOSSARY"
+    },
+    {
+      "basis": "Explicit glossary hyperlink in source",
+      "category": "editorial",
+      "source": "USA::Lecture::013",
       "target": "AXIOM::glossary::form",
       "type": "MENTIONS_GLOSSARY"
     },
     {
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
-      "source": "USA::Lecture::012",
-      "target": "AXIOM::glossary::experience",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::012",
+      "source": "USA::Lecture::013",
       "target": "AXIOM::glossary::skill",
       "type": "MENTIONS_GLOSSARY"
     },
@@ -10905,13 +10926,6 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::013",
-      "target": "AXIOM::glossary::agent",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::013",
       "target": "AXIOM::glossary::price",
       "type": "MENTIONS_GLOSSARY"
     },
@@ -10919,21 +10933,7 @@
       "basis": "Explicit glossary hyperlink in source",
       "category": "editorial",
       "source": "USA::Lecture::013",
-      "target": "AXIOM::glossary::form",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::013",
-      "target": "AXIOM::glossary::condition",
-      "type": "MENTIONS_GLOSSARY"
-    },
-    {
-      "basis": "Explicit glossary hyperlink in source",
-      "category": "editorial",
-      "source": "USA::Lecture::013",
-      "target": "AXIOM::glossary::skill",
+      "target": "AXIOM::glossary::agent",
       "type": "MENTIONS_GLOSSARY"
     },
     {
