@@ -10,35 +10,91 @@
 		
 		
 		
-			<lastBuildDate>Sat, 19 Dec 2026 07:34:37 +0000</lastBuildDate>
+			<lastBuildDate>Tue, 22 Dec 2026 19:40:02 +0000</lastBuildDate>
 		
 			<atom:link href="https://axiomchaos.com/en/topics/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>About neural networks</title>
 				<link>https://axiomchaos.com/en/topics/neural-networks/</link>
-				<pubDate>Sat, 19 Dec 2026 00:00:00 +0700</pubDate>
+				<pubDate>Wed, 23 Dec 2026 00:00:00 +0700</pubDate>
 				<guid>https://axiomchaos.com/en/topics/neural-networks/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Art</title>
 				<link>https://axiomchaos.com/en/topics/art/</link>
-				<pubDate>Sat, 19 Dec 2026 00:00:00 +0700</pubDate>
+				<pubDate>Wed, 23 Dec 2026 00:00:00 +0700</pubDate>
 				<guid>https://axiomchaos.com/en/topics/art/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Buddhism</title>
+				<link>https://axiomchaos.com/en/topics/buddhism/</link>
+				<pubDate>Wed, 23 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/topics/buddhism/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Calligraphy</title>
 				<link>https://axiomchaos.com/en/topics/calligraphy/</link>
-				<pubDate>Sat, 19 Dec 2026 00:00:00 +0700</pubDate>
+				<pubDate>Wed, 23 Dec 2026 00:00:00 +0700</pubDate>
 				<guid>https://axiomchaos.com/en/topics/calligraphy/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Design</title>
 				<link>https://axiomchaos.com/en/topics/design/</link>
-				<pubDate>Sat, 19 Dec 2026 00:00:00 +0700</pubDate>
+				<pubDate>Wed, 23 Dec 2026 00:00:00 +0700</pubDate>
 				<guid>https://axiomchaos.com/en/topics/design/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Education</title>
+				<link>https://axiomchaos.com/en/topics/pedagogy/</link>
+				<pubDate>Wed, 23 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/topics/pedagogy/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Fairy tales</title>
+				<link>https://axiomchaos.com/en/topics/fairy-tales/</link>
+				<pubDate>Wed, 23 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/topics/fairy-tales/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Karma</title>
+				<link>https://axiomchaos.com/en/topics/karma/</link>
+				<pubDate>Wed, 23 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/topics/karma/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Methodology</title>
+				<link>https://axiomchaos.com/en/topics/methodology/</link>
+				<pubDate>Wed, 23 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/topics/methodology/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Psychology</title>
+				<link>https://axiomchaos.com/en/topics/psychology/</link>
+				<pubDate>Wed, 23 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/topics/psychology/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Reincarnation</title>
+				<link>https://axiomchaos.com/en/topics/reincarnation/</link>
+				<pubDate>Wed, 23 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/topics/reincarnation/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Soul</title>
+				<link>https://axiomchaos.com/en/topics/soul/</link>
+				<pubDate>Wed, 23 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/topics/soul/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -63,13 +119,6 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Buddhism</title>
-				<link>https://axiomchaos.com/en/topics/buddhism/</link>
-				<pubDate>Fri, 18 Dec 2026 00:00:00 +0700</pubDate>
-				<guid>https://axiomchaos.com/en/topics/buddhism/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Cosmology</title>
 				<link>https://axiomchaos.com/en/topics/cosmology/</link>
 				<pubDate>Fri, 18 Dec 2026 00:00:00 +0700</pubDate>
@@ -77,45 +126,10 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Karma</title>
-				<link>https://axiomchaos.com/en/topics/karma/</link>
-				<pubDate>Fri, 18 Dec 2026 00:00:00 +0700</pubDate>
-				<guid>https://axiomchaos.com/en/topics/karma/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Methodology</title>
-				<link>https://axiomchaos.com/en/topics/methodology/</link>
-				<pubDate>Fri, 18 Dec 2026 00:00:00 +0700</pubDate>
-				<guid>https://axiomchaos.com/en/topics/methodology/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Physics</title>
 				<link>https://axiomchaos.com/en/topics/physics/</link>
 				<pubDate>Fri, 18 Dec 2026 00:00:00 +0700</pubDate>
 				<guid>https://axiomchaos.com/en/topics/physics/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Psychology</title>
-				<link>https://axiomchaos.com/en/topics/psychology/</link>
-				<pubDate>Fri, 18 Dec 2026 00:00:00 +0700</pubDate>
-				<guid>https://axiomchaos.com/en/topics/psychology/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Reincarnation</title>
-				<link>https://axiomchaos.com/en/topics/reincarnation/</link>
-				<pubDate>Fri, 18 Dec 2026 00:00:00 +0700</pubDate>
-				<guid>https://axiomchaos.com/en/topics/reincarnation/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Soul</title>
-				<link>https://axiomchaos.com/en/topics/soul/</link>
-				<pubDate>Fri, 18 Dec 2026 00:00:00 +0700</pubDate>
-				<guid>https://axiomchaos.com/en/topics/soul/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -133,13 +147,6 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Fairy tales</title>
-				<link>https://axiomchaos.com/en/topics/fairy-tales/</link>
-				<pubDate>Mon, 14 Dec 2026 00:00:00 +0700</pubDate>
-				<guid>https://axiomchaos.com/en/topics/fairy-tales/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Love</title>
 				<link>https://axiomchaos.com/en/topics/love/</link>
 				<pubDate>Mon, 14 Dec 2026 00:00:00 +0700</pubDate>
@@ -151,13 +158,6 @@
 				<link>https://axiomchaos.com/en/topics/mathematics/</link>
 				<pubDate>Mon, 14 Dec 2026 00:00:00 +0700</pubDate>
 				<guid>https://axiomchaos.com/en/topics/mathematics/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Education</title>
-				<link>https://axiomchaos.com/en/topics/pedagogy/</link>
-				<pubDate>Mon, 07 Dec 2026 00:00:00 +0700</pubDate>
-				<guid>https://axiomchaos.com/en/topics/pedagogy/</guid>
 				<description></description>
 			</item>
 			<item>

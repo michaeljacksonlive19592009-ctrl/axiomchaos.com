@@ -47,6 +47,102 @@
     },
     {
       "demo": false,
+      "id": "AXIOM::Publication::the-law-of-the-fly-and-the-towel",
+      "references": [],
+      "relations": [],
+      "title": "Закон мухи и полотенца: как мы дали мухе душу и что это объясняет про деньги, проекты и людей",
+      "url": "/articles/the-law-of-the-fly-and-the-towel/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::the-law-of-the-fly-experiments",
+      "references": [],
+      "relations": [],
+      "title": "Закон мухи_эксперименты",
+      "url": "/articles/the-law-of-the-fly-experiments/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::pub-45c97c8dd9af",
+      "references": [],
+      "relations": [],
+      "title": "История ИИ",
+      "url": "/articles/artificial-intelligence-the-story-of-a-human-idea/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::the-history-of-writing",
+      "references": [],
+      "relations": [],
+      "title": "История письменности",
+      "url": "/articles/the-history-of-writing/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::how-great-art-is-born",
+      "references": [],
+      "relations": [],
+      "title": "Как рождается великое искусство",
+      "url": "/articles/how-great-art-is-born/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::karma-without-a-judge",
+      "references": [],
+      "relations": [],
+      "title": "Карма без судьи, перерождение без души: что остаётся от буддизма, если рассматривать его как механику",
+      "url": "/articles/karma-without-a-judge/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::when-a-word-becomes-a-thing",
+      "references": [],
+      "relations": [],
+      "title": "Когда слово становится вещью: почему мы ищем душу отдельно от человека, навык отдельно от тела, а русло отдельно от реки",
+      "url": "/articles/when-a-word-becomes-a-thing/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::why-better-design-sells-worse",
+      "references": [],
+      "relations": [],
+      "title": "Почему лучший дизайн продаётся хуже: что делать, когда вы переросли рынок",
+      "url": "/articles/why-better-design-sells-worse/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::clarity-before-death",
+      "references": [],
+      "relations": [],
+      "title": "Просветление перед уходом: где хранится человек, когда его мозг уже разрушен",
+      "url": "/articles/clarity-before-death/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::the-light-at-the-end",
+      "references": [],
+      "relations": [],
+      "title": "Свет в конце: что на самом деле показывает околосмертный опыт",
+      "url": "/articles/the-light-at-the-end/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::judgment-or-condemnation",
+      "references": [],
+      "relations": [],
+      "title": "Суждение или осуждение — вот в чём вопрос",
+      "url": "/articles/judgment-or-condemnation/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::pub-cf36cd90b921",
+      "references": [],
+      "relations": [],
+      "title": "Тайные смыслы сказок и мифов: что показывают числа, структуры и линии наследования — и почему это меняет всё",
+      "url": "/articles/the-hidden-meanings-of-fairy-tales-and-myths/"
+    },
+    {
+      "demo": false,
       "id": "AXIOM::Publication::can-ai-create-real-art",
       "references": [],
       "relations": [],
