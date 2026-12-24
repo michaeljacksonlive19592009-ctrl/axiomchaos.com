@@ -47,6 +47,38 @@
     },
     {
       "demo": false,
+      "id": "AXIOM::Publication::pub-71b9ba54d704",
+      "references": [],
+      "relations": [],
+      "title": "Как жить вместе, не становясь единым целым",
+      "url": "/articles/how-to-live-together-without-becoming-one/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::pub-47a771167f8f",
+      "references": [],
+      "relations": [],
+      "title": "Когда общие интересы перестают объединять или как понять того, кого не понимаешь, хотя говоришь с ним на одном языке",
+      "url": "/articles/when-shared-interests-stop-bringing-us-together-understanding-someone-who-speaks/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::pub-7467691e9271",
+      "references": [],
+      "relations": [],
+      "title": "Когда уникальность становится массовой: как рождается новое общее",
+      "url": "/articles/when-uniqueness-becomes-widespread-how-a-new-shared-culture-emerges/"
+    },
+    {
+      "demo": false,
+      "id": "AXIOM::Publication::pub-8a7c7ec5b0d7",
+      "references": [],
+      "relations": [],
+      "title": "Что нас объединяет, когда у нас всё меньше общего? О будущем культуры и общества в мире растущих различий",
+      "url": "/articles/what-unites-us-when-we-have-less-and-less-in-common-on-the-future-of-culture-and/"
+    },
+    {
+      "demo": false,
       "id": "AXIOM::Publication::the-law-of-the-fly-and-the-towel",
       "references": [],
       "relations": [],
