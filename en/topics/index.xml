@@ -10,42 +10,77 @@
 		
 		
 		
-			<lastBuildDate>Thu, 24 Dec 2026 14:05:51 +0000</lastBuildDate>
+			<lastBuildDate>Fri, 25 Dec 2026 17:32:31 +0000</lastBuildDate>
 		
 			<atom:link href="https://axiomchaos.com/en/topics/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>Art</title>
-				<link>https://axiomchaos.com/en/topics/art/</link>
-				<pubDate>Thu, 24 Dec 2026 00:00:00 +0700</pubDate>
-				<guid>https://axiomchaos.com/en/topics/art/</guid>
+				<title>About neural networks</title>
+				<link>https://axiomchaos.com/en/topics/neural-networks/</link>
+				<pubDate>Sat, 26 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/topics/neural-networks/</guid>
 				<description></description>
 			</item>
 			<item>
-				<title>Education</title>
-				<link>https://axiomchaos.com/en/topics/pedagogy/</link>
-				<pubDate>Thu, 24 Dec 2026 00:00:00 +0700</pubDate>
-				<guid>https://axiomchaos.com/en/topics/pedagogy/</guid>
+				<title>Art</title>
+				<link>https://axiomchaos.com/en/topics/art/</link>
+				<pubDate>Sat, 26 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/topics/art/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Methodology</title>
 				<link>https://axiomchaos.com/en/topics/methodology/</link>
-				<pubDate>Thu, 24 Dec 2026 00:00:00 +0700</pubDate>
+				<pubDate>Sat, 26 Dec 2026 00:00:00 +0700</pubDate>
 				<guid>https://axiomchaos.com/en/topics/methodology/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Psychology</title>
 				<link>https://axiomchaos.com/en/topics/psychology/</link>
-				<pubDate>Thu, 24 Dec 2026 00:00:00 +0700</pubDate>
+				<pubDate>Sat, 26 Dec 2026 00:00:00 +0700</pubDate>
 				<guid>https://axiomchaos.com/en/topics/psychology/</guid>
 				<description></description>
 			</item>
 			<item>
-				<title>About neural networks</title>
-				<link>https://axiomchaos.com/en/topics/neural-networks/</link>
-				<pubDate>Wed, 23 Dec 2026 00:00:00 +0700</pubDate>
-				<guid>https://axiomchaos.com/en/topics/neural-networks/</guid>
+				<title>Calligraphy</title>
+				<link>https://axiomchaos.com/en/topics/calligraphy/</link>
+				<pubDate>Fri, 25 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/topics/calligraphy/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Cybernetics</title>
+				<link>https://axiomchaos.com/en/topics/cybernetics/</link>
+				<pubDate>Fri, 25 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/topics/cybernetics/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Design</title>
+				<link>https://axiomchaos.com/en/topics/design/</link>
+				<pubDate>Fri, 25 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/topics/design/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Education</title>
+				<link>https://axiomchaos.com/en/topics/pedagogy/</link>
+				<pubDate>Fri, 25 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/topics/pedagogy/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Fairy tales</title>
+				<link>https://axiomchaos.com/en/topics/fairy-tales/</link>
+				<pubDate>Fri, 25 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/topics/fairy-tales/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Love</title>
+				<link>https://axiomchaos.com/en/topics/love/</link>
+				<pubDate>Fri, 25 Dec 2026 00:00:00 +0700</pubDate>
+				<guid>https://axiomchaos.com/en/topics/love/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -53,27 +88,6 @@
 				<link>https://axiomchaos.com/en/topics/buddhism/</link>
 				<pubDate>Wed, 23 Dec 2026 00:00:00 +0700</pubDate>
 				<guid>https://axiomchaos.com/en/topics/buddhism/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Calligraphy</title>
-				<link>https://axiomchaos.com/en/topics/calligraphy/</link>
-				<pubDate>Wed, 23 Dec 2026 00:00:00 +0700</pubDate>
-				<guid>https://axiomchaos.com/en/topics/calligraphy/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Design</title>
-				<link>https://axiomchaos.com/en/topics/design/</link>
-				<pubDate>Wed, 23 Dec 2026 00:00:00 +0700</pubDate>
-				<guid>https://axiomchaos.com/en/topics/design/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Fairy tales</title>
-				<link>https://axiomchaos.com/en/topics/fairy-tales/</link>
-				<pubDate>Wed, 23 Dec 2026 00:00:00 +0700</pubDate>
-				<guid>https://axiomchaos.com/en/topics/fairy-tales/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -137,20 +151,6 @@
 				<link>https://axiomchaos.com/en/topics/topology/</link>
 				<pubDate>Fri, 18 Dec 2026 00:00:00 +0700</pubDate>
 				<guid>https://axiomchaos.com/en/topics/topology/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Cybernetics</title>
-				<link>https://axiomchaos.com/en/topics/cybernetics/</link>
-				<pubDate>Mon, 14 Dec 2026 00:00:00 +0700</pubDate>
-				<guid>https://axiomchaos.com/en/topics/cybernetics/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Love</title>
-				<link>https://axiomchaos.com/en/topics/love/</link>
-				<pubDate>Mon, 14 Dec 2026 00:00:00 +0700</pubDate>
-				<guid>https://axiomchaos.com/en/topics/love/</guid>
 				<description></description>
 			</item>
 			<item>
